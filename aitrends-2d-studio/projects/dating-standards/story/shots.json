@@ -1,0 +1,5607 @@
+{
+ "title": "What If You Could See Everyone's Dating Standards",
+ "duration": 845.34,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.79,
+   "line": "Alex was walking through school when",
+   "scene": "3D fly-through of a long school hallway at golden hour: lockers, tall windows, students as silhouettes; camera glides in behind Alex (red hoodie) walking.",
+   "set": "hallway",
+   "kind": "3D",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s002",
+   "start": 1.79,
+   "end": 3.95,
+   "line": "three glowing words appeared above a",
+   "scene": "Alex stops mid-stride, head tilts up; across the hall a girl (pink top, ponytail) glows; a light shimmer rises above her head.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s003",
+   "start": 3.95,
+   "end": 9.71,
+   "line": "girl's head. Rich, 6 ft 5 in, muscular.",
+   "scene": "Low angle on Britney: three holographic tags pop in one at a time above her head on each word: RICH / 6'5\" / MUSCULAR, gold glow, sparkles.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer+pop",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.71,
+   "end": 11.85,
+   "line": "The girl was Britney. She was loudly",
+   "scene": "Britney by her locker with two friends (plain ink), name tag 'BRITNEY' slides in; she gestures dramatically.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s005",
+   "start": 11.85,
+   "end": 16.23,
+   "line": "explaining why she'd rejected a guy. He was only 6 ft tall.",
+   "scene": "Britney mid-rant to friends, hands flapping. A small blue-blueprint thought cloud: stick guy with a '6 FT' dimension line.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.23,
+   "end": 18.47,
+   "line": "Like, what am I supposed to do with that?",
+   "scene": "Giant face close-up of Britney, eye-roll, palms up.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Like, what am I supposed to do with that?",
+      "at": 16.38,
+      "to": 18.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s007",
+   "start": 18.47,
+   "end": 21.73,
+   "line": "Her friends nodded like she just survived a tragedy.",
+   "scene": "Two friends nod solemnly, hands on hearts, one dabbing an eye; a tiny 'RIP' sparkle. Comedic.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s008",
+   "start": 21.73,
+   "end": 23.45,
+   "line": "And he drives a Toyota.",
+   "scene": "Insert: a tiny Toyota hatchback silhouette slides into a thought bubble, then a 'TAXI/UBER' sign pops on its roof.",
+   "set": "hallway",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "And he drives a Toyota.",
+      "at": 21.88,
+      "to": 23.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s009",
+   "start": 23.45,
+   "end": 25.81,
+   "line": "I'm not dating somebody's Uber driver.",
+   "scene": "Britney close-up, disgusted face, flips ponytail.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "I'm not dating somebody's Uber driver.",
+      "at": 23.6,
+      "to": 25.24
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s010",
+   "start": 25.81,
+   "end": 30.95,
+   "line": "Alex looked at the words, then at Britney, then back at the words.",
+   "scene": "Over Alex's blurred shoulder: Britney with the three holo tags glowing above her. Quick whip-pans on 'then at… then back'.",
+   "set": "hallway",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 30.95,
+   "end": 34.43,
+   "line": "Girl, you're looking for a billionaire NBA player.",
+   "scene": "Alex giant face close-up, smirk, eyebrow up.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Girl, you're looking for a billionaire NBA player.",
+      "at": 31.1,
+      "to": 33.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 34.43,
+   "end": 38.09,
+   "line": "Britney spun around. Excuse me? Nothing.",
+   "scene": "Britney whips around (speed lines), hands on hips; Alex innocent, hands in hoodie pocket.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Excuse me?",
+      "at": 35.98,
+      "to": 36.86
+     },
+     {
+      "who": "ALEX",
+      "text": "Nothing.",
+      "at": 37.42,
+      "to": 37.68
+     }
+    ]
+   },
+   "notes": "whoosh",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s013",
+   "start": 38.09,
+   "end": 39.57,
+   "line": "Good luck with the draft.",
+   "scene": "Alex gives a little salute and walks off screen right.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Good luck with the draft.",
+      "at": 38.24,
+      "to": 39.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s014",
+   "start": 39.57,
+   "end": 43.07,
+   "line": "He walked away while she shouted about knowing her worth.",
+   "scene": "Wide: Alex walking toward camera, behind him Britney shouting with a jagged bubble.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "I KNOW MY WORTH!",
+      "at": 39.72,
+      "to": 40.74
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s015",
+   "start": 43.07,
+   "end": 46.17,
+   "line": "But the weirdest part wasn't Britney's standards. It was that",
+   "scene": "FREEZE: the whole hallway stops, dust hangs in the air, cool tint; a dozen holo tags float above every student's head. Only Alex moves.",
+   "set": "hallway",
+   "kind": "FREEZE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s016",
+   "start": 46.17,
+   "end": 48.45,
+   "line": "Alex could see everyone's.",
+   "scene": "Camera pulls back over the frozen crowd: dozens of glowing lists above every head.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s017",
+   "start": 48.45,
+   "end": 49.31,
+   "line": "That morning,",
+   "scene": "Title card: WHAT IF YOU COULD SEE / EVERYONE'S DATING STANDARDS? over a dusk skyline of the school.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 49.31,
+   "end": 51.59,
+   "line": "his phone had displayed a mysterious message.",
+   "scene": "Alex's bedroom at dawn, blue light, Alex sits up in bed as his phone on the nightstand lights up.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "phonebuzz",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s019",
+   "start": 51.59,
+   "end": 56.77,
+   "line": "New ability unlocked. See everyone's dating standards.",
+   "scene": "Phone insert: glowing game-style notification card: NEW ABILITY UNLOCKED · SEE EVERYONE'S DATING STANDARDS, with a heart-eye icon.",
+   "set": "bedroom",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "powerup",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s020",
+   "start": 56.77,
+   "end": 58.35,
+   "line": "He thought it was spam until his dad",
+   "scene": "Kitchen, warm morning sun through the window. Alex at the table shrugging at his phone; 'SPAM?' pops beside it. Dad (glasses, brown cardigan) walks in.",
+   "set": "kitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s021",
+   "start": 58.35,
+   "end": 63.13,
+   "line": "walked into the kitchen. Good cook, patient, doesn't yell.",
+   "scene": "Above Dad: GOOD COOK / PATIENT / DOESN'T YELL tags pop in.",
+   "set": "kitchen",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s022",
+   "start": 63.13,
+   "end": 68.31,
+   "line": "Mom appeared carrying breakfast. Cleans up, listens, doesn't snore.",
+   "scene": "Mom (green apron) enters carrying a tray of pancakes; her tags: CLEANS UP / LISTENS / DOESN'T SNORE.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s023",
+   "start": 68.31,
+   "end": 70.99,
+   "line": "Dad immediately turned down the television.",
+   "scene": "Insert: Dad's hand on the TV remote, volume bar dropping 80 → 10. Dad glancing nervously at Mom.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "blip",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s024",
+   "start": 70.99,
+   "end": 74.09,
+   "line": "Alex grinned. This is going to be fun.",
+   "scene": "Alex giant face close-up, mischievous grin, pancake on fork.",
+   "set": "kitchen",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "This is going to be fun.",
+      "at": 72.36,
+      "to": 73.5
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s025",
+   "start": 74.09,
+   "end": 77.37,
+   "line": "On the bus, a guy eating cold pizza from a plastic bag",
+   "scene": "Inside a yellow school bus, city sliding by the windows. A scruffy guy eats cold pizza out of a plastic bag.",
+   "set": "bus",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "whoosh",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s026",
+   "start": 77.37,
+   "end": 82.91,
+   "line": "had three requirements. Supermodel, millionaire, cooks daily.",
+   "scene": "Pizza guy's tags pop: SUPERMODEL / MILLIONAIRE / COOKS DAILY, while a slice droops.",
+   "set": "bus",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s027",
+   "start": 82.91,
+   "end": 85.97,
+   "line": "Pro wants a private chef with a modeling contract.",
+   "scene": "Alex close-up, deadpan stare at camera.",
+   "set": "bus",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s028",
+   "start": 85.97,
+   "end": 89.39,
+   "line": "The bus driver's list was shorter. Lets me sleep.",
+   "scene": "Bus driver (cap) yawning at the wheel; a single tag: LETS ME SLEEP.",
+   "set": "bus",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s029",
+   "start": 89.39,
+   "end": 91.43,
+   "line": "Honestly, fair enough.",
+   "scene": "Alex nods slowly with a thumbs up toward the driver.",
+   "set": "bus",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s030",
+   "start": 91.43,
+   "end": 95.35,
+   "line": "At school, Alex found his best friend Daniel in the cafeteria.",
+   "scene": "3D establishing: big school cafeteria, long tables, ceiling lamps, huge windows; camera dollies to Alex sitting down by Daniel (yellow cap).",
+   "set": "cafeteria",
+   "kind": "3D",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s031",
+   "start": 95.35,
+   "end": 97.07,
+   "line": "Why are you smiling like that? Daniel",
+   "scene": "Two-shot at the table: Daniel squints suspiciously at grinning Alex.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "Why are you smiling like that?",
+      "at": 95.5,
+      "to": 96.74
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s032",
+   "start": 97.07,
+   "end": 101.37,
+   "line": "asked. I can see what everyone wants in a boyfriend or girlfriend.",
+   "scene": "Over Daniel's blurred shoulder: Alex leans in conspiratorially, hand beside mouth.",
+   "set": "cafeteria",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "I can see what everyone wants in a boyfriend or girlfriend.",
+      "at": 98.2,
+      "to": 100.86
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s033",
+   "start": 101.37,
+   "end": 107.41,
+   "line": "Like their type? Yeah. And apparently half this school is searching for a person who doesn't exist.",
+   "scene": "Daniel raises an eyebrow; Alex points to the room with a fork.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "Like their type?",
+      "at": 101.52,
+      "to": 102.3
+     },
+     {
+      "who": "ALEX",
+      "text": "Yeah. And apparently half this school is searching for a person who doesn't exist.",
+      "at": 102.84,
+      "to": 107.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s034",
+   "start": 107.41,
+   "end": 109.35,
+   "line": "He pointed at Chloe, who was complaining",
+   "scene": "Over Alex's pointing arm: Chloe (purple jacket, bun) at the next table complaining to friends.",
+   "set": "cafeteria",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s035",
+   "start": 109.35,
+   "end": 115.03,
+   "line": "to her friends. He took me to a normal restaurant. It didn't even have a dress code.",
+   "scene": "Chloe, appalled, hand on chest.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CHLOE",
+      "text": "He took me to a normal restaurant. It didn't even have a dress code.",
+      "at": 110.92,
+      "to": 114.34
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s036",
+   "start": 115.03,
+   "end": 121.29,
+   "line": "Above her head, earns $500,000. Lamborghini pays everything.",
+   "scene": "Chloe's tags: EARNS $500,000 / LAMBORGHINI / PAYS EVERYTHING, with the number counting up.",
+   "set": "cafeteria",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "counter",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s037",
+   "start": 121.29,
+   "end": 125.49,
+   "line": "Chloe turned to her friend. Can you buy my fries? I'm broke.",
+   "scene": "Chloe turns to her friend with puppy eyes holding out an empty tray.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CHLOE",
+      "text": "Can you buy my fries? I'm broke.",
+      "at": 123.1,
+      "to": 124.92
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s038",
+   "start": 125.49,
+   "end": 129.15,
+   "line": "Alex stared. Interesting financial strategy.",
+   "scene": "Alex close-up, blank stare.",
+   "set": "cafeteria",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Interesting financial strategy.",
+      "at": 127.46,
+      "to": 128.56
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s039",
+   "start": 129.15,
+   "end": 131.47,
+   "line": "Daniel nearly choked on his drink.",
+   "scene": "Daniel spits his drink in a spray arc, droplets glowing in the window light.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "hit",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s040",
+   "start": 131.47,
+   "end": 134.97,
+   "line": "Across the cafeteria sat Marcus, the basketball captain, who",
+   "scene": "Rack focus across the cafeteria to Marcus (green #23 jersey, headband) surrounded by girls, spinning a basketball.",
+   "set": "cafeteria",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s041",
+   "start": 134.97,
+   "end": 137.77,
+   "line": "dated six girls in two months.",
+   "scene": "Data card: '6 GIRLS · 2 MONTHS' — six little heart icons tick on along a timeline.",
+   "set": "cafeteria",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "pop",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s042",
+   "start": 137.77,
+   "end": 141.53,
+   "line": "Loyal, no male friends, never flirts. Alex",
+   "scene": "Marcus's tags: LOYAL / NO MALE FRIENDS / NEVER FLIRTS.",
+   "set": "cafeteria",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s043",
+   "start": 141.53,
+   "end": 145.01,
+   "line": "blinked. Marcus wants a loyal girlfriend?",
+   "scene": "Alex giant face, slow double blink.",
+   "set": "cafeteria",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Marcus wants a loyal girlfriend?",
+      "at": 143.1,
+      "to": 144.46
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s044",
+   "start": 145.01,
+   "end": 149.87,
+   "line": "What's wrong with that? Daniel asked. He was flirting with the lunch lady yesterday.",
+   "scene": "Daniel shrugs; flashback inset bubble: Marcus winking at the lunch lady (hairnet).",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "What's wrong with that?",
+      "at": 145.16,
+      "to": 145.94
+     },
+     {
+      "who": "ALEX",
+      "text": "He was flirting with the lunch lady yesterday.",
+      "at": 147.36,
+      "to": 149.16
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s045",
+   "start": 149.87,
+   "end": 154.89,
+   "line": "Alex leaned toward Marcus. Would you date a girl who behaves exactly like you?",
+   "scene": "Over Marcus's blurred shoulder: Alex leans over to Marcus's table, chin on hand.",
+   "set": "cafeteria",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Would you date a girl who behaves exactly like you?",
+      "at": 151.94,
+      "to": 154.46
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s046",
+   "start": 154.89,
+   "end": 158.91,
+   "line": "Marcus frowned. Obviously not. I need someone loyal.",
+   "scene": "Marcus close-up, frowning, offended.",
+   "set": "cafeteria",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MARCUS",
+      "text": "Obviously not. I need someone loyal.",
+      "at": 156.36,
+      "to": 158.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s047",
+   "start": 158.91,
+   "end": 161.09,
+   "line": "So you need someone who hasn't met you?",
+   "scene": "Alex, finger raised, deadpan.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "So you need someone who hasn't met you?",
+      "at": 159.06,
+      "to": 161.24
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s048",
+   "start": 161.09,
+   "end": 165.13,
+   "line": "The table erupted. Marcus threw a fry at him.",
+   "scene": "Whole table bursts out laughing, rings of laughter; Marcus flings a fry that arcs in slow-mo onto Alex's head.",
+   "set": "cafeteria",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "applause",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s049",
+   "start": 165.13,
+   "end": 168.07,
+   "line": "Next was Kevin, whose gym clothes smelled like they'd been buried",
+   "scene": "Kevin (muddy-olive gym kit) plops down; wavy green stink lines rise, a fly circles.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s050",
+   "start": 168.07,
+   "end": 170.91,
+   "line": "underground. Perfect hygiene, perfect",
+   "scene": "Kevin's tags: PERFECT HYGIENE / PERFECT SKIN / SMELLS AMAZING; one tag wilts from the stink.",
+   "set": "cafeteria",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s051",
+   "start": 170.91,
+   "end": 176.27,
+   "line": "skin, smells amazing. Alex slowly moved his chair away.",
+   "scene": "Alex slides his chair away squeak by squeak, pinching his nose.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s052",
+   "start": 176.27,
+   "end": 179.63,
+   "line": "Kevin, your backpack needs its own quarantine zone.",
+   "scene": "Insert: Kevin's backpack with hazard tape and a 'QUARANTINE ZONE' sign.",
+   "set": "cafeteria",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Kevin, your backpack needs its own quarantine zone.",
+      "at": 176.42,
+      "to": 179.2
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s053",
+   "start": 179.63,
+   "end": 184.03,
+   "line": "What's that got to do with dating? Everything, brother. Everything.",
+   "scene": "Kevin puzzled; Alex puts a hand on his shoulder solemnly.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "KEVIN",
+      "text": "What's that got to do with dating?",
+      "at": 179.78,
+      "to": 180.94
+     },
+     {
+      "who": "ALEX",
+      "text": "Everything, brother. Everything.",
+      "at": 181.58,
+      "to": 183.24
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s054",
+   "start": 184.03,
+   "end": 185.81,
+   "line": "Then the bell rang.",
+   "scene": "Insert: school bell ringing, shaking with ring lines.",
+   "set": "hallway",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "phonering",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s055",
+   "start": 185.81,
+   "end": 188.39,
+   "line": "English class meant one thing, Miss",
+   "scene": "English classroom, cool afternoon light, chalkboard, rows of desks; Miss Henderson (navy suit, glasses, tight bun) looms at the front.",
+   "set": "classroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s056",
+   "start": 188.39,
+   "end": 193.19,
+   "line": "Henderson. She was 42, single, permanently furious, and once gave",
+   "scene": "Dossier card on Henderson: AGE 42 · SINGLE · PERMANENTLY FURIOUS, red stamp.",
+   "set": "classroom",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s057",
+   "start": 193.19,
+   "end": 195.83,
+   "line": "Daniel detention for breathing too loudly.",
+   "scene": "Flashback inset: Daniel breathing, a giant DETENTION slip slapped on his desk.",
+   "set": "classroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s058",
+   "start": 195.83,
+   "end": 198.49,
+   "line": "EVERYONE SIT DOWN! SHE SHOUTED.",
+   "scene": "Henderson giant face, shouting, camera shake.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "EVERYONE SIT DOWN!",
+      "at": 195.98,
+      "to": 197.2
+     }
+    ]
+   },
+   "notes": "impact",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s059",
+   "start": 198.49,
+   "end": 206.27,
+   "line": "Alex glanced above her head. Millionaire, under 30, six-pack, no children, treats me like a queen.",
+   "scene": "Henderson's tags pop one by one: MILLIONAIRE / UNDER 30 / SIX-PACK / NO CHILDREN / TREATS ME LIKE A QUEEN.",
+   "set": "classroom",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s060",
+   "start": 206.27,
+   "end": 209.61,
+   "line": "He covered his mouth. Daniel whispered. What?",
+   "scene": "Alex at his desk covering his mouth, shaking; Daniel leans over.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "What?",
+      "at": 209.08,
+      "to": 209.16
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s061",
+   "start": 209.61,
+   "end": 213.07,
+   "line": "Our teacher is waiting for a 28-year-old billionaire.",
+   "scene": "Alex whispering behind a book.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Our teacher is waiting for a 28-year-old billionaire.",
+      "at": 209.76,
+      "to": 212.52
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s062",
+   "start": 213.07,
+   "end": 214.59,
+   "line": "Daniel made a strangled noise.",
+   "scene": "Daniel giant face turning red holding in laughter, cheeks puffed.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s063",
+   "start": 214.59,
+   "end": 218.53,
+   "line": "Something funny? Miss Henderson demanded. No, ma'am.",
+   "scene": "Henderson spins around, chalk snapping.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "Something funny?",
+      "at": 214.74,
+      "to": 215.92
+     },
+     {
+      "who": "ALEX",
+      "text": "No, ma'am.",
+      "at": 217.8,
+      "to": 218.68
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s064",
+   "start": 218.53,
+   "end": 219.93,
+   "line": "Then why are you late?",
+   "scene": "Over Alex's blurred shoulder: Henderson tapping her watch.",
+   "set": "classroom",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "Then why are you late?",
+      "at": 218.68,
+      "to": 219.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s065",
+   "start": 219.93,
+   "end": 222.75,
+   "line": "Alex checked the clock. 12 seconds.",
+   "scene": "Insert: wall clock with a '12 SECONDS' readout over the second hand.",
+   "set": "classroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "tick",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s066",
+   "start": 222.75,
+   "end": 225.23,
+   "line": "Sorry, I was looking for your future husband.",
+   "scene": "Alex close-up, innocent angel smile.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Sorry, I was looking for your future husband.",
+      "at": 222.9,
+      "to": 224.76
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s067",
+   "start": 225.23,
+   "end": 226.69,
+   "line": "The class exploded.",
+   "scene": "Whole class explodes with laughter, students falling off chairs.",
+   "set": "classroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "applause",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s068",
+   "start": 226.69,
+   "end": 228.51,
+   "line": "DETENTION!",
+   "scene": "Henderson giant face, screaming, the word DETENTION shakes the screen.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "DETENTION!",
+      "at": 226.84,
+      "to": 228.66
+     }
+    ]
+   },
+   "notes": "impact",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s069",
+   "start": 228.51,
+   "end": 232.85,
+   "line": "Daniel buried his face in his hands. Why do you keep talking?",
+   "scene": "Daniel face in hands, muffled.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "Why do you keep talking?",
+      "at": 231.02,
+      "to": 232.34
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s070",
+   "start": 232.85,
+   "end": 235.77,
+   "line": "At lunch, a new number appeared beneath every list.",
+   "scene": "Cafeteria at lunch: under every holo list a new glowing % meter appears.",
+   "set": "cafeteria",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s071",
+   "start": 235.77,
+   "end": 245.29,
+   "line": "Marcus, 6%. Chloe, 2%. Kevin, 4%. Brittany, 0.01%.",
+   "scene": "Match-chance board: MARCUS 6% / CHLOE 2% / KEVIN 4% / BRITNEY 0.01% bars fill on each word; Britney's bar is a sliver.",
+   "set": "cafeteria",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "counter",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s072",
+   "start": 245.29,
+   "end": 248.17,
+   "line": "Alex tapped the number floating over Britney.",
+   "scene": "Insert: Alex's finger taps the floating 0.01% above Britney; it expands into a tooltip.",
+   "set": "cafeteria",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "blip",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s073",
+   "start": 248.17,
+   "end": 253.79,
+   "line": "Chance of finding someone who meets all requirements. 0.01%?",
+   "scene": "Tooltip card: 'CHANCE OF FINDING SOMEONE WHO MEETS ALL REQUIREMENTS: 0.01%'.",
+   "set": "void",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 253.79,
+   "end": 260.79,
+   "line": "Brittany was complaining again. He was rich and handsome, but only 6'3\". I can't lower my standards.",
+   "scene": "Britney with friends, scrolling phone.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "He was rich and handsome, but only 6'3\". I can't lower my standards.",
+      "at": 255.78,
+      "to": 260.32
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s075",
+   "start": 260.79,
+   "end": 264.83,
+   "line": "Alex turned to Daniel. She rejected a rich 6'3\" guy for",
+   "scene": "Alex and Daniel two-shot.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "She rejected a rich 6'3\" guy for being 2 inches too short.",
+      "at": 262.04,
+      "to": 266.68
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s076",
+   "start": 264.83,
+   "end": 267.27,
+   "line": "being 2 in too short.",
+   "scene": "Blueprint gag: two line figures side by side, dimension lines 6'3\" vs 6'5\", a tiny '2 in' gap glowing.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 267.27,
+   "end": 269.47,
+   "line": "That's dedication, Daniel said.",
+   "scene": "Daniel nods sagely.",
+   "set": "cafeteria",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "That's dedication.",
+      "at": 267.42,
+      "to": 268.02
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s078",
+   "start": 269.47,
+   "end": 272.27,
+   "line": "That's a lifetime subscription to being single.",
+   "scene": "Alex close-up; a 'SUBSCRIPTION: SINGLE · LIFETIME' card pops.",
+   "set": "cafeteria",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "That's a lifetime subscription to being single.",
+      "at": 269.62,
+      "to": 271.72
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s079",
+   "start": 272.27,
+   "end": 274.63,
+   "line": "Then Alex noticed Maya, a quiet girl",
+   "scene": "Soft warm light: Maya (teal cardigan, curly hair) reading by a big window, sun glow around her, dust motes. Music softens.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s080",
+   "start": 274.63,
+   "end": 280.81,
+   "line": "reading by the window. Kind, loyal, funny. Match chance, 87%.",
+   "scene": "Maya's tags appear gently: KIND / LOYAL / FUNNY, then 'MATCH CHANCE 87%'.",
+   "set": "library",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s081",
+   "start": 280.81,
+   "end": 283.33,
+   "line": "That's it? Alex murmured.",
+   "scene": "Alex close-up, surprised softness.",
+   "set": "library",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "That's it?",
+      "at": 280.96,
+      "to": 281.86
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s082",
+   "start": 283.33,
+   "end": 288.89,
+   "line": "She wasn't bragging or making demands. She was helping a younger student pick up dropped books.",
+   "scene": "Maya kneels to help a younger kid pick up dropped books.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s083",
+   "start": 288.89,
+   "end": 295.13,
+   "line": "Alex barely knew her, so he kept walking. He was having too much fun exposing everyone else.",
+   "scene": "Alex shrugs and keeps walking past the doorway.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s084",
+   "start": 295.13,
+   "end": 298.41,
+   "line": "That afternoon, Ethan asked Chloe to the school dance.",
+   "scene": "Hallway: Ethan (teal beanie) nervously holding a flower out to Chloe.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s085",
+   "start": 298.41,
+   "end": 301.93,
+   "line": "Sorry, she said. I need someone more established.",
+   "scene": "Chloe holds up a hand.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CHLOE",
+      "text": "Sorry. I need someone more established.",
+      "at": 298.56,
+      "to": 300.64
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s086",
+   "start": 301.93,
+   "end": 304.49,
+   "line": "Ethan blinked. We're 17.",
+   "scene": "Ethan giant face, blank.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ETHAN",
+      "text": "We're 17.",
+      "at": 303.22,
+      "to": 303.86
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s087",
+   "start": 304.49,
+   "end": 307.15,
+   "line": "Exactly. You should already have a plan.",
+   "scene": "Chloe, arms crossed.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CHLOE",
+      "text": "Exactly. You should already have a plan.",
+      "at": 304.64,
+      "to": 306.64
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s088",
+   "start": 307.15,
+   "end": 311.45,
+   "line": "Alex stepped in. Chloe, didn't you borrow $2 from me yesterday?",
+   "scene": "Alex slides into frame between them.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Chloe, didn't you borrow $2 from me yesterday?",
+      "at": 308.66,
+      "to": 310.96
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s089",
+   "start": 311.45,
+   "end": 314.67,
+   "line": "So? Just checking how established we're talking.",
+   "scene": "Chloe annoyed; Alex innocent.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CHLOE",
+      "text": "So?",
+      "at": 311.6,
+      "to": 311.92
+     },
+     {
+      "who": "ALEX",
+      "text": "Just checking how established we're talking.",
+      "at": 312.44,
+      "to": 314.4
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s090",
+   "start": 314.67,
+   "end": 318.75,
+   "line": "The hallway burst into laughter. Chloe stormed off.",
+   "scene": "Hallway erupts in laughter; Chloe storms off, bun bouncing.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "applause",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s091",
+   "start": 318.75,
+   "end": 324.49,
+   "line": "Ethan's requirements floated into view. Pretty, supportive, likes video games.",
+   "scene": "Ethan's tags: PRETTY / SUPPORTIVE / LIKES VIDEO GAMES.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s092",
+   "start": 324.49,
+   "end": 328.95,
+   "line": "Alex patted his shoulder. Bro, you dodged a financial crisis.",
+   "scene": "Alex pats Ethan's shoulder.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Bro, you dodged a financial crisis.",
+      "at": 326.28,
+      "to": 328.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s093",
+   "start": 328.95,
+   "end": 333.15,
+   "line": "By the next day, clips of Alex roasting people had spread around school.",
+   "scene": "Phones everywhere playing clips of Alex; view counts racing up; heart icons.",
+   "set": "hallway",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s094",
+   "start": 333.15,
+   "end": 336.55,
+   "line": "Someone called him the dating standards inspector.",
+   "scene": "Badge slams on screen: 'DATING STANDARDS INSPECTOR' with a sheriff star.",
+   "set": "hallway",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s095",
+   "start": 336.55,
+   "end": 338.69,
+   "line": "Students lined up with questions.",
+   "scene": "A long queue of students outside Alex's locker; Alex sits on a stool like a judge.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s096",
+   "start": 338.69,
+   "end": 340.69,
+   "line": "Alex, why am I still single?",
+   "scene": "A boy with a shirt covered in food stains at the front.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BOY",
+      "text": "Alex, why am I still single?",
+      "at": 338.84,
+      "to": 340.34
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s097",
+   "start": 340.69,
+   "end": 346.73,
+   "line": "He checked one boy's list. Blonde, model body, does all chores, never argues.",
+   "scene": "Boy's tags: BLONDE / MODEL BODY / DOES ALL CHORES / NEVER ARGUES.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s098",
+   "start": 346.73,
+   "end": 349.59,
+   "line": "The boy's shirt had three different food stains.",
+   "scene": "Insert: three food stains on the shirt circled with labels: KETCHUP / ? / ??",
+   "set": "hallway",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s099",
+   "start": 349.59,
+   "end": 352.71,
+   "line": "First question. Do you own a washing machine?",
+   "scene": "Alex close-up, clipboard.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "First question. Do you own a washing machine?",
+      "at": 349.74,
+      "to": 352.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s100",
+   "start": 352.71,
+   "end": 358.89,
+   "line": "Another girl wanted a boyfriend who was famous, rich, muscular, and available every second of the day.",
+   "scene": "A girl with tags: FAMOUS / RICH / MUSCULAR / AVAILABLE 24/7.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s101",
+   "start": 358.89,
+   "end": 364.81,
+   "line": "You want a celebrity with no job, Alex said. But he needs money. That's the problem.",
+   "scene": "Alex and the girl.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "You want a celebrity with no job.",
+      "at": 359.04,
+      "to": 360.7
+     },
+     {
+      "who": "GIRL",
+      "text": "But he needs money.",
+      "at": 362.08,
+      "to": 362.82
+     },
+     {
+      "who": "ALEX",
+      "text": "That's the problem.",
+      "at": 363.38,
+      "to": 364.32
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s102",
+   "start": 364.81,
+   "end": 368.47,
+   "line": "Even Daniel laughing until Alex checked his list.",
+   "scene": "Daniel laughing; Alex turns and looks up above Daniel.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s103",
+   "start": 368.47,
+   "end": 371.11,
+   "line": "Cute, funny, likes gaming.",
+   "scene": "Daniel's tags: CUTE / FUNNY / LIKES GAMING.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s104",
+   "start": 371.11,
+   "end": 376.93,
+   "line": "Yours is surprisingly normal, Alex admitted. Daniel grinned. I'm a reasonable man.",
+   "scene": "Alex impressed; Daniel puffs his chest.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Yours is surprisingly normal.",
+      "at": 371.26,
+      "to": 372.78
+     },
+     {
+      "who": "DANIEL",
+      "text": "I'm a reasonable man.",
+      "at": 375.56,
+      "to": 376.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s105",
+   "start": 376.93,
+   "end": 381.61,
+   "line": "A fourth requirement appeared. Buys me food. Never mind.",
+   "scene": "A fourth tag drops in with a thud: BUYS ME FOOD. Alex deadpan.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Never mind.",
+      "at": 380.7,
+      "to": 381.08
+     }
+    ]
+   },
+   "notes": "pop",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s106",
+   "start": 381.61,
+   "end": 384.43,
+   "line": "But Brittany wasn't amused. She marched up with her friends",
+   "scene": "Britney marches down the hall with two friends in slow-mo, sunlight behind, hair flowing.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s107",
+   "start": 384.43,
+   "end": 390.41,
+   "line": "and shoved her phone toward Alex. You think you're funny because you can't handle a woman with standards.",
+   "scene": "Britney shoves her phone at Alex (his roast clip playing).",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "You think you're funny because you can't handle a woman with standards.",
+      "at": 386.9,
+      "to": 389.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s108",
+   "start": 390.41,
+   "end": 393.23,
+   "line": "Have whatever standards you want, Alex said.",
+   "scene": "Alex hands up.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Have whatever standards you want.",
+      "at": 390.56,
+      "to": 391.94
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s109",
+   "start": 393.23,
+   "end": 394.87,
+   "line": "Then why are you judging me?",
+   "scene": "Britney giant face, glaring.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Then why are you judging me?",
+      "at": 393.38,
+      "to": 394.54
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s110",
+   "start": 394.87,
+   "end": 400.17,
+   "line": "Because you rejected a 6 3 millionaire like he failed a roller coaster height requirement.",
+   "scene": "Alex gestures; inset: a roller-coaster 'YOU MUST BE THIS TALL' sign at 6'5\" with a tall guy just below the line.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Because you rejected a 6'3\" millionaire like he failed a roller coaster height requirement.",
+      "at": 395.02,
+      "to": 399.06
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s111",
+   "start": 400.17,
+   "end": 402.89,
+   "line": "Students nearby burst out laughing. Brittany",
+   "scene": "Students around laugh.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "applause",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s112",
+   "start": 402.89,
+   "end": 408.89,
+   "line": "crossed her arms. I know my worth. Great. Does your future billionaire know it?",
+   "scene": "Britney crosses arms.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "I know my worth.",
+      "at": 404.4,
+      "to": 405.62
+     },
+     {
+      "who": "ALEX",
+      "text": "Great. Does your future billionaire know it?",
+      "at": 406.24,
+      "to": 408.74
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s113",
+   "start": 408.89,
+   "end": 409.89,
+   "line": "Her friends gasped.",
+   "scene": "Two friends gasp, hands over mouths.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s114",
+   "start": 409.89,
+   "end": 415.37,
+   "line": "Brittany leaned closer. Fine. Show everyone your standards.",
+   "scene": "Britney leans in close to camera, smug.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Fine. Show everyone your standards.",
+      "at": 412.4,
+      "to": 414.82
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s115",
+   "start": 415.37,
+   "end": 417.51,
+   "line": "Alex smirked. Easy.",
+   "scene": "Alex smirks.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Easy.",
+      "at": 416.64,
+      "to": 416.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s116",
+   "start": 417.51,
+   "end": 419.11,
+   "line": "Then he realized something.",
+   "scene": "Time slows: Alex's smile drops, the hall goes cold blue, dust hangs.",
+   "set": "hallway",
+   "kind": "FREEZE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "slowmo",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s117",
+   "start": 419.11,
+   "end": 422.93,
+   "line": "He'd never checked his own. He looked into a hallway window.",
+   "scene": "Alex turns toward a hallway window, his reflection faint in the glass.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s118",
+   "start": 422.93,
+   "end": 428.15,
+   "line": "Above his reflection appeared pretty, popular, impresses my friends.",
+   "scene": "Over the reflection: PRETTY / POPULAR / IMPRESSES MY FRIENDS glowing in the glass.",
+   "set": "hallway",
+   "kind": "HOLO",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s119",
+   "start": 428.15,
+   "end": 431.79,
+   "line": "Alex froze. Daniel looked at him. What's wrong?",
+   "scene": "Alex giant face, frozen, eyes wide.",
+   "set": "hallway",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "What's wrong?",
+      "at": 431.04,
+      "to": 431.4
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s120",
+   "start": 431.79,
+   "end": 437.37,
+   "line": "Alex didn't answer. He'd been roasting people for shallow expectations while secretly having his own.",
+   "scene": "Alex silent; the list hanging over his own head; everyone's lists flicker around him.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s121",
+   "start": 437.37,
+   "end": 440.57,
+   "line": "Brittany smiled. That's what I thought.",
+   "scene": "Britney smiles and walks off.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "That's what I thought.",
+      "at": 439.32,
+      "to": 440.1
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s122",
+   "start": 440.57,
+   "end": 443.43,
+   "line": "For once, Alex had nothing to say.",
+   "scene": "Alex alone in the emptying hallway, long shadow.",
+   "set": "hallway",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s123",
+   "start": 443.43,
+   "end": 446.57,
+   "line": "After school, he decided to prove the system wrong.",
+   "scene": "School front steps at golden hour; Alex straightens his hoodie, determined.",
+   "set": "frontyard",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s124",
+   "start": 446.57,
+   "end": 454.11,
+   "line": "He approached Vanessa, one of the most popular girls in school. Her requirements were tall, confident, popular.",
+   "scene": "Vanessa (crimson dress, sunglasses on head) with admirers; tags: TALL / CONFIDENT / POPULAR.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s125",
+   "start": 454.11,
+   "end": 459.63,
+   "line": "He was reasonably confident and suddenly very popular. Two out of three wasn't bad.",
+   "scene": "Checklist: TALL ✗ / CONFIDENT ✓ / POPULAR ✓ — '2 OUT OF 3'.",
+   "set": "frontyard",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "ding",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s126",
+   "start": 459.63,
+   "end": 461.23,
+   "line": "Hey Vanessa, want to hang out sometime?",
+   "scene": "Over Vanessa's blurred shoulder: Alex leans casually on a railing.",
+   "set": "frontyard",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Hey Vanessa, want to hang out sometime?",
+      "at": 459.78,
+      "to": 461.38
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s127",
+   "start": 461.23,
+   "end": 466.43,
+   "line": "She smiled. You're hilarious, Alex, but I only date athletes.",
+   "scene": "Vanessa smiles sweetly.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "VANESSA",
+      "text": "You're hilarious, Alex, but I only date athletes.",
+      "at": 463.12,
+      "to": 465.86
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s128",
+   "start": 466.43,
+   "end": 471.85,
+   "line": "A new requirement appeared above her head, athletic. Wait, that wasn't there before.",
+   "scene": "A new tag ATHLETIC crashes in on her list.",
+   "set": "frontyard",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Wait, that wasn't there before.",
+      "at": 470.08,
+      "to": 471.44
+     }
+    ]
+   },
+   "notes": "glitch",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s129",
+   "start": 471.85,
+   "end": 473.47,
+   "line": "What? Nothing.",
+   "scene": "Vanessa puzzled; Alex backs away.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "VANESSA",
+      "text": "What?",
+      "at": 472.0,
+      "to": 472.14
+     },
+     {
+      "who": "ALEX",
+      "text": "Nothing.",
+      "at": 472.74,
+      "to": 472.92
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s130",
+   "start": 473.47,
+   "end": 478.11,
+   "line": "Five minutes later, he saw a girl reject Daniel because she wanted someone tall.",
+   "scene": "A girl turns down Daniel; her tag TALL glows.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s131",
+   "start": 478.11,
+   "end": 481.95,
+   "line": "Then she started flirting with a shorter boy carrying a guitar.",
+   "scene": "Same girl flirts with a shorter boy carrying a guitar.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s132",
+   "start": 481.95,
+   "end": 485.87,
+   "line": "Tall disappeared from her list. Musician appeared instead.",
+   "scene": "Tag TALL dissolves into particles; MUSICIAN appears.",
+   "set": "frontyard",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s133",
+   "start": 485.87,
+   "end": 489.43,
+   "line": "Alex stared. So the rules change depending on who you like?",
+   "scene": "Alex giant face, puzzled.",
+   "set": "frontyard",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "So the rules change depending on who you like?",
+      "at": 487.32,
+      "to": 489.58
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s134",
+   "start": 489.43,
+   "end": 494.67,
+   "line": "His phone vibrated. Standards are preferences, not guarantees.",
+   "scene": "Phone notification: STANDARDS ARE PREFERENCES, NOT GUARANTEES.",
+   "set": "frontyard",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "phonebuzz",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s135",
+   "start": 494.67,
+   "end": 497.73,
+   "line": "Maybe the lists weren't the whole truth.",
+   "scene": "Alex on the steps watching the lists flicker above passers-by as the sun sets.",
+   "set": "frontyard",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s136",
+   "start": 497.73,
+   "end": 502.31,
+   "line": "The next morning, Ms. Henderson announced a class debate about relationships.",
+   "scene": "Classroom; Henderson writes 'WHAT MATTERS MOST IN A PARTNER?' on the board.",
+   "set": "classroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s137",
+   "start": 502.31,
+   "end": 505.73,
+   "line": "What matters most in a partner? She asked.",
+   "scene": "Henderson turns to the class.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "What matters most in a partner?",
+      "at": 502.46,
+      "to": 504.14
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s138",
+   "start": 505.73,
+   "end": 509.73,
+   "line": "Trust, Daniel said. Respect, another student added.",
+   "scene": "Daniel raises a hand; then another student.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "Trust.",
+      "at": 505.88,
+      "to": 505.88
+     },
+     {
+      "who": "STUDENT",
+      "text": "Respect.",
+      "at": 507.94,
+      "to": 507.94
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s139",
+   "start": 509.73,
+   "end": 511.43,
+   "line": "Correct. Alex?",
+   "scene": "Henderson points the chalk at Alex.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "Correct. Alex?",
+      "at": 509.88,
+      "to": 510.94
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s140",
+   "start": 511.43,
+   "end": 514.13,
+   "line": "Alex looked at her impossible list.",
+   "scene": "Henderson's impossible list floats again.",
+   "set": "classroom",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s141",
+   "start": 514.13,
+   "end": 519.55,
+   "line": "Maybe not demanding a millionaire with abs while giving people detention for breathing?",
+   "scene": "Alex giant face, honest.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Maybe not demanding a millionaire with abs while giving people detention for breathing?",
+      "at": 514.28,
+      "to": 518.94
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s142",
+   "start": 519.55,
+   "end": 523.63,
+   "line": "Silence. Daniel whispered, We're dead.",
+   "scene": "Dead silence, everyone frozen; a single cricket.",
+   "set": "classroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DANIEL",
+      "text": "We're dead.",
+      "at": 522.48,
+      "to": 523.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s143",
+   "start": 523.63,
+   "end": 526.51,
+   "line": "Out! Ms. Henderson shouted. Alex stood",
+   "scene": "Henderson pointing at the door, furious.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "OUT!",
+      "at": 523.78,
+      "to": 524.04
+     }
+    ]
+   },
+   "notes": "impact",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s144",
+   "start": 526.51,
+   "end": 530.81,
+   "line": "up, but something strange happened. Her list flickered.",
+   "scene": "Alex halfway to standing freezes, looking up; Henderson's list starts to glitch with static.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "glitch",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s145",
+   "start": 530.81,
+   "end": 536.47,
+   "line": "For one second, it changed to honest, patient, stays.",
+   "scene": "Close on the list: the flashy tags flicker out and HONEST / PATIENT / STAYS glow softly in teal.",
+   "set": "classroom",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s146",
+   "start": 536.47,
+   "end": 539.07,
+   "line": "Then the old requirements returned.",
+   "scene": "Glitch snap: MILLIONAIRE / UNDER 30 / SIX-PACK slam back; Alex walks out, glancing back.",
+   "set": "classroom",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "glitch",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s147",
+   "start": 539.07,
+   "end": 543.41,
+   "line": "After class, Alex found Ms. Henderson alone, looking at an old photograph of",
+   "scene": "Empty classroom at dusk, blinds casting stripes; Henderson alone at her desk with an old photo.",
+   "set": "classroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s148",
+   "start": 543.41,
+   "end": 545.05,
+   "line": "herself with a man.",
+   "scene": "Insert: faded photograph of young Henderson with a man, one corner torn.",
+   "set": "classroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s149",
+   "start": 545.05,
+   "end": 548.29,
+   "line": "Your husband? He asked. Ex-husband, she corrected.",
+   "scene": "Alex at the door, gentle.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Your husband?",
+      "at": 545.2,
+      "to": 545.66
+     },
+     {
+      "who": "HENDERSON",
+      "text": "Ex-husband.",
+      "at": 546.46,
+      "to": 547.88
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s150",
+   "start": 548.29,
+   "end": 552.89,
+   "line": "He promised he'd always be there. Then he left.",
+   "scene": "Henderson close-up, soft, sad eyes.",
+   "set": "classroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HENDERSON",
+      "text": "He promised he'd always be there. Then he left.",
+      "at": 548.44,
+      "to": 552.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s151",
+   "start": 552.89,
+   "end": 556.75,
+   "line": "Alex hesitated. Is that why you want someone perfect now?",
+   "scene": "Alex steps closer.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Is that why you want someone perfect now?",
+      "at": 554.3,
+      "to": 556.28
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s152",
+   "start": 556.75,
+   "end": 558.51,
+   "line": "She looked away.",
+   "scene": "Henderson looks out the window.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s153",
+   "start": 558.51,
+   "end": 563.01,
+   "line": "Sometimes people make impossible lists because they're scared of getting hurt again.",
+   "scene": "Narrated beat: the flashy tags slowly crack.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s154",
+   "start": 563.01,
+   "end": 569.23,
+   "line": "Above her head, the flashy demands vanished. Honest, patient, stays.",
+   "scene": "Flashy tags shatter into sparkles; HONEST / PATIENT / STAYS settles in, warm.",
+   "set": "classroom",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s155",
+   "start": 569.23,
+   "end": 571.51,
+   "line": "Match chance, 71%.",
+   "scene": "MATCH CHANCE 71% meter fills.",
+   "set": "classroom",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "ding",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s156",
+   "start": 571.51,
+   "end": 577.15,
+   "line": "Alex nodded. I'm sorry, miss. Now get to class before I give you detention.",
+   "scene": "Alex nods; Henderson half-smiles, then points.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "I'm sorry, miss.",
+      "at": 573.32,
+      "to": 574.64
+     },
+     {
+      "who": "HENDERSON",
+      "text": "Now get to class before I give you detention.",
+      "at": 574.64,
+      "to": 576.56
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s157",
+   "start": 577.15,
+   "end": 579.79,
+   "line": "Some things never change.",
+   "scene": "Alex scurries out the door.",
+   "set": "classroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s158",
+   "start": 579.79,
+   "end": 585.83,
+   "line": "That afternoon, Alex found Maya outside the library, helping a younger student gather spilled notebooks.",
+   "scene": "Outside the library at golden hour; trees, bench, Maya gathering a kid's spilled notebooks.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s159",
+   "start": 585.83,
+   "end": 587.57,
+   "line": "Hey, you're Maya, right?",
+   "scene": "Over Maya's blurred shoulder: Alex approaches.",
+   "set": "library",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Hey, you're Maya, right?",
+      "at": 585.98,
+      "to": 587.28
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s160",
+   "start": 587.57,
+   "end": 592.87,
+   "line": "She looked up. You're the guy who keeps roasting everyone. Unfortunately.",
+   "scene": "Maya looks up, amused.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "You're the guy who keeps roasting everyone.",
+      "at": 589.04,
+      "to": 590.92
+     },
+     {
+      "who": "ALEX",
+      "text": "Unfortunately.",
+      "at": 591.5,
+      "to": 592.0
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s161",
+   "start": 592.87,
+   "end": 596.73,
+   "line": "Do you ever take a day off? Not when the material is this good.",
+   "scene": "Two-shot.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "Do you ever take a day off?",
+      "at": 593.02,
+      "to": 594.18
+     },
+     {
+      "who": "ALEX",
+      "text": "Not when the material is this good.",
+      "at": 594.76,
+      "to": 596.48
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s162",
+   "start": 596.73,
+   "end": 601.99,
+   "line": "She laughed. Alex sat beside her. Can I ask you something? Sure.",
+   "scene": "Maya laughs; Alex sits beside her on the bench.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Can I ask you something?",
+      "at": 599.82,
+      "to": 600.52
+     },
+     {
+      "who": "MAYA",
+      "text": "Sure.",
+      "at": 601.24,
+      "to": 601.4
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s163",
+   "start": 601.99,
+   "end": 605.53,
+   "line": "Don't you want someone rich, tall, famous?",
+   "scene": "Alex asks, thought bubbles: crown, $, tall guy.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Don't you want someone rich, tall, famous?",
+      "at": 602.14,
+      "to": 604.96
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s164",
+   "start": 605.53,
+   "end": 612.55,
+   "line": "Maya shrugged. Those things can be nice, but what's the point of a perfect boyfriend if he's horrible to be around?",
+   "scene": "Maya close-up, honest shrug.",
+   "set": "library",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "Those things can be nice, but what's the point of a perfect boyfriend if he's horrible to be around?",
+      "at": 607.1,
+      "to": 611.98
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s165",
+   "start": 612.55,
+   "end": 616.65,
+   "line": "That's suspiciously reasonable. Thanks, I practiced.",
+   "scene": "Alex mock-suspicious; Maya proud.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "That's suspiciously reasonable.",
+      "at": 612.7,
+      "to": 614.2
+     },
+     {
+      "who": "MAYA",
+      "text": "Thanks, I practiced.",
+      "at": 614.92,
+      "to": 616.8
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s166",
+   "start": 616.65,
+   "end": 623.45,
+   "line": "They talked for almost an hour. Maya loved terrible horror movies, hated pineapple on pizza, and once",
+   "scene": "Time-lapse: the sun drops behind them, shadows sweep; icons float: horror-movie ghost, crossed-out pineapple pizza.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s167",
+   "start": 623.45,
+   "end": 628.59,
+   "line": "accidentally sent a voice message complaining about a teacher directly to that teacher.",
+   "scene": "Insert: phone voice-message bubble whooshing 'SENT TO: MR. GRAHAM' with a red ✕.",
+   "set": "library",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "whoosh",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s168",
+   "start": 628.59,
+   "end": 632.25,
+   "line": "Alex laughed so hard he nearly fell off the bench.",
+   "scene": "Alex laughing, nearly falling off the bench.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s169",
+   "start": 632.25,
+   "end": 636.91,
+   "line": "For the first time all week, he forgot to look at anyone's standards.",
+   "scene": "Wide: the two silhouettes on the bench, no lists anywhere in sight. Warm, quiet.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s170",
+   "start": 636.91,
+   "end": 642.27,
+   "line": "When Maya stood to leave, she smiled. See you tomorrow, Alex. Yeah, see you.",
+   "scene": "Maya stands, waves.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "See you tomorrow, Alex.",
+      "at": 639.5,
+      "to": 640.3
+     },
+     {
+      "who": "ALEX",
+      "text": "Yeah, see you.",
+      "at": 640.82,
+      "to": 641.98
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s171",
+   "start": 642.27,
+   "end": 645.91,
+   "line": "His phone buzzed. Your standards have changed.",
+   "scene": "Notification: YOUR STANDARDS HAVE CHANGED.",
+   "set": "library",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "phonebuzz",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s172",
+   "start": 645.91,
+   "end": 651.05,
+   "line": "Alex checked his reflection. Pretty, popular, impresses my friends.",
+   "scene": "Library window reflection: PRETTY / POPULAR / IMPRESSES MY FRIENDS…",
+   "set": "library",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s173",
+   "start": 651.05,
+   "end": 655.83,
+   "line": "The words dissolved. Kind, funny, understands me.",
+   "scene": "…dissolve into golden particles that re-form as KIND / FUNNY / UNDERSTANDS ME.",
+   "set": "library",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s174",
+   "start": 655.83,
+   "end": 663.21,
+   "line": "Then another message appeared. Potential match, Maya, 96 % 96?",
+   "scene": "Phone: POTENTIAL MATCH · MAYA · 96% with a heart pulse.",
+   "set": "library",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "96?!",
+      "at": 660.74,
+      "to": 661.42
+     }
+    ]
+   },
+   "notes": "ding",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s175",
+   "start": 663.21,
+   "end": 668.31,
+   "line": "A student nearby turned around. Alex pretended he was talking about his math grade.",
+   "scene": "A passing student turns; Alex fakes a math gesture.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s176",
+   "start": 668.31,
+   "end": 676.05,
+   "line": "The next morning, Brittany burst into the hallway practically screaming. Guys, the new boy is literally perfect.",
+   "scene": "Britney bursts through hallway doors, screaming with joy.",
+   "set": "hallway",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Guys, the new boy is literally perfect.",
+      "at": 672.56,
+      "to": 675.2
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s177",
+   "start": 676.05,
+   "end": 679.37,
+   "line": "His name was Adrian. He was 6 ft 5,",
+   "scene": "3D: a sleek sports car glides up to the school front; Adrian (cream suit, tall) steps out, slow-mo.",
+   "set": "frontyard",
+   "kind": "3D",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "carpass",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s178",
+   "start": 679.37,
+   "end": 684.13,
+   "line": "muscular, handsome, and arrived in an expensive sports car. His family owned",
+   "scene": "Adrian in medium, sunlight halo, students staring.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s179",
+   "start": 684.13,
+   "end": 691.45,
+   "line": "several businesses. Alex looked up at Brittany's list. Rich, 6 ft 5 in, muscular.",
+   "scene": "Britney's original list: RICH / 6'5\" / MUSCULAR — each tag gets a big gold ✓ stamp.",
+   "set": "frontyard",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "ding",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s180",
+   "start": 691.45,
+   "end": 696.19,
+   "line": "For the first time, someone actually checked every box.",
+   "scene": "Britney giant face, heart-eyes sparkle.",
+   "set": "frontyard",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s181",
+   "start": 696.19,
+   "end": 704.53,
+   "line": "Brittany adjusted her sunglasses and marched toward him. Hey, I'm Brittany. I could show you around. Nice to meet you, Adrian said.",
+   "scene": "Britney flips sunglasses down and struts toward Adrian.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Hey, I'm Brittany. I could show you around.",
+      "at": 699.38,
+      "to": 701.48
+     },
+     {
+      "who": "ADRIAN",
+      "text": "Nice to meet you.",
+      "at": 702.26,
+      "to": 703.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s182",
+   "start": 704.53,
+   "end": 710.35,
+   "line": "She launched into a speech about luxury vacations, expensive restaurants, and how a real man should pay for",
+   "scene": "Britney talking fast; bubble fills with icons: palm tree, champagne, $$$.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Luxury vacations… expensive restaurants… a real man pays for everything…",
+      "at": 706.04,
+      "to": 710.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s183",
+   "start": 710.35,
+   "end": 717.17,
+   "line": "everything. Adrian listened politely. So, Brittany said, what kind of girl do you want?",
+   "scene": "Adrian nodding politely.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "So, what kind of girl do you want?",
+      "at": 710.5,
+      "to": 715.3
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s184",
+   "start": 717.17,
+   "end": 722.47,
+   "line": "Alex glanced above Adrian's head. Kind, independent, humble.",
+   "scene": "Adrian's tags: KIND / INDEPENDENT / HUMBLE. Alex smiles in the background.",
+   "set": "frontyard",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s185",
+   "start": 722.47,
+   "end": 729.11,
+   "line": "He started smiling. Adrian answered, someone who treats people well. I don't really care about status.",
+   "scene": "Over Britney's blurred shoulder: Adrian answers calmly.",
+   "set": "frontyard",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ADRIAN",
+      "text": "Someone who treats people well. I don't really care about status.",
+      "at": 725.6,
+      "to": 728.46
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s186",
+   "start": 729.11,
+   "end": 733.27,
+   "line": "Oh, same, Brittany said quickly. Money means nothing to me.",
+   "scene": "Britney quickly.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Oh, same. Money means nothing to me.",
+      "at": 729.26,
+      "to": 731.88
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s187",
+   "start": 733.27,
+   "end": 736.75,
+   "line": "Alex coughed so loudly Daniel had to turn away.",
+   "scene": "Alex coughs loudly; Daniel turns away shaking.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "hit",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s188",
+   "start": 736.75,
+   "end": 740.39,
+   "line": "Adrian continued. And I don't like people who mock others.",
+   "scene": "Adrian, gently firm.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ADRIAN",
+      "text": "And I don't like people who mock others.",
+      "at": 738.32,
+      "to": 740.54
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s189",
+   "start": 740.39,
+   "end": 745.09,
+   "line": "Britney went quiet. Match with Britney, 1%.",
+   "scene": "Match meter between them drains to 1%.",
+   "set": "frontyard",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s190",
+   "start": 745.09,
+   "end": 748.73,
+   "line": "Maybe we could go somewhere expensive this weekend? She asked.",
+   "scene": "Over Adrian's blurred shoulder: Britney tries again.",
+   "set": "frontyard",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "Maybe we could go somewhere expensive this weekend?",
+      "at": 745.24,
+      "to": 748.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s191",
+   "start": 748.73,
+   "end": 752.69,
+   "line": "Adrian shook his head. Sorry, I don't think we're a match.",
+   "scene": "Adrian shakes his head.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ADRIAN",
+      "text": "Sorry, I don't think we're a match.",
+      "at": 751.26,
+      "to": 752.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s192",
+   "start": 752.69,
+   "end": 756.13,
+   "line": "What? But you're exactly my type.",
+   "scene": "Britney giant face, shocked.",
+   "set": "frontyard",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BRITNEY",
+      "text": "What? But you're exactly my type!",
+      "at": 752.84,
+      "to": 755.6
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s193",
+   "start": 756.13,
+   "end": 759.13,
+   "line": "You just met me, he replied and walked away.",
+   "scene": "Adrian walks away.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ADRIAN",
+      "text": "You just met me.",
+      "at": 756.28,
+      "to": 757.46
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s194",
+   "start": 759.13,
+   "end": 764.83,
+   "line": "Britney stood frozen. Her perfect guy had standards of his own. Alex",
+   "scene": "Britney frozen in place, leaves hang in the air.",
+   "set": "frontyard",
+   "kind": "FREEZE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s195",
+   "start": 764.83,
+   "end": 771.51,
+   "line": "passed her with Daniel. Congratulations, Alex said. You found your dream man. Don't.",
+   "scene": "Alex and Daniel walk past her.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Congratulations. You found your dream man.",
+      "at": 764.98,
+      "to": 767.98
+     },
+     {
+      "who": "BRITNEY",
+      "text": "Don't.",
+      "at": 770.64,
+      "to": 771.1
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s196",
+   "start": 771.51,
+   "end": 776.43,
+   "line": "Turns out he was looking for a dream personality. Daniel burst out laughing.",
+   "scene": "Alex over shoulder; Daniel bursts out laughing.",
+   "set": "frontyard",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Turns out he was looking for a dream personality.",
+      "at": 771.66,
+      "to": 774.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s197",
+   "start": 776.43,
+   "end": 781.05,
+   "line": "But Alex had somewhere else to be. He found Maya on the library bench.",
+   "scene": "Library bench at sunset, Maya sitting; Alex walks in.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s198",
+   "start": 781.05,
+   "end": 784.33,
+   "line": "Hey, he said. Hey, dating standards inspector.",
+   "scene": "Two-shot on the bench.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Hey.",
+      "at": 781.2,
+      "to": 781.22
+     },
+     {
+      "who": "MAYA",
+      "text": "Hey, dating standards inspector.",
+      "at": 782.46,
+      "to": 783.82
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s199",
+   "start": 784.33,
+   "end": 787.97,
+   "line": "Please don't call me that. Absolutely calling you that.",
+   "scene": "Alex groans; Maya grins.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Please don't call me that.",
+      "at": 784.48,
+      "to": 785.76
+     },
+     {
+      "who": "MAYA",
+      "text": "Absolutely calling you that.",
+      "at": 786.2,
+      "to": 787.62
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s200",
+   "start": 787.97,
+   "end": 791.29,
+   "line": "Alex sat beside her. Want to get pizza sometime?",
+   "scene": "Alex sits.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Want to get pizza sometime?",
+      "at": 789.64,
+      "to": 790.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s201",
+   "start": 791.29,
+   "end": 796.37,
+   "line": "Maya pretended to think. Depends. On what? Do you put pineapple on it?",
+   "scene": "Maya taps chin.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "Depends.",
+      "at": 792.92,
+      "to": 793.42
+     },
+     {
+      "who": "ALEX",
+      "text": "On what?",
+      "at": 793.98,
+      "to": 794.34
+     },
+     {
+      "who": "MAYA",
+      "text": "Do you put pineapple on it?",
+      "at": 794.86,
+      "to": 796.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s202",
+   "start": 796.37,
+   "end": 799.19,
+   "line": "Absolutely not. Then yes.",
+   "scene": "Alex shaking his head firmly; Maya beams.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Absolutely not.",
+      "at": 796.52,
+      "to": 797.5
+     },
+     {
+      "who": "MAYA",
+      "text": "Then yes.",
+      "at": 798.06,
+      "to": 798.54
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s203",
+   "start": 799.19,
+   "end": 803.83,
+   "line": "Above her head a new line appeared. Current crush, Alex.",
+   "scene": "Above Maya a heart-pink tag appears: CURRENT CRUSH: ALEX.",
+   "set": "library",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "shimmer",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s204",
+   "start": 803.83,
+   "end": 811.99,
+   "line": "Alex's eyes widened. Maya laughed. What? Nothing. Just realized I'm the luckiest idiot alive.",
+   "scene": "Alex giant face, eyes huge.",
+   "set": "library",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAYA",
+      "text": "What?",
+      "at": 807.26,
+      "to": 807.4
+     },
+     {
+      "who": "ALEX",
+      "text": "Nothing. Just realized I'm the luckiest idiot alive.",
+      "at": 807.8,
+      "to": 811.42
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s205",
+   "start": 811.99,
+   "end": 814.07,
+   "line": "She leaned against his shoulder.",
+   "scene": "Silhouettes: Maya leans on Alex's shoulder against a huge sunset.",
+   "set": "library",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s206",
+   "start": 814.07,
+   "end": 820.79,
+   "line": "Alex finally understood. Having standards wasn't the problem. Treating people like shopping lists was.",
+   "scene": "Big line: HAVING STANDARDS WASN'T THE PROBLEM / TREATING PEOPLE LIKE SHOPPING LISTS WAS.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 820.79,
+   "end": 828.45,
+   "line": "Then his phone vibrated one last time. New ability unlocked. See everyone's secret red flags.",
+   "scene": "Phone buzz: NEW ABILITY UNLOCKED · SEE EVERYONE'S SECRET RED FLAGS (red glow).",
+   "set": "library",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "powerup",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s208",
+   "start": 828.45,
+   "end": 831.67,
+   "line": "Across the courtyard Daniel was flirting with a girl.",
+   "scene": "Across the courtyard: Daniel flirting with a girl.",
+   "set": "frontyard",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s209",
+   "start": 831.67,
+   "end": 836.27,
+   "line": "A giant warning appeared above her head. Still texting her ex.",
+   "scene": "Giant red warning sign over her head: ⚠ STILL TEXTING HER EX.",
+   "set": "frontyard",
+   "kind": "HOLO",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s210",
+   "start": 836.27,
+   "end": 840.49,
+   "line": "Alex jumped up. Daniel, bro, we need to talk.",
+   "scene": "Alex leaps off the bench running.",
+   "set": "library",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ALEX",
+      "text": "Daniel, bro, we need to talk.",
+      "at": 838.28,
+      "to": 840.06
+     }
+    ]
+   },
+   "notes": "whoosh",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s211",
+   "start": 840.49,
+   "end": 845.34,
+   "line": "And just like that his peaceful dating life was over.",
+   "scene": "End screen: 'WHAT WOULD YOUR LIST SAY?' + comment bubble + subscribe + whole cast lined up.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 43.07
+  },
+  {
+   "start": 43.07,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 49.31
+  },
+  {
+   "start": 49.31,
+   "mood": "wonder",
+   "intensity": 0.4,
+   "end": 74.09
+  },
+  {
+   "start": 74.09,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 185.81
+  },
+  {
+   "start": 185.81,
+   "mood": "tension",
+   "intensity": 0.45,
+   "end": 225.23
+  },
+  {
+   "start": 225.23,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 272.27
+  },
+  {
+   "start": 272.27,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 295.13
+  },
+  {
+   "start": 295.13,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 381.61
+  },
+  {
+   "start": 381.61,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 417.51
+  },
+  {
+   "start": 417.51,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 443.43
+  },
+  {
+   "start": 443.43,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 497.73
+  },
+  {
+   "start": 497.73,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 539.07
+  },
+  {
+   "start": 539.07,
+   "mood": "sad",
+   "intensity": 0.3,
+   "end": 579.79
+  },
+  {
+   "start": 579.79,
+   "mood": "hopeful",
+   "intensity": 0.4,
+   "end": 668.31
+  },
+  {
+   "start": 668.31,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 740.39
+  },
+  {
+   "start": 740.39,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 776.43
+  },
+  {
+   "start": 776.43,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 820.79
+  },
+  {
+   "start": 820.79,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 845.34
+  }
+ ]
+}

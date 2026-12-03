@@ -1,0 +1,16 @@
+// cast.js — one outfit per recurring character. Signature colour = identity; keep it identical in every shot.
+export const ALEX      = { top: 'hoodie', color: '#d64a33', head: 'spiky' };                                  // hero: red-orange hoodie
+export const DANIEL    = { top: 'tshirt', color: '#3a3448', head: 'cap', headColor: '#f2c21a' };             // best friend: yellow cap
+export const BRITNEY   = { top: 'dress', color: '#f29ac0', head: 'ponytail' };                                // pink dress + ponytail
+export const CHLOE     = { top: 'tracksuit', color: '#8a5ad6', color2: '#d9c8ff', head: 'bun' };             // purple tracksuit + bun
+export const MARCUS    = { top: 'jersey', color: '#3fb950', color2: '#ffffff', number: '23', head: 'headband', headColor: '#ffffff' }; // green #23
+export const KEVIN     = { top: 'tracksuit', color: '#7a7a3a', color2: '#a8a860', head: 'none' };            // murky olive gym kit (+ stink lines)
+export const HENDERSON = { top: 'suit', color: '#2f3b5c', color2: '#9a2a3a', head: 'bun', face: 'glasses' };  // navy suit, glasses, tight bun
+export const MAYA      = { top: 'hoodie', color: '#2fa3a0', head: 'curly' };                                  // teal cardigan, curly hair
+export const ETHAN     = { top: 'tshirt', color: '#2c2a36', head: 'beanie', headColor: '#3a9ad6' };          // sky-blue beanie
+export const VANESSA   = { top: 'dress', color: '#c23a5a', head: 'ponytail', face: 'sunglasses' };            // crimson dress
+export const ADRIAN    = { top: 'suit', color: '#e8dcc4', color2: '#c9a24a', head: 'none' };                 // cream suit, drawn 1.12x tall
+export const DAD       = { top: 'suit', color: '#6a4a32', color2: '#e8d8b8', head: 'none', face: 'glasses' }; // brown cardigan, glasses
+export const MOM       = { top: 'dress', color: '#4f8a4a', head: 'bun' };                                     // green apron dress
+export const EXTRA     = { top: 'none', head: 'none' };                                                       // background students (plain ink)
+export const CAST = [ALEX, DANIEL, MAYA, BRITNEY, CHLOE, MARCUS, KEVIN, HENDERSON, ADRIAN];
