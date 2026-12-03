@@ -46,6 +46,13 @@ for n, (s, i) in enumerate(zip(SHOTS, idx)):
           "bars": ex.get("bars"), "in": {"type": ex.get("in", "cut"), **({"dur": TRANS[ex["in"]]} if ex.get("in") in TRANS else {})},
           "sfx": [], "params": {"bubbles": bl}, "notes": ex.get("sfx", "")}
     if AMB.get(setn): sh["amb"] = {"name": AMB[setn][0], "gain": AMB[setn][1]}
+    cues = ex.get("cues")
+    if cues is None and ex.get("sfx"):   # default: named effects near the start of the shot
+        cues = [(0.05 + 0.3 * q, nm, -9) for q, nm in enumerate(ex["sfx"].split("+"))]
+    for at_, nm, gain in cues or []:
+        if isinstance(at_, str):
+            k = find(at_, i); at_ = (words[k]["start"] - start) if k is not None and k < j + 1 else 0.1
+        sh["sfx"].append({"at": round(max(0, at_), 3), "name": nm, "gain": gain})
     shots.append(sh)
 for n, sh in enumerate(shots):
     sh["end"] = shots[n + 1]["start"] if n + 1 < len(shots) else end_all

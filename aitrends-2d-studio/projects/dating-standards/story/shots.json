@@ -15,7 +15,23 @@
     "type": "fade",
     "dur": 0.6
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 0.65,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "footstep",
+     "gain": -16
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -37,7 +53,18 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -59,7 +86,28 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.7,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 4.4,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.3,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -81,7 +129,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -103,7 +157,18 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.13,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -154,7 +219,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 2.35,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -176,7 +247,18 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "carpass",
+     "gain": -16
+    },
+    {
+     "at": 0.99,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -234,7 +316,18 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 2.51,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 3.53,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -285,7 +378,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -379,7 +478,13 @@
     "type": "flash",
     "dur": 0.25
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -443,7 +548,13 @@
     "type": "dip",
     "dur": 0.5
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -465,7 +576,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "powerup",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -553,7 +670,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "blip",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -605,7 +728,13 @@
     "type": "whip",
     "dur": 0.35
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -882,7 +1011,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "counter",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -962,7 +1097,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1006,7 +1147,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1201,7 +1348,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "applause",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1353,7 +1506,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonering",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1398,7 +1557,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1442,7 +1607,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -1637,7 +1808,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "tick",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1688,7 +1865,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "applause",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1711,7 +1894,13 @@
     "type": "flash",
     "dur": 0.25
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -1792,7 +1981,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "counter",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -1814,7 +2009,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "blip",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -2011,7 +2212,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -2280,7 +2487,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "applause",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -2376,7 +2589,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -2664,7 +2883,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -2831,7 +3056,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "applause",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -2969,7 +3200,13 @@
     "type": "flash",
     "dur": 0.25
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "slowmo",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3013,7 +3250,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3182,7 +3425,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "ding",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3262,7 +3511,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "glitch",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -3370,7 +3625,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3421,7 +3682,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3661,7 +3928,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -3690,7 +3963,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "glitch",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3712,7 +3991,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3734,7 +4019,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "glitch",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3938,7 +4229,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -3960,7 +4257,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "ding",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4311,7 +4614,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4412,7 +4721,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4456,7 +4771,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4478,7 +4799,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "ding",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
@@ -4559,7 +4886,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "carpass",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4603,7 +4936,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "ding",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4820,7 +5159,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -4871,7 +5216,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -5010,7 +5361,13 @@
     "type": "flash",
     "dur": 0.25
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -5294,7 +5651,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "shimmer",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -5391,7 +5754,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "powerup",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -5435,7 +5804,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": []
    },
@@ -5457,7 +5832,13 @@
    "in": {
     "type": "cut"
    },
-   "sfx": [],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -9
+    }
+   ],
    "params": {
     "bubbles": [
      {
