@@ -9,10 +9,10 @@ import { toScreen, bubbles, holoTags, shimmer, nameTag, thoughtCloud, speechBubb
 import * as SETS from '../sets/town.js';
 import * as C from '../cast.js';
 
-export const SETFN = { hall: SETS.hall, square: SETS.square, home: SETS.home, void: SETS.voidSet };
+export const SETFN = { hall: SETS.hall, square: SETS.square, home: SETS.home, void: SETS.voidSet, street: SETS.street, school: SETS.school, alley: SETS.alley, market: SETS.market, bedroom: SETS.bedroom, flash: SETS.flash };
 export const OUTFIT = { ...C, X: { top: 'none', head: 'none' } };
 const SCALE = { GRAIN: 1.15, STRANGER: 1.12 };
-const ALIAS = { ARLO_BLUE: 'ARLO', MOM_SEE: 'MOM', ARLO_KID: 'ARLO' };
+const ALIAS = { ARLO_BLUE: 'ARLO', MOM_SEE: 'MOM', ARLO_KID: 'ARLO', ARLO_BURNT: 'ARLO', DAXKID: 'KID' };
 
 // time key: number = seconds into the shot, 'word' = when that word is spoken (inside the shot), 'word+0.3' with offset
 export function tk(v, info) {
@@ -169,7 +169,7 @@ export function direct(g, t, info, spec) {
   bubbles(g, info, anchors, spec.bubbleOpt || {});
 }
 function offAnchors(spec) { const a = {}; for (const [w, v] of Object.entries(spec.off || {})) a[w] = { at: [E.W / 2 + v[0], v[1]], side: v[2] ?? (v[0] < 0 ? 1 : -1) }; return a; }
-function defaultMood(set) { return { hall: 'night', square: 'golden', home: 'interiorWarm', void: 'void' }[set] || 'night'; }
+function defaultMood(set) { return { hall: 'night', square: 'golden', home: 'interiorWarm', void: 'void', street: 'night', school: 'interiorWarm', alley: 'dusk', market: 'day', bedroom: 'night', flash: 'golden' }[set] || 'night'; }
 // tags: { on, items: [[str, timeKey, opts]], tone, dx, dy, all, out }
 function tagsFor(g, info, tg, h, t) {
   const items = tg.items.map(([str, at, o]) => ({ str, at: tg.all ? info.shot.start - 1 : info.shot.start + tk(at ?? 0, info), tone: (o && o.tone) || tg.tone || 'gold', ...(o || {}),
