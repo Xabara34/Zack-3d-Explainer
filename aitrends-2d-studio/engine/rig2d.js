@@ -234,6 +234,7 @@ function parts(g, o, p, of, ink, far, pass, grow = 0) {
   if (!['ponytail', 'bun', 'hood', 'none', undefined].includes(of.head)) drawHeadwear(g, of, p.head[0], p.head[1], HR, pass);
   if (sil) return;
   face(g, p.head[0], p.head[1], HR, { expr: o.expr, talk: o.talk, blink: o.blink, look: o.look, override: o.face });
+  if (of.glow || of.face === 'cloth') eyeWear(g, p.head[0], p.head[1], HR, of, false, o.blink || (EXPR[o.expr] || {}).eyes === 'closed');
   if (of.face === 'glasses') { const c = S().feature; g.strokeStyle = c; g.lineWidth = 2.4; for (const dx of [-6.5, 10]) { g.beginPath(); g.arc(p.head[0] + 9 + dx, p.head[1] - 4, 7, 0, Math.PI * 2); g.stroke(); } seg(g, [[p.head[0] + 9.5, p.head[1] - 4], [p.head[0] + 12.5, p.head[1] - 4]], 2, c); }
   if (of.face === 'sunglasses') { g.fillStyle = '#05060a'; rr(g, p.head[0] - 1, p.head[1] - 10, 16, 11, 4); g.fill(); rr(g, p.head[0] + 17, p.head[1] - 10, 15, 11, 4); g.fill(); seg(g, [[p.head[0] - 4, p.head[1] - 7], [p.head[0] + 33, p.head[1] - 7]], 2.5, '#05060a'); g.fillStyle = '#9fe8ff'; g.fillRect(p.head[0] + 2, p.head[1] - 8, 4, 2); g.fillRect(p.head[0] + 20, p.head[1] - 8, 4, 2); }
   if (of.head === 'hood') { g.strokeStyle = shade(of.headColor || of.color || '#d64a33', 0.15); g.lineWidth = 5; g.beginPath(); g.arc(p.head[0] - 6, p.head[1] + 2, HR * 1.18, Math.PI * 0.9, Math.PI * 1.75); g.stroke(); }
@@ -261,6 +262,34 @@ function drawProp(g, prop, p, ink) {
 // world position of the head centre (for rings, labels, speech bubbles)
 export function headPos(o) { const p = o.pose || POSES.stand, s = (o.s ?? 1) * (o.outfit?.kid ? 0.72 : 1), f = o.facing ?? 1; let [x, y] = p.head; if (o.rot) { const [hx, hy] = p.hip; const c = Math.cos(o.rot), sn = Math.sin(o.rot); [x, y] = [hx + (x - hx) * c - (y - hy) * sn, hy + (x - hx) * sn + (y - hy) * c]; } return [o.x + x * f * s, o.y + y * s, 26 * s]; }
 
+
+// eye wear for the blue-eyes story: of.glow = eye colour (glowing irises), of.face === 'cloth' = linen blindfold with a knot
+export function eyeWear(g, hx, hy, r, of, front, closed) {
+  const fx = hx + (front ? 0 : r * 0.34), ey = hy - r * 0.08 - r * 0.08;
+  const xs = front ? [fx - r * 0.34, fx + r * 0.34] : [fx - r * 0.26, fx + r * 0.32];
+  if (of.glow && of.face !== 'cloth' && !closed) {
+    g.save(); g.globalCompositeOperation = 'lighter';
+    for (const x of xs) { const gr = g.createRadialGradient(x, ey, 0, x, ey, r * 0.55); gr.addColorStop(0, alpha(of.glow, 0.85)); gr.addColorStop(1, alpha(of.glow, 0)); g.fillStyle = gr; g.fillRect(x - r * 0.6, ey - r * 0.6, r * 1.2, r * 1.2); }
+    g.restore(); for (const x of xs) { circle(g, x, ey, r * (front ? 0.14 : 0.12), of.glow); circle(g, x, ey, r * 0.055, '#ffffff'); }
+  }
+  if (of.face === 'cloth') {
+    const c = of.clothColor || '#e8dcc4', burnt = of.burnt || 0, w = r * 0.42;
+    g.save();
+    if (front) { rr(g, -r * 1.02 + hx, ey - w / 2, r * 2.04, w, w * 0.3); g.fillStyle = c; g.fill();
+      g.strokeStyle = alpha('#8a7a5a', 0.55); g.lineWidth = r * 0.012; for (let k = 1; k < 6; k++) { g.beginPath(); g.moveTo(hx - r, ey - w / 2 + k * w / 6); g.lineTo(hx + r, ey - w / 2 + k * w / 6); g.stroke(); }
+      if (burnt) { g.fillStyle = alpha('#2a1a10', 0.85 * burnt); g.beginPath(); g.ellipse(hx + r * 0.7, ey + w * 0.25, r * 0.38, w * 0.5, 0.3, 0, 7); g.fill(); }
+      if (of.see) { const gr = g.createRadialGradient(0, 0, 0, 0, 0, 1); }
+    } else {
+      g.beginPath(); g.moveTo(hx - r * 0.98, ey - w * 0.55); g.quadraticCurveTo(hx + r * 0.4, ey - w * 0.75, hx + r * 1.03, ey - w * 0.45); g.lineTo(hx + r * 1.03, ey + w * 0.45); g.quadraticCurveTo(hx + r * 0.4, ey + w * 0.6, hx - r * 0.98, ey + w * 0.45); g.closePath(); g.fillStyle = c; g.fill();
+      // knot (three loops and a tuck) + tails at the back of the head
+      const kx = hx - r * 0.98; for (let k = 0; k < 3; k++) { g.strokeStyle = shade(c, -0.15 - k * 0.05); g.lineWidth = r * 0.09; g.beginPath(); g.ellipse(kx - r * 0.12, ey - r * 0.12 + k * r * 0.12, r * 0.16, r * 0.09, -0.4 + k * 0.4, 0, 7); g.stroke(); }
+      seg(g, [[kx, ey], [kx - r * 0.45, ey + r * 0.5], [kx - r * 0.6, ey + r * 0.85]], r * 0.11, shade(c, -0.1)); seg(g, [[kx, ey + r * 0.05], [kx - r * 0.2, ey + r * 0.62], [kx - r * 0.18, ey + r * 0.95]], r * 0.1, shade(c, -0.18));
+      if (burnt) { g.fillStyle = alpha('#2a1a10', 0.85 * burnt); g.beginPath(); g.ellipse(hx + r * 0.75, ey, r * 0.3, w * 0.45, 0, 0, 7); g.fill(); }
+    }
+    g.restore();
+  }
+}
+
 // ---------- giant close-up head (fills the frame) ----------
 // bigFace(g, cx, cy, r, { outfit, expr, talk, blink, look, rimColor, rimSide:-1|1, tilt })
 export function bigFace(g, cx, cy, r, o = {}) {
@@ -275,6 +304,7 @@ export function bigFace(g, cx, cy, r, o = {}) {
   circle(g, 0, 0, r, ink);
   if (of.head && !['hood', 'none'].includes(of.head)) drawHeadwear(g, { ...of, _ink: ink }, 0, 0, r, 'main');
   face(g, 0, 0, r, { expr: o.expr, talk: o.talk, blink: o.blink, look: o.look, front: true, override: o.face });
+  if (of.glow || of.face === 'cloth') eyeWear(g, 0, 0, r, of, true, o.blink || (EXPR[o.expr] || {}).eyes === 'closed');
   if (of.face === 'glasses') { g.strokeStyle = st.feature; g.lineWidth = r * 0.06; for (const dx of [-0.34, 0.34]) { g.beginPath(); g.arc(dx * r, -r * 0.16, r * 0.26, 0, Math.PI * 2); g.stroke(); } }
   if (of.face === 'sunglasses') { g.fillStyle = '#05060a'; rr(g, -r * 0.66, -r * 0.34, r * 0.6, r * 0.4, r * 0.12); g.fill(); rr(g, r * 0.06, -r * 0.34, r * 0.6, r * 0.4, r * 0.12); g.fill(); g.fillStyle = 'rgba(160,230,255,.6)'; g.fillRect(-r * 0.55, -r * 0.28, r * 0.12, r * 0.05); }
   g.restore();
