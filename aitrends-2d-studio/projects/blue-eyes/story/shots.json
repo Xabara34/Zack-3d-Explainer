@@ -1,0 +1,4981 @@
+{
+ "title": "What If You Got Eyes That Are 1 in a Billion",
+ "duration": 527.74,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.26,
+   "line": "Where I live, your eyes glow a color.",
+   "scene": "Black screen. Pairs of eyes blink open in the dark, row after row: red, green, gold and purple, hundreds of them, until a whole hall is a constellation of glowing eyes.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "hum",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.26,
+   "end": 6.32,
+   "line": "And that color is your power.",
+   "scene": "Extreme close-ups, one per beat: a red iris ignites like a match, a purple iris swirls, a gold iris flicks. Each one flares in its colour.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "flash",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "flash",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 6.32,
+   "end": 7.64,
+   "line": "Mine just stopped.",
+   "scene": "Arlo stands alone in the aisle, a cream linen cloth tied over his eyes. Everything around him drains to stillness; the dust stops mid-air.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "slowmo",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "slowmo",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.64,
+   "end": 9.9,
+   "line": "A spear of fire didn't dodge it.",
+   "scene": "Low-poly 3D: a spear of fire roars straight at the camera in slow motion, embers peeling off it, the hall a dark blur behind.",
+   "set": "hall",
+   "kind": "3D",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.5,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 9.9,
+   "end": 12.68,
+   "line": "Stopped it one inch from my face.",
+   "scene": "FREEZE: the fire spear hangs one inch from the cloth, its flames locked like orange glass. A thin blueprint dimension line reads 1 in.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s006",
+   "start": 12.68,
+   "end": 15.5,
+   "line": "And soon I'll stop the whole world.",
+   "scene": "God's-eye view: a dome of stillness ripples out from a tiny figure, over rooftops, the river and the hills, freezing birds, smoke and clouds.",
+   "set": "void",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 15.5,
+   "end": 17.74,
+   "line": "My eyes are under this cloth.",
+   "scene": "Giant close-up on Arlo: the cloth, its knot of three loops and a tuck, frayed threads stirring in the heat of the frozen fire.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 17.74,
+   "end": 20.1,
+   "line": "I promised my mother they'd stay there.",
+   "scene": "Warm flash-insert: a mother's hands tying the knot behind a small head. Soft golden light.",
+   "set": "home",
+   "kind": "INSERT",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s009",
+   "start": 20.1,
+   "end": 24.21,
+   "line": "Today, everyone sees them.",
+   "scene": "TITLE: WHAT IF YOU GOT EYES THAT ARE / 1 IN A BILLION? The '1' burns blue for a single frame.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s010",
+   "start": 24.21,
+   "end": 25.77,
+   "line": "Six days earlier.",
+   "scene": "Chapter card SIX DAYS EARLIER over a slow crane down into the town square at sunrise: cobbles, lanterns, a fountain and a cloaked statue in the centre.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 25.77,
+   "end": 28.09,
+   "line": "Red eyes lit ovens.",
+   "scene": "A baker with red eyes glances at a cold oven: whump, it roars to life. Bread glows.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.59,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s012",
+   "start": 28.09,
+   "end": 29.55,
+   "line": "Green eyes mended knees.",
+   "scene": "A kid sits crying over a scraped knee; a woman with green eyes kneels, and green light knits the scrape shut. The kid grins.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.77,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 29.55,
+   "end": 32.23,
+   "line": "Gold eyes saw trouble a breath early.",
+   "scene": "A gold-eyed man catches a falling teacup before it tips; a gold 'ghost' of the fall plays a breath ahead of reality.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.41,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 32.23,
+   "end": 34.59,
+   "line": "Purple eyes floated pianos.",
+   "scene": "A grand piano drifts across the street on violet light, three storeys up, over the heads of the crowd.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hum",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 34.59,
+   "end": 36.61,
+   "line": "So you learned to look up.",
+   "scene": "Low angle from the cobbles: every head in the square tilts up at the same time to watch the piano. Comic.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s016",
+   "start": 36.61,
+   "end": 39.45,
+   "line": "I'm Arlo. Nobody's seen my eyes since I was five.",
+   "scene": "Arlo (13, cream cloth over his eyes, rust-coloured scarf) weaves through the upward-looking crowd, the only one looking straight ahead. Name tag: ARLO BELL. Push in to his cloth on 'nobody's seen my eyes'.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 39.45,
+   "end": 41.17,
+   "line": "Not even me.",
+   "scene": "A cracked mirror: Arlo's reflection, cloth and all.",
+   "set": "home",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s018",
+   "start": 41.17,
+   "end": 44.97,
+   "line": "I see through the cloth fine. Only everything looks a little green.",
+   "scene": "POV through the linen: the square in soft focus through a woven texture, everything tinted green. The piano drifts overhead.",
+   "set": "square",
+   "kind": "POV",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hum",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s019",
+   "start": 44.97,
+   "end": 46.33,
+   "line": "No idea why.",
+   "scene": "Arlo shrugs at camera; a pigeon on the statue shrugs too.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s020",
+   "start": 46.33,
+   "end": 49.51,
+   "line": "At school, Madam Voss floated up a notice.",
+   "scene": "Classroom, morning light. Madam Voss (violet eyes, tall, grey bun) floats a paper notice off her desk and pins it to the board in violet light.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s021",
+   "start": 49.51,
+   "end": 50.45,
+   "line": "Reading day.",
+   "scene": "Insert: the notice. READING DAY, with the Crown's wax seal.",
+   "set": "school",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s022",
+   "start": 50.45,
+   "end": 54.17,
+   "line": "In six days we'd show our eyes to the Crown's registrar.",
+   "scene": "The class turns in their seats, eyes glowing. Arlo in the back row, cloth on.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s023",
+   "start": 54.17,
+   "end": 55.79,
+   "line": "Four colors on the list.",
+   "scene": "Data card: THE CROWN'S LIST: four glowing orbs (RED · GREEN · GOLD · PURPLE), each with a checkmark.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 55.79,
+   "end": 58.13,
+   "line": "Anything else leaves town with him.",
+   "scene": "A black carriage on a dark road, a small silhouette in its window looking back. It shrinks into fog.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "carpass",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s025",
+   "start": 58.13,
+   "end": 61.11,
+   "line": "Every color began with the first one.",
+   "scene": "The statue of the First One in the square: tall, hooded, a stone cloth over its eyes, one hand raised.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s026",
+   "start": 61.11,
+   "end": 62.47,
+   "line": "Nobody here knows what his was.",
+   "scene": "Slow push up the statue's chest to its face. Moss, pigeons and a crown of candles at its feet.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s027",
+   "start": 62.47,
+   "end": 65.59,
+   "line": "His statue wears a stone cloth like mine.",
+   "scene": "Split screen: the statue's stone cloth beside Arlo's linen cloth. Identical shape.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s028",
+   "start": 65.59,
+   "end": 70.75,
+   "line": "That evening in the rain, a cart threw a wall of water at me.",
+   "scene": "Evening rain, lamplit cobbled street. A horse cart thunders through a puddle and throws a wall of water at Arlo.",
+   "set": "street",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "rain",
+     "gain": -14
+    },
+    {
+     "at": 2.57,
+     "name": "carpass",
+     "gain": -8
+    },
+    {
+     "at": 3.21,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s029",
+   "start": 70.75,
+   "end": 72.71,
+   "line": "The water just hung there.",
+   "scene": "FREEZE: the water hangs in a curved wall, every droplet frozen; rain stops mid-fall across the whole street.",
+   "set": "street",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s030",
+   "start": 72.71,
+   "end": 75.25,
+   "line": "A curved wall of green glass beads.",
+   "scene": "Macro: the droplets are green glass beads with the lamplight trapped inside. Arlo's fingertip touches one and it rings.",
+   "set": "street",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s031",
+   "start": 75.25,
+   "end": 77.31,
+   "line": "One step, one second.",
+   "scene": "Arlo takes one step inside the stillness. A HUD stamps on: 1 STEP · 1 SECOND. Then the world drops back: splash.",
+   "set": "street",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.89,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.77,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s032",
+   "start": 77.31,
+   "end": 78.45,
+   "line": "Not a sound.",
+   "scene": "Arlo's face in the dead silence. Even the rain hiss cuts out.",
+   "set": "street",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s033",
+   "start": 78.45,
+   "end": 80.19,
+   "line": "I'd call it the Hush.",
+   "scene": "Typographic stamp: THE HUSH, letters like frozen raindrops.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s034",
+   "start": 80.19,
+   "end": 82.85,
+   "line": "A little red eyed boy saw and ran.",
+   "scene": "A small red-eyed boy in a doorway, mouth open. He turns and runs.",
+   "set": "street",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.49,
+     "name": "footstep",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s035",
+   "start": 82.85,
+   "end": 85.15,
+   "line": "I took one drop home in a jar.",
+   "scene": "A jam jar on a shelf at home, one raindrop floating in its centre and refusing to fall.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s036",
+   "start": 85.15,
+   "end": 88.13,
+   "line": "It didn't fall. Not until Reading day.",
+   "scene": "The drop hovers; Arlo taps the glass; still nothing.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s037",
+   "start": 88.13,
+   "end": 91.29,
+   "line": "Mom tied my knot fresh, three loops and a tuck.",
+   "scene": "Morning kitchen. Mom (green scarf, healer's satchel) ties Arlo's cloth fresh with her own eyes closed. A blueprint diagram of the knot: three loops and a tuck.",
+   "set": "home",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s038",
+   "start": 91.29,
+   "end": 93.09,
+   "line": "And never once opened her eyes.",
+   "scene": "Mom's face: eyes closed, serene. She has done this a thousand times.",
+   "set": "home",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s039",
+   "start": 93.09,
+   "end": 95.45,
+   "line": "I figured mine were awful.",
+   "scene": "Arlo, small at the table, looking down.",
+   "set": "home",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s040",
+   "start": 95.45,
+   "end": 98.41,
+   "line": "She first tied it when I was five. Eyes squeezed shut.",
+   "scene": "Storybook flashback (warm ink, paper texture): a five-year-old Arlo; Mom kneels, eyes squeezed shut, tying the cloth.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s041",
+   "start": 98.41,
+   "end": 102.19,
+   "line": "Keep it on, no matter who asks. Until I tell you.",
+   "scene": "Mom close to little Arlo, holding his cheeks.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "Keep it on, no matter who asks. Until I tell you.",
+      "at": 98.56,
+      "to": 102.34
+     }
+    ]
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s042",
+   "start": 102.19,
+   "end": 104.75,
+   "line": "Every night since, she's asked one thing.",
+   "scene": "Bedroom at night, moonlight. Mom sits on the bed edge, hand on Arlo's.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s043",
+   "start": 104.75,
+   "end": 106.07,
+   "line": "What did you see today?",
+   "scene": "Mom, eyes closed, smiling.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "What did you see today?",
+      "at": 104.9,
+      "to": 106.22
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s044",
+   "start": 106.07,
+   "end": 110.97,
+   "line": "That night, for the first time, I lied. Nothing. Just rain.",
+   "scene": "Arlo's face. Behind him on the shelf the floating raindrop glows in its jar.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "Nothing. Just rain.",
+      "at": 109.4,
+      "to": 111.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s045",
+   "start": 110.97,
+   "end": 112.19,
+   "line": "Day two.",
+   "scene": "Chapter card DAY TWO with the cloth's thread counter appearing: 12 threads.",
+   "set": "alley",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "tick",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "tick",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 112.19,
+   "end": 115.61,
+   "line": "That boy had told his big brother, Dax.",
+   "scene": "The little red-eyed boy points; looming behind him, his big brother Dax (15, red eyes, smouldering knuckles). Name tag: DAX.",
+   "set": "alley",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s047",
+   "start": 115.61,
+   "end": 117.33,
+   "line": "Red eyes, short fuse.",
+   "scene": "Insert: a fuse sparks and burns down to nothing. Dax's fist ignites.",
+   "set": "alley",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -12
+    },
+    {
+     "at": 1.49,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s048",
+   "start": 117.33,
+   "end": 119.35,
+   "line": "He cornered me behind the school.",
+   "scene": "The narrow alley behind the school: bins, laundry lines, a dripping gutter. Dax backs Arlo against the wall.",
+   "set": "alley",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s049",
+   "start": 119.35,
+   "end": 123.13,
+   "line": "My brother says you stopped the rain. Show me.",
+   "scene": "Over Arlo's shoulder: Dax leans in, fist glowing.",
+   "set": "alley",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DAX",
+      "text": "My brother says you stopped the rain. Show me.",
+      "at": 119.5,
+      "to": 122.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s050",
+   "start": 123.13,
+   "end": 126.45,
+   "line": "He grabbed for the knot and his hand hung a hair from it.",
+   "scene": "FREEZE: Dax's hand hangs a hair from the knot. The alley goes green and silent.",
+   "set": "alley",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s051",
+   "start": 126.45,
+   "end": 128.33,
+   "line": "Two steps, two seconds.",
+   "scene": "Arlo slips sideways out of reach. HUD: 2 STEPS · 2 SECONDS.",
+   "set": "alley",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.59,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.51,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s052",
+   "start": 128.33,
+   "end": 130.23,
+   "line": "This time I meant it.",
+   "scene": "Arlo close-up, jaw set.",
+   "set": "alley",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s053",
+   "start": 130.23,
+   "end": 131.55,
+   "line": "Two snapped threads.",
+   "scene": "Macro of the cloth: two threads ping apart.",
+   "set": "alley",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s054",
+   "start": 131.55,
+   "end": 133.21,
+   "line": "One for every hush.",
+   "scene": "Thread counter: 12 → 10, two threads drawn as burnt-out lines.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 133.21,
+   "end": 135.31,
+   "line": "Ten left. Five days to go.",
+   "scene": "The counter reads 10 THREADS · 5 DAYS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 135.31,
+   "end": 137.25,
+   "line": "And what would happen at zero?",
+   "scene": "The counter spins down to 0 and a dark question mark fills the frame.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 137.25,
+   "end": 138.53,
+   "line": "Day three.",
+   "scene": "Chapter card DAY THREE. A crowded morning market: striped awnings, fruit pyramids, hanging lanterns, purple-eyed porters floating crates overhead.",
+   "set": "market",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s058",
+   "start": 138.53,
+   "end": 141.75,
+   "line": "At Mom's market stall, she undercharged everyone.",
+   "scene": "Mom's healer stall: herbs, bandages. She heals a man's hand and waves away his coins.",
+   "set": "market",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s059",
+   "start": 141.75,
+   "end": 144.63,
+   "line": "A healer always gives a little of herself away.",
+   "scene": "Mom smiles at Arlo, giving a customer back her coin.",
+   "set": "market",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "A healer always gives a little of herself away.",
+      "at": 141.9,
+      "to": 144.78
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s060",
+   "start": 144.63,
+   "end": 147.93,
+   "line": "Then a purple eyed porter, floating crates overhead,",
+   "scene": "A porter floats a tower of crates over the crowd in violet light, then wrinkles his nose.",
+   "set": "market",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s061",
+   "start": 147.93,
+   "end": 149.23,
+   "line": "sneezed.",
+   "scene": "Porter's face: AH-CHOO! His violet eyes snap shut.",
+   "set": "market",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s062",
+   "start": 149.23,
+   "end": 152.63,
+   "line": "They came down on a little girl who hadn't looked up.",
+   "scene": "The crates plunge toward a little girl who is looking at a doll, not up.",
+   "set": "market",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s063",
+   "start": 152.63,
+   "end": 154.23,
+   "line": "The hush snapped out.",
+   "scene": "FREEZE: a green shockwave and the whole market locks. Crates, flying apples and a startled bird all hang in the air.",
+   "set": "market",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s064",
+   "start": 154.23,
+   "end": 156.15,
+   "line": "Four steps, three seconds.",
+   "scene": "Arlo runs under the hanging crates. HUD: 4 STEPS · 3 SECONDS.",
+   "set": "market",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.69,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.59,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s065",
+   "start": 156.15,
+   "end": 158.33,
+   "line": "The crates hung over her like a roof.",
+   "scene": "Low angle from the girl's height: the crates hang above her like a wooden roof.",
+   "set": "market",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s066",
+   "start": 158.33,
+   "end": 160.89,
+   "line": "I grabbed her hand and she moved with me.",
+   "scene": "Arlo grabs the girl's hand; colour floods back into her and she blinks, alive inside the stillness.",
+   "set": "market",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.13,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s067",
+   "start": 160.89,
+   "end": 163.55,
+   "line": "Anyone whose hand I hold moves in my hush.",
+   "scene": "Rule card: THE HUSH: RULE 1. Hold a hand, and they move with you. Two figures linked inside a dome.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 163.55,
+   "end": 165.81,
+   "line": "The crates crashed onto empty stones.",
+   "scene": "The world snaps back. The crates smash onto empty stones where she stood, splinters everywhere.",
+   "set": "market",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s069",
+   "start": 165.81,
+   "end": 169.09,
+   "line": "And every face in the market turned to the boy with the cloth.",
+   "scene": "Slow dolly: every head in the market turns, a wall of glowing eyes on the boy with the cloth.",
+   "set": "market",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hum",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s070",
+   "start": 169.09,
+   "end": 172.03,
+   "line": "A gold eyed girl pulled me aside. Juno.",
+   "scene": "A girl with gold eyes (13, braid, satchel of books) yanks Arlo behind a stall. Name tag: JUNO.",
+   "set": "market",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s071",
+   "start": 172.03,
+   "end": 175.45,
+   "line": "I saw them land on her. Then you changed it.",
+   "scene": "Juno close-up, intense.",
+   "set": "market",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "JUNO",
+      "text": "I saw them land on her. Then you changed it.",
+      "at": 172.18,
+      "to": 175.6
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s072",
+   "start": 175.45,
+   "end": 177.21,
+   "line": "And your next move is blank.",
+   "scene": "Juno's gold vision: a book whose pages flip, all blank.",
+   "set": "market",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "JUNO",
+      "text": "And your next move is blank.",
+      "at": 175.6,
+      "to": 177.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s073",
+   "start": 177.21,
+   "end": 179.37,
+   "line": "Like a page nobody wrote.",
+   "scene": "Juno stares at him, curious and a little scared.",
+   "set": "market",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "JUNO",
+      "text": "Like a page nobody wrote.",
+      "at": 177.36,
+      "to": 179.52
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s074",
+   "start": 179.37,
+   "end": 182.55,
+   "line": "That evening a black carriage rolled into the square.",
+   "scene": "Low-poly 3D: a black carriage with gold trim rolls into the dusk square past the statue, its lanterns swinging.",
+   "set": "square",
+   "kind": "3D",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "carpass",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s075",
+   "start": 182.55,
+   "end": 184.75,
+   "line": "The registrar had come early.",
+   "scene": "The carriage window: two gold eyes glow in the dark inside.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s076",
+   "start": 184.75,
+   "end": 190.39,
+   "line": "Day four. Behind the school. Control it before reading day, Juno said.",
+   "scene": "DAY FOUR. Juno with a pocket watch and a chalk line on the cobbles, coaching.",
+   "set": "alley",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "JUNO",
+      "text": "Control it before Reading Day.",
+      "at": 187.56,
+      "to": 189.68
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s077",
+   "start": 190.39,
+   "end": 194.61,
+   "line": "Eight steps, six seconds, until Dax found us.",
+   "scene": "Training montage: Arlo inside the hush, pacing off steps along the chalk. HUD climbs: 8 STEPS · 6 SECONDS.",
+   "set": "alley",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": 1.31,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s078",
+   "start": 194.61,
+   "end": 198.85,
+   "line": "I'll burn that rag off your face, he said, and lit his fist.",
+   "scene": "Dax rounds the corner, fist igniting.",
+   "set": "alley",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.59,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DAX",
+      "text": "I'll burn that rag off your face.",
+      "at": 194.76,
+      "to": 196.96
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s079",
+   "start": 198.85,
+   "end": 203.11,
+   "line": "It stopped a finger from my cheek, but not before it scorched the cloth.",
+   "scene": "FREEZE: the burning fist hangs a finger from Arlo's cheek; the cloth's edge is already blackened and smoking.",
+   "set": "alley",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s080",
+   "start": 203.11,
+   "end": 204.67,
+   "line": "Five threads left.",
+   "scene": "The thread counter, scorched: 5 THREADS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 204.67,
+   "end": 209.57,
+   "line": "That night, Mom stood at my shelf in the dark, touching my raindrop jar.",
+   "scene": "Dark bedroom. Mom stands at the shelf, fingertips on the glowing raindrop jar, her back to the door.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s082",
+   "start": 209.57,
+   "end": 211.51,
+   "line": "Arlo, is that you?",
+   "scene": "Mom turns her head, but not toward him.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "Arlo, is that you?",
+      "at": 209.72,
+      "to": 211.66
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s083",
+   "start": 211.51,
+   "end": 213.97,
+   "line": "I was standing right in front of her.",
+   "scene": "Arlo stands a foot in front of her. She looks past him.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s084",
+   "start": 213.97,
+   "end": 218.57,
+   "line": "I waved my hand in front of her eyes. She didn't blink.",
+   "scene": "Arlo's hand waves in front of her open eyes. They are milky and still. No blink.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s085",
+   "start": 218.57,
+   "end": 221.27,
+   "line": "Mom, can you see me?",
+   "scene": "Arlo's face, frightened.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "Mom, can you see me?",
+      "at": 218.72,
+      "to": 221.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s086",
+   "start": 221.27,
+   "end": 226.11,
+   "line": "No, love, she said. Not since the night I tied your cloth.",
+   "scene": "Mom's face in moonlight, calm and sad.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "No, love. Not since the night I tied your cloth.",
+      "at": 221.42,
+      "to": 224.62
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s087",
+   "start": 226.11,
+   "end": 229.53,
+   "line": "The night my color woke, the whole town stopped.",
+   "scene": "Storybook flashback, blue night: the whole town frozen. Smoke stands still from chimneys and a cat hangs mid-leap.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "freeze",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s088",
+   "start": 229.53,
+   "end": 232.55,
+   "line": "All but us. I was holding her hand.",
+   "scene": "Inside a house: young Mom holds little Arlo's hand, the only two who move.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s089",
+   "start": 232.55,
+   "end": 236.49,
+   "line": "Then, in a town where nothing moved, someone came knocking.",
+   "scene": "Down the frozen street a tall shadow walks, unhurried, hat low.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s090",
+   "start": 236.49,
+   "end": 238.75,
+   "line": "Three knocks at every door.",
+   "scene": "KNOCK. KNOCK. KNOCK. The shadow knocks at each door, drawing closer. Each knock shakes the frame.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 1.05,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 1.67,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s091",
+   "start": 238.75,
+   "end": 243.33,
+   "line": "Coming closer. She poured her sight into the linen and bound my eyes.",
+   "scene": "Mom presses the linen to her eyes; green light pours out of them into the cloth, then she binds it over Arlo's eyes.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.07,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s092",
+   "start": 243.33,
+   "end": 246.37,
+   "line": "Before the knocks reached ours, the town woke.",
+   "scene": "The town unfreezes: smoke rises, the cat lands. The shadow is gone.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.83,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s093",
+   "start": 246.37,
+   "end": 249.61,
+   "line": "The knocking stopped and she never saw again.",
+   "scene": "Young Mom's eyes, now grey and empty, the green gone. She holds her son.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s094",
+   "start": 249.61,
+   "end": 252.47,
+   "line": "You've been seeing through my eyes, she said.",
+   "scene": "Back to now. Mom's face.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "You've been seeing through my eyes.",
+      "at": 249.76,
+      "to": 251.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s095",
+   "start": 252.47,
+   "end": 254.71,
+   "line": "So that's why the world was green.",
+   "scene": "Arlo's green-tinted POV of his mother. Realisation: the green was her colour.",
+   "set": "bedroom",
+   "kind": "POV",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s096",
+   "start": 254.71,
+   "end": 259.09,
+   "line": "Eight years of what did you see today? I never once guessed.",
+   "scene": "Quick montage of nights: Mom asking, eight seasons flickering past the window.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s097",
+   "start": 259.09,
+   "end": 260.77,
+   "line": "It was how she saw.",
+   "scene": "Arlo's face, a tear soaking into the cloth.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s098",
+   "start": 260.77,
+   "end": 263.89,
+   "line": "I grabbed the knot. Then take your sight back.",
+   "scene": "Arlo reaches for the knot.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "Then take your sight back.",
+      "at": 262.24,
+      "to": 264.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s099",
+   "start": 263.89,
+   "end": 269.97,
+   "line": "She caught my hands. If it comes off, the world stops. And whoever knocked finds you.",
+   "scene": "Mom catches his wrists, firm.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "If it comes off, the world stops. And whoever knocked finds you.",
+      "at": 265.38,
+      "to": 270.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s100",
+   "start": 269.97,
+   "end": 275.49,
+   "line": "So I kept it on. Three more days, I kept my mother in the dark.",
+   "scene": "Wide and quiet: mother and son on the bed in the dark, the raindrop's glow between them.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s101",
+   "start": 275.49,
+   "end": 279.29,
+   "line": "Day five. A knock at our door. Just one.",
+   "scene": "DAY FIVE. The front door: a single KNOCK shakes the frame.",
+   "set": "home",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 1.99,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s102",
+   "start": 279.29,
+   "end": 280.89,
+   "line": "Mom still flinched.",
+   "scene": "Mom flinches at the sound.",
+   "set": "home",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s103",
+   "start": 280.89,
+   "end": 284.25,
+   "line": "The registrar, Grain. Gold eyes.",
+   "scene": "Door open: Registrar Grain (very tall, black coat, gold eyes, silver chain of office). Name tag: GRAIN, CROWN REGISTRAR.",
+   "set": "home",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s104",
+   "start": 284.25,
+   "end": 288.35,
+   "line": "Mom filled the doorway. My son has no color, sir.",
+   "scene": "Mom blocks the doorway with her body.",
+   "set": "home",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "My son has no color, sir.",
+      "at": 286.1,
+      "to": 288.5
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s105",
+   "start": 288.35,
+   "end": 291.97,
+   "line": "Grain smiled. I saw that lie coming, Madam.",
+   "scene": "Grain's thin smile, gold eyes flickering ahead.",
+   "set": "home",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GRAIN",
+      "text": "I saw that lie coming, Madam.",
+      "at": 289.6,
+      "to": 292.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s106",
+   "start": 291.97,
+   "end": 297.17,
+   "line": "Upstairs, my raindrop jar slid off its shelf. I stopped it a hair from the floor.",
+   "scene": "Upstairs: the jar slides off the shelf and freezes a hair above the floorboards. Arlo, crouched, hand out.",
+   "set": "bedroom",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s107",
+   "start": 297.17,
+   "end": 298.87,
+   "line": "Grain looked up at the ceiling.",
+   "scene": "Grain tilts his head up at the ceiling, as if he can see through it.",
+   "set": "home",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hum",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s108",
+   "start": 298.87,
+   "end": 302.49,
+   "line": "I can read everyone in this town except your boy.",
+   "scene": "Grain close-up, gold eyes narrowing.",
+   "set": "home",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GRAIN",
+      "text": "I can read everyone in this town except your boy.",
+      "at": 299.02,
+      "to": 302.64
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s109",
+   "start": 302.49,
+   "end": 305.77,
+   "line": "Reading day. Then he goes first.",
+   "scene": "Over Mom's shoulder: Grain puts his hat back on.",
+   "set": "home",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GRAIN",
+      "text": "Reading day. Then he goes first.",
+      "at": 302.64,
+      "to": 305.34
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s110",
+   "start": 305.77,
+   "end": 307.45,
+   "line": "Day six. Midnight.",
+   "scene": "DAY SIX · MIDNIGHT. The moonlit square, empty. Arlo and Juno by the fountain.",
+   "set": "square",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s111",
+   "start": 307.45,
+   "end": 309.65,
+   "line": "My cloth thin as mist.",
+   "scene": "The cloth is almost transparent, 1 thread holding.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 309.65,
+   "end": 311.79,
+   "line": "How far would it go?",
+   "scene": "Arlo looks out across the square. Juno beside him.",
+   "set": "square",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s113",
+   "start": 311.79,
+   "end": 313.17,
+   "line": "Juno grabbed my hand.",
+   "scene": "Juno's hand grabs his.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s114",
+   "start": 313.17,
+   "end": 317.05,
+   "line": "The whole square stopped.",
+   "scene": "Low-poly 3D crane: the hush ripples across the square. Pigeons freeze mid-flight, the fountain freezes into glass arches and the lantern flames lock.",
+   "set": "square",
+   "kind": "3D",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s115",
+   "start": 317.05,
+   "end": 318.89,
+   "line": "Pigeons hung like paper.",
+   "scene": "Pigeons hang in the air like paper cut-outs; Juno touches one and laughs silently.",
+   "set": "square",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s116",
+   "start": 318.89,
+   "end": 321.29,
+   "line": "The fountain stood in glass arches.",
+   "scene": "The fountain's water stands in curved glass arches with moonlight inside.",
+   "set": "square",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s117",
+   "start": 321.29,
+   "end": 324.75,
+   "line": "The statue's stone knot was three loops and a tuck.",
+   "scene": "Push in on the back of the statue's head: the stone knot is three loops and a tuck.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s118",
+   "start": 324.75,
+   "end": 326.05,
+   "line": "My mother's knot.",
+   "scene": "Blueprint: the stone knot and Mom's knot overlay and match exactly.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 326.05,
+   "end": 332.73,
+   "line": "Thirty steps, ten seconds, all mine, right up to its edge and never past it.",
+   "scene": "Top-down: the hush dome drawn as a glowing circle on the cobbles, 30 STEPS · 10 SECONDS. Arlo walks to its edge and stops.",
+   "set": "square",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": 1.37,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s120",
+   "start": 332.73,
+   "end": 336.07,
+   "line": "Then across the square, a door clicked shut.",
+   "scene": "Across the frozen square a door swings shut. Click.",
+   "set": "square",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.73,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s121",
+   "start": 336.07,
+   "end": 338.59,
+   "line": "Nothing moves in my hush but us.",
+   "scene": "Arlo whips toward the sound, terrified. Juno grips tighter.",
+   "set": "square",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s122",
+   "start": 338.59,
+   "end": 341.17,
+   "line": "Somebody just did.",
+   "scene": "The door. Under it, a thin line of blue light fades out.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "heartbeat",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "heartbeat",
+   "grade": "green",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 341.17,
+   "end": 345.77,
+   "line": "Reading Day. A thousand glowing eyes under a dry old roof.",
+   "scene": "Low-poly 3D establishing shot: the great Reading Hall, timber roof and four colour banners, a thousand glowing eyes on tiered benches.",
+   "set": "hall",
+   "kind": "3D",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s124",
+   "start": 345.77,
+   "end": 347.67,
+   "line": "Mom sat in the back row.",
+   "scene": "Mom in the very back row, under a huge roof beam, eyes open and unseeing.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s125",
+   "start": 347.67,
+   "end": 352.77,
+   "line": "Madame Voss called my name. Arlo Bell. Untie the cloth, please.",
+   "scene": "Madam Voss on the stage with Grain behind her, a scroll in her hand.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "VOSS",
+      "text": "Arlo Bell. Untie the cloth, please.",
+      "at": 349.78,
+      "to": 352.92
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s126",
+   "start": 352.77,
+   "end": 354.83,
+   "line": "I made a promise, I said.",
+   "scene": "Arlo on the stage, small under the banners.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "I made a promise.",
+      "at": 352.92,
+      "to": 354.28
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s127",
+   "start": 354.83,
+   "end": 355.95,
+   "line": "They laughed.",
+   "scene": "The benches erupt in laughter, glowing eyes squinting.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "applause",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s128",
+   "start": 355.95,
+   "end": 358.29,
+   "line": "Dax grinned. Let me help.",
+   "scene": "Dax stands up in the front row, fist igniting.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DAX",
+      "text": "Let me help.",
+      "at": 357.26,
+      "to": 358.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s129",
+   "start": 358.29,
+   "end": 361.99,
+   "line": "He hurled his fire at my eyes.",
+   "scene": "The callback: the same 3D spear of fire, now seen from the side, flying at the stage.",
+   "set": "hall",
+   "kind": "3D",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s130",
+   "start": 361.99,
+   "end": 364.29,
+   "line": "It stopped one inch from the cloth.",
+   "scene": "FREEZE: one inch from the cloth. The same frame as the opening, now in full context.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s131",
+   "start": 364.29,
+   "end": 366.47,
+   "line": "The laughing stopped too.",
+   "scene": "Silence. A thousand eyes stare.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s132",
+   "start": 366.47,
+   "end": 368.33,
+   "line": "Madame Voss stepped back.",
+   "scene": "Voss steps back, violet eyes wide. Grain leans forward.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s133",
+   "start": 368.33,
+   "end": 370.97,
+   "line": "Dax screamed and threw everything he had.",
+   "scene": "Dax screams and hurls fire with both arms, wild.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 0.7,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s134",
+   "start": 370.97,
+   "end": 373.37,
+   "line": "It went wild into the old roof.",
+   "scene": "The fireballs veer up into the dry timber roof.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s135",
+   "start": 373.37,
+   "end": 375.49,
+   "line": "The roof went up like straw.",
+   "scene": "The roof catches like straw: a river of fire races along the rafters and people scream.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -8
+    },
+    {
+     "at": 0.6,
+     "name": "murmur",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s136",
+   "start": 375.49,
+   "end": 378.83,
+   "line": "The back row. Juno screamed a breath early.",
+   "scene": "Juno's gold eyes flare as she sees it a breath early, and screams.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s137",
+   "start": 378.83,
+   "end": 382.77,
+   "line": "The great beam over the back row cracked right over my mother.",
+   "scene": "The giant roof beam over the back row cracks, right over Mom.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.23,
+     "name": "impact",
+     "gain": -4
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s138",
+   "start": 382.77,
+   "end": 385.29,
+   "line": "I threw the hush out as far as it went.",
+   "scene": "Arlo throws his arms out and the green dome races up the aisles.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "freeze",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "green"
+  },
+  {
+   "id": "s139",
+   "start": 385.29,
+   "end": 388.18,
+   "line": "Thirty steps. Her row was fifty.",
+   "scene": "Diagram of the hall: the hush circle reaches 30 STEPS; Mom's row is at 50. A red gap of 20 steps between them.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.43,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s140",
+   "start": 388.18,
+   "end": 390.47,
+   "line": "Ten seconds. Nine.",
+   "scene": "A countdown HUD: 10… 9… The frozen beam hangs over Mom's head.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "tick",
+     "gain": -8
+    },
+    {
+     "at": 1.22,
+     "name": "tick",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "green"
+  },
+  {
+   "id": "s141",
+   "start": 390.47,
+   "end": 392.45,
+   "line": "The promise held tighter than the knot.",
+   "scene": "Arlo's fingers on the knot, trembling. He doesn't pull.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "heartbeat",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "heartbeat",
+   "grade": "green",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 392.45,
+   "end": 397.61,
+   "line": "The hush ran out, the beam tore loose, and Madam Voss caught it in violet light.",
+   "scene": "The world restarts. The beam tears loose and Madam Voss catches it in a column of violet light.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 4.55,
+     "name": "hum",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s143",
+   "start": 397.61,
+   "end": 399.27,
+   "line": "She couldn't hold it long.",
+   "scene": "Voss straining, the light flickering.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s144",
+   "start": 399.27,
+   "end": 404.61,
+   "line": "Then Mom stood blind in the smoke. Arlo, what do you see?",
+   "scene": "Mom stands in the smoke, blind, turning her head toward his voice.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "Arlo, what do you see?",
+      "at": 402.54,
+      "to": 404.32
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s145",
+   "start": 404.61,
+   "end": 409.03,
+   "line": "Fire. I told her the truth for once. Right over you.",
+   "scene": "Arlo, honest at last.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "Fire.",
+      "at": 404.76,
+      "to": 405.24
+     },
+     {
+      "who": "ARLO",
+      "text": "Right over you.",
+      "at": 407.92,
+      "to": 409.18
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s146",
+   "start": 409.03,
+   "end": 413.65,
+   "line": "I'm telling you now, she called. Take it off, love.",
+   "scene": "Mom, smiling through the smoke.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "I'm telling you now. Take it off, love.",
+      "at": 409.18,
+      "to": 412.1
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s147",
+   "start": 413.65,
+   "end": 414.69,
+   "line": "One pull.",
+   "scene": "Macro: Arlo's fingers pull the knot. Three loops and a tuck come undone.",
+   "set": "hall",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s148",
+   "start": 414.69,
+   "end": 422.05,
+   "line": "The last thread gave and the whole world went still. Blue.",
+   "scene": "WHITE FLASH, then the whole world freezes, and it's BLUE: the green grade shatters away. Fire, smoke and the falling beam all hang in blue stillness.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": "scope",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -6
+    },
+    {
+     "at": 3.97,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "freeze",
+   "grade": "blue"
+  },
+  {
+   "id": "s149",
+   "start": 422.05,
+   "end": 425.63,
+   "line": "My own eyes looking back at me from the hanging fire.",
+   "scene": "Arlo's eyes are finally seen: blazing BLUE, reflected in a glassy hanging flame.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 425.63,
+   "end": 429.09,
+   "line": "No more green. I was seeing with my own eyes.",
+   "scene": "His true POV: the hall in sharp, true colour, no cloth texture, no green.",
+   "set": "hall",
+   "kind": "POV",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s151",
+   "start": 429.09,
+   "end": 431.89,
+   "line": "I carried them clear of the still fire.",
+   "scene": "Arlo carries frozen people out of the fire zone one by one, each moving as he holds them.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue"
+  },
+  {
+   "id": "s152",
+   "start": 431.89,
+   "end": 437.79,
+   "line": "An old man, two boys, Dax, eyes squeezed shut, small as his brother.",
+   "scene": "Montage: an old man; two boys; then Dax, eyes squeezed shut, small and scared like his little brother.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue"
+  },
+  {
+   "id": "s153",
+   "start": 437.79,
+   "end": 441.63,
+   "line": "Last, I climbed to the back row and took my mother's hand.",
+   "scene": "Arlo climbs the benches to the back row and takes his mother's hand.",
+   "set": "hall",
+   "kind": "HUSH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue"
+  },
+  {
+   "id": "s154",
+   "start": 441.63,
+   "end": 442.77,
+   "line": "She moved.",
+   "scene": "Her fingers close around his.",
+   "set": "hall",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s155",
+   "start": 442.77,
+   "end": 449.23,
+   "line": "She opened her eyes, green again, bright as leaves, and looking right at me.",
+   "scene": "Mom's eyes open: green again, bright as leaves, looking right at him.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.65,
+     "name": "powerup",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s156",
+   "start": 449.23,
+   "end": 450.89,
+   "line": "What do you see? I asked.",
+   "scene": "Arlo, blue eyes wet.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "ARLO",
+      "text": "What do you see?",
+      "at": 449.38,
+      "to": 450.14
+     }
+    ]
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s157",
+   "start": 450.89,
+   "end": 456.27,
+   "line": "She touched my face the way she always had.",
+   "scene": "Mom touches his face with both hands, the frozen fire glowing around them.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s158",
+   "start": 456.27,
+   "end": 457.55,
+   "line": "You, she said.",
+   "scene": "Mom, crying, smiling.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MOM",
+      "text": "You.",
+      "at": 456.42,
+      "to": 456.76
+     }
+    ]
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s159",
+   "start": 457.55,
+   "end": 462.93,
+   "line": "I led her clear and let the world go. The beam crashed onto empty seats.",
+   "scene": "Arlo leads her out and lets the world go: the beam crashes onto empty seats in an explosion of sparks.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.91,
+     "name": "impact",
+     "gain": -4
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s160",
+   "start": 462.93,
+   "end": 465.63,
+   "line": "To everyone else, no time had passed.",
+   "scene": "To the crowd, the people simply appeared outside the fire, safe in a blink.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s161",
+   "start": 465.63,
+   "end": 468.83,
+   "line": "At home, my raindrop finally fell.",
+   "scene": "Cut home: in the empty bedroom, the raindrop finally falls. Plip.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 2.45,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s162",
+   "start": 468.83,
+   "end": 470.81,
+   "line": "Every eye in the hall was on mine.",
+   "scene": "A thousand glowing eyes turn on two blue ones.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s163",
+   "start": 470.81,
+   "end": 475.97,
+   "line": "Madame Voss turned to the banners. The list stops at gold.",
+   "scene": "Voss turns to the four banners: red, green, gold, purple.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "VOSS",
+      "text": "The list stops at gold.",
+      "at": 472.98,
+      "to": 475.62
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s164",
+   "start": 475.97,
+   "end": 477.53,
+   "line": "The first one's color.",
+   "scene": "The statue in the square at dawn; under its stone cloth, a faint blue glow.",
+   "set": "square",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s165",
+   "start": 477.53,
+   "end": 480.43,
+   "line": "Grain breathed. Nobody's seen it since.",
+   "scene": "Grain, awed and hungry.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GRAIN",
+      "text": "Nobody's seen it since.",
+      "at": 479.02,
+      "to": 480.58
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s166",
+   "start": 480.43,
+   "end": 483.21,
+   "line": "He snapped his fingers. Take the boy.",
+   "scene": "Grain snaps his fingers.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.79,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GRAIN",
+      "text": "Take the boy.",
+      "at": 482.46,
+      "to": 483.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s167",
+   "start": 483.21,
+   "end": 484.95,
+   "line": "Guards came over the benches.",
+   "scene": "Crown guards with gold-eyed visors vault the benches.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s168",
+   "start": 484.95,
+   "end": 486.97,
+   "line": "Mom stepped in front of me.",
+   "scene": "Mom steps between Arlo and the guards, arms wide.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s169",
+   "start": 486.97,
+   "end": 493.61,
+   "line": "Then three knocks shook the great doors and the world went still again.",
+   "scene": "The great doors shudder: KNOCK. KNOCK. KNOCK. Dust falls, and the whole hall freezes blue again.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.59,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 1.11,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 1.45,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 6.01,
+     "name": "freeze",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s170",
+   "start": 493.61,
+   "end": 495.05,
+   "line": "Not because of me.",
+   "scene": "Arlo looks at his own hands, confused. It isn't him.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s171",
+   "start": 495.05,
+   "end": 497.77,
+   "line": "Mom froze, one arm across me.",
+   "scene": "Mom frozen mid-step, one arm across him.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s172",
+   "start": 497.77,
+   "end": 502.15,
+   "line": "Nothing moved but the doors and me.",
+   "scene": "The great doors creak open by themselves; blue light spills in.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hum",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s173",
+   "start": 502.15,
+   "end": 504.43,
+   "line": "A tall man walked in, hat low.",
+   "scene": "A tall silhouette in a long coat and a low-brimmed hat walks up the aisle between frozen people.",
+   "set": "hall",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "footstep",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s174",
+   "start": 504.43,
+   "end": 509.33,
+   "line": "Round his neck, an old frayed cloth, three loops and a tuck.",
+   "scene": "Round his neck, an old frayed cloth tied in three loops and a tuck.",
+   "set": "hall",
+   "kind": "INSERT",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s175",
+   "start": 509.33,
+   "end": 513.15,
+   "line": "He lifted my burnt cloth and looked at my mother a long time.",
+   "scene": "He picks up Arlo's burnt cloth and looks at frozen Mom for a long time.",
+   "set": "hall",
+   "kind": "MED",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s176",
+   "start": 513.15,
+   "end": 515.61,
+   "line": "She still ties it, the way I taught her.",
+   "scene": "Over Arlo's shoulder: the stranger, hat shadowing his face.",
+   "set": "hall",
+   "kind": "OTS",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "STRANGER",
+      "text": "She still ties it, the way I taught her.",
+      "at": 513.3,
+      "to": 515.76
+     }
+    ]
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s177",
+   "start": 515.61,
+   "end": 518.45,
+   "line": "He tipped back his hat. Blue.",
+   "scene": "He tips back his hat. His eyes are BLUE.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.55,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s178",
+   "start": 518.45,
+   "end": 521.77,
+   "line": "He had my eyes, or I had his.",
+   "scene": "Split screen: Arlo's blue eyes and the man's blue eyes, identical.",
+   "set": "hall",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "blue",
+   "amb": {
+    "name": "murmur",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s179",
+   "start": 521.77,
+   "end": 527.74,
+   "line": "Subscribe and I'll see you in part two, with my own eyes.",
+   "scene": "End card: 'PART 2' with a blue eye opening, a subscribe button, and the knot drawing itself.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.5,
+   "end": 20.1
+  },
+  {
+   "start": 20.1,
+   "mood": "epic",
+   "intensity": 0.55,
+   "end": 24.21
+  },
+  {
+   "start": 24.21,
+   "mood": "wonder",
+   "intensity": 0.45,
+   "end": 46.33
+  },
+  {
+   "start": 46.33,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 65.59
+  },
+  {
+   "start": 65.59,
+   "mood": "wonder",
+   "intensity": 0.5,
+   "end": 88.13
+  },
+  {
+   "start": 88.13,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 110.97
+  },
+  {
+   "start": 110.97,
+   "mood": "tension",
+   "intensity": 0.45,
+   "end": 137.25
+  },
+  {
+   "start": 137.25,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 149.23
+  },
+  {
+   "start": 149.23,
+   "mood": "action",
+   "intensity": 0.6,
+   "end": 169.09
+  },
+  {
+   "start": 169.09,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 184.75
+  },
+  {
+   "start": 184.75,
+   "mood": "action",
+   "intensity": 0.5,
+   "end": 204.67
+  },
+  {
+   "start": 204.67,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 226.11
+  },
+  {
+   "start": 226.11,
+   "mood": "dark",
+   "intensity": 0.45,
+   "end": 249.61
+  },
+  {
+   "start": 249.61,
+   "mood": "sad",
+   "intensity": 0.4,
+   "end": 275.49
+  },
+  {
+   "start": 275.49,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 305.77
+  },
+  {
+   "start": 305.77,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 341.17
+  },
+  {
+   "start": 341.17,
+   "mood": "tension",
+   "intensity": 0.45,
+   "end": 373.37
+  },
+  {
+   "start": 373.37,
+   "mood": "action",
+   "intensity": 0.7,
+   "end": 399.27
+  },
+  {
+   "start": 399.27,
+   "mood": "sad",
+   "intensity": 0.45,
+   "end": 414.69
+  },
+  {
+   "start": 414.69,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 442.77
+  },
+  {
+   "start": 442.77,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 468.83
+  },
+  {
+   "start": 468.83,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 486.97
+  },
+  {
+   "start": 486.97,
+   "mood": "dark",
+   "intensity": 0.55,
+   "end": 515.61
+  },
+  {
+   "start": 515.61,
+   "mood": "epic",
+   "intensity": 0.65,
+   "end": 527.74
+  }
+ ]
+}
