@@ -1,0 +1,8321 @@
+{
+ "title": "What If You Were Reborn as Your Crush's Little Brother",
+ "duration": 1118.976,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.99,
+   "line": "In science, you finally write it.",
+   "scene": "Science class, late-afternoon light through the blinds. Noah (12, mustard yellow hoodie) hunches at his desk, pencil hovering over a scrap of notebook paper. One row ahead: Hailey's long auburn hair.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "roomtone",
+     "gain": -24
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.99,
+   "end": 6.45,
+   "line": "Hailey, do you like me? Yes. No.",
+   "scene": "Insert: the note, in shaky pencil: HAILEY, DO YOU LIKE ME? □ YES □ NO. The two boxes are drawn one stroke at a time on the words.",
+   "set": "science",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.83,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 2.71,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.45,
+   "end": 10.99,
+   "line": "You fold it up tiny and zip it into your hoodie pocket for tomorrow.",
+   "scene": "He folds it tiny (four quick folds), slides it into the hoodie pocket and zips it with a pat. Tomorrow.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.61,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.99,
+   "end": 14.49,
+   "line": "Then you open your eyes and you're lying on a changing table.",
+   "scene": "Hard cut to white. POV blinks open: a ceiling mobile of felt stars spins above a changing table. Everything is enormous.",
+   "set": "nursery",
+   "kind": "POV",
+   "bars": null,
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.49,
+   "end": 16.71,
+   "line": "Somebody's taking off your diaper.",
+   "scene": "Wide on the changing table: a tiny baby in a blue onesie, legs kicking. A pair of hands peels the diaper tab with a rip.",
+   "set": "nursery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.27,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.71,
+   "end": 17.97,
+   "line": "It's Hailey.",
+   "scene": "Reverse: looming over him, upside down, is Hailey (12, auburn hair, bow), the girl from science.",
+   "set": "nursery",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s007",
+   "start": 17.97,
+   "end": 20.05,
+   "line": "Hold still, little brother.",
+   "scene": "Hailey wrestles the kicking baby, a clean diaper in her teeth.",
+   "set": "nursery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Hold still, little brother.",
+      "at": 18.12,
+      "to": 19.6
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s008",
+   "start": 20.05,
+   "end": 22.03,
+   "line": "You try to tell her it's you.",
+   "scene": "Baby close-up: big eyes, total concentration, the face of a twelve-year-old trying to explain.",
+   "set": "nursery",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s009",
+   "start": 22.03,
+   "end": 24.33,
+   "line": "It comes out as GAH!",
+   "scene": "The mouth opens.",
+   "set": "nursery",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.01,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BUG",
+      "text": "GAH!",
+      "at": 23.04,
+      "to": 23.56
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s010",
+   "start": 24.33,
+   "end": 26.07,
+   "line": "Then you pee on her.",
+   "scene": "A golden arc. Hailey freezes, soaked; the baby's face is pure apology.",
+   "set": "nursery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whistle",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s011",
+   "start": 26.07,
+   "end": 28.35,
+   "line": "Yesterday, you sat behind her in science.",
+   "scene": "Split memory: yesterday in science, Noah behind Hailey's chair, staring at her ponytail, in warm ink.",
+   "set": "science",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s012",
+   "start": 28.35,
+   "end": 33.59,
+   "line": "Today, you're her baby brother and you remember everything.",
+   "scene": "Back in the nursery, pulled out wide: Hailey bounces the baby on her hip; his eyes are full of twelve years of memory. Title builds.",
+   "set": "nursery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s013",
+   "start": 33.59,
+   "end": 36.01,
+   "line": "At first, it's amazing.",
+   "scene": "TITLE: WHAT IF YOU WERE REBORN AS YOUR CRUSH'S LITTLE BROTHER? A tiny yellow hoodie hangs off the Y.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s014",
+   "start": 36.01,
+   "end": 38.67,
+   "line": "When you cry, Hailey comes.",
+   "scene": "Night. The baby in the crib wails; the door bursts open and Hailey stumbles in.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s015",
+   "start": 38.67,
+   "end": 40.83,
+   "line": "So you cry a lot.",
+   "scene": "Baby face mid-cry, then a sly peek through one eye: it works.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s016",
+   "start": 40.83,
+   "end": 43.85,
+   "line": "Two in the morning, four in the morning.",
+   "scene": "Clock face: 2:00, then 4:00, hands whipping round.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "clock",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s017",
+   "start": 43.85,
+   "end": 51.81,
+   "line": "She walks you around her room in the dark, half asleep, singing the SpongeBob song because it's the only song she knows all the words to.",
+   "scene": "Moonlit room. Hailey, half asleep in pyjamas, paces with the baby on her shoulder, singing; music notes drift up.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s018",
+   "start": 51.81,
+   "end": 54.65,
+   "line": "Shh. It's okay, bug.",
+   "scene": "She sways, cheek on his head.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Shh. It's okay, bug.",
+      "at": 51.96,
+      "to": 53.84
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s019",
+   "start": 54.65,
+   "end": 57.65,
+   "line": "Nobody from school has ever been inside Hailey's room.",
+   "scene": "Daylight. The baby lies in the middle of Hailey's room like a tourist: posters, fairy lights, a heart-shaped mirror.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s020",
+   "start": 57.65,
+   "end": 60.87,
+   "line": "Now you nap in it every day.",
+   "scene": "He naps on her bed among stuffed animals, smug even asleep.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s021",
+   "start": 60.87,
+   "end": 63.73,
+   "line": "She has glow -in -the -dark stars on her ceiling.",
+   "scene": "Lights out: glow-in-the-dark stars bloom on the ceiling.",
+   "set": "hroom",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s022",
+   "start": 63.73,
+   "end": 66.19,
+   "line": "She snores like a leaf blower.",
+   "scene": "Hailey asleep, mouth open, snoring; the baby's hair blows back.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s023",
+   "start": 66.19,
+   "end": 69.37,
+   "line": "She practices kissing on the back of her hand.",
+   "scene": "Hailey kisses the back of her hand at the mirror; the baby watches in horror from his bouncer.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s024",
+   "start": 69.37,
+   "end": 73.37,
+   "line": "Stuck in the corner of her mirror is the sixth grade class picture.",
+   "scene": "Push in on the mirror: a sixth-grade class photo tucked in the frame.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s025",
+   "start": 73.37,
+   "end": 75.91,
+   "line": "You're in the back row, blinking.",
+   "scene": "Zoom on the photo: back row, Noah in his yellow hoodie, mid-blink. A red circle draws round him.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s026",
+   "start": 75.91,
+   "end": 78.71,
+   "line": "On Sundays, she practices her makeup on you.",
+   "scene": "Hailey brushes blue eyeshadow onto the baby's lids; he endures it.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s027",
+   "start": 78.71,
+   "end": 81.77,
+   "line": "You go to the grocery store in blue eyeshadow.",
+   "scene": "Grocery store aisle: Mom pushes a cart; the baby in the seat wears bright blue eyeshadow and stares straight ahead.",
+   "set": "grocery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s028",
+   "start": 81.77,
+   "end": 84.77,
+   "line": "Since you can't tell anybody, Hailey tells you everything.",
+   "scene": "Hailey cross-legged on the bed, talking a mile a minute to the baby propped on a pillow.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s029",
+   "start": 84.77,
+   "end": 88.05,
+   "line": "She signed mom's name on a math test.",
+   "scene": "Insert: a math test, D-, with a forged 'Mom' signature.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s030",
+   "start": 88.05,
+   "end": 92.07,
+   "line": "She cried at a dog food commercial. Twice.",
+   "scene": "TV glow: a dog-food commercial puppy; Hailey sobs into a cushion. Card: TWICE.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s031",
+   "start": 92.07,
+   "end": 95.67,
+   "line": "On Saturday, the girls from your old class come over to see the baby.",
+   "scene": "Living room. Six girls from your old class squeal through the door.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "cheer",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s032",
+   "start": 95.67,
+   "end": 98.31,
+   "line": "They pass you around like a puppy.",
+   "scene": "The baby is passed hand to hand along the couch like a puppy.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s033",
+   "start": 98.31,
+   "end": 105.41,
+   "line": "Breanna Cole, who once said she'd rather eat a worm than sit next to you, kisses your bald head nine times.",
+   "scene": "Brianna (curly hair) holds him up; name card BRIANNA COLE. Thought bubble memory: her grossed-out face beside Noah. Then: kiss, kiss, kiss, a counter ticking to 9.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s034",
+   "start": 105.41,
+   "end": 110.71,
+   "line": "Then Hailey's science partner comes over to build a volcano and mom hands him the baby.",
+   "scene": "Kitchen table: a papier-mâché volcano. Mom hands the baby to a boy in a red jacket.",
+   "set": "kitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s035",
+   "start": 110.71,
+   "end": 115.51,
+   "line": "It's Hunter Shaw, who flushed your head in the boy's bathroom in fourth grade.",
+   "scene": "Hunter Shaw (spiky blond hair, red letterman jacket). Name card. Flash: a toilet, a swirl.",
+   "set": "kitchen",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s036",
+   "start": 115.51,
+   "end": 117.69,
+   "line": "He holds you up under the arms.",
+   "scene": "Hunter holds the baby at arm's length under the arms.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s037",
+   "start": 117.69,
+   "end": 120.51,
+   "line": "You throw up straight down his shirt.",
+   "scene": "SPLORT. Straight down Hunter's shirt. The volcano erupts at the same moment.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.37,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s038",
+   "start": 120.51,
+   "end": 124.53,
+   "line": "Before school lets out, Hailey brings you to science for show and tell.",
+   "scene": "Science class again, from the front. Hailey walks in carrying the baby. SHOW & TELL on the board.",
+   "set": "science",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s039",
+   "start": 124.53,
+   "end": 128.25,
+   "line": "You're back in your old classroom, at the front this time.",
+   "scene": "Baby POV from the front of the room: rows of faces, and your old empty desk in the back.",
+   "set": "science",
+   "kind": "POV",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s040",
+   "start": 128.25,
+   "end": 134.51,
+   "line": "Mr. Halverson, who gave you detention for humming, does a baby voice at you for 10 whole minutes.",
+   "scene": "Mr. Halvorson (bald, glasses, tie) coos at the baby in a baby voice. Name card. A clock spins ten minutes.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s041",
+   "start": 134.51,
+   "end": 137.05,
+   "line": "Every girl in class wants a turn holding you.",
+   "scene": "A queue of girls in the aisle, arms out.",
+   "set": "science",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s042",
+   "start": 137.05,
+   "end": 139.93,
+   "line": "Hunter sits in the back with his arms crossed.",
+   "scene": "Back row: Hunter, arms crossed, scowling, a stain on his shirt.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s043",
+   "start": 139.93,
+   "end": 143.77,
+   "line": "At Hailey's sleepover, you're the only boy allowed in.",
+   "scene": "Night. Fairy lights, sleeping bags, popcorn. The baby in his bouncer in the middle of six girls.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s044",
+   "start": 143.77,
+   "end": 150.77,
+   "line": "Six girls in sleeping bags rank every boy in seventh grade, and you lie in your bouncer and hear the whole list.",
+   "scene": "A ranking list on a pink notebook: names of seventh-grade boys with hearts and X's.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s045",
+   "start": 150.77,
+   "end": 153.63,
+   "line": "Two of them like Caleb, your best friend.",
+   "scene": "The list: CALEB ♥♥. Photo of Caleb (backwards green cap, big grin) pops up.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s046",
+   "start": 153.63,
+   "end": 155.67,
+   "line": "You can't wait to tell him.",
+   "scene": "Baby face lights up: he has to tell Caleb.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s047",
+   "start": 155.67,
+   "end": 157.51,
+   "line": "Then you remember.",
+   "scene": "The light drains. He's a baby. The smile falls.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s048",
+   "start": 157.51,
+   "end": 160.85,
+   "line": "When it's Hailey's turn, she says she doesn't like anybody.",
+   "scene": "All eyes on Hailey. She shrugs: nobody.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s049",
+   "start": 160.85,
+   "end": 164.17,
+   "line": "Then she pulls her sleeping bag over her head.",
+   "scene": "She yanks the sleeping bag over her head. A mystery.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s050",
+   "start": 164.17,
+   "end": 169.17,
+   "line": "On Halloween, she dresses you as a peanut and carries you door to door.",
+   "scene": "Halloween night, suburban street, jack-o'-lanterns. Hailey (witch hat) carries the baby dressed as a peanut.",
+   "set": "street",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s051",
+   "start": 169.17,
+   "end": 171.99,
+   "line": "Everybody gives the peanut two candy bars.",
+   "scene": "A doorway: a neighbour drops two candy bars into the peanut's pumpkin bag.",
+   "set": "street",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s052",
+   "start": 171.99,
+   "end": 176.99,
+   "line": "On your old street, one porch light is off, yours.",
+   "scene": "The whole street glows, except one dark porch: your old house. Slow push in.",
+   "set": "street",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s053",
+   "start": 176.99,
+   "end": 180.25,
+   "line": "At the movies, you don't get the seat next to Hailey.",
+   "scene": "Movie theatre, screen light flickering. Hailey with popcorn.",
+   "set": "movies",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s054",
+   "start": 180.25,
+   "end": 181.59,
+   "line": "You get her lap.",
+   "scene": "The baby on her lap, tiny.",
+   "set": "movies",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s055",
+   "start": 181.59,
+   "end": 184.05,
+   "line": "She covers your eyes at the scary parts.",
+   "scene": "Scary scene: screen flashes red; Hailey's hand slaps over the baby's eyes while she screams.",
+   "set": "movies",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s056",
+   "start": 184.05,
+   "end": 187.95,
+   "line": "For three months, Hailey tries to get you to say her name.",
+   "scene": "Hailey lying on the rug face to face with the baby, mouthing HAI-LEY.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s057",
+   "start": 187.95,
+   "end": 190.15,
+   "line": "Mom wants mama, dad wants data.",
+   "scene": "Mom (bun, cardigan) and Dad (glasses, polo) lean in from both sides: MAMA! DADA!",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s058",
+   "start": 190.15,
+   "end": 193.27,
+   "line": "Your first word is Hailey.",
+   "scene": "The baby takes a breath.",
+   "set": "living",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BUG",
+      "text": "Hailey.",
+      "at": 192.48,
+      "to": 192.98
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s059",
+   "start": 193.27,
+   "end": 198.03,
+   "line": "She screams, calls grandma and tells the entire seventh grade.",
+   "scene": "Hailey screaming with joy, phone to her ear, texting the whole grade; phone notifications burst around her.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "cheer",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s060",
+   "start": 198.03,
+   "end": 202.99,
+   "line": "It's one word. You've got 12 years worth saved up.",
+   "scene": "Counter card: WORDS SAID: 1. WORDS SAVED UP: 12 YEARS' WORTH, the bar overflowing.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 202.99,
+   "end": 204.95,
+   "line": "Then it gets bigger.",
+   "scene": "Breakfast, morning light. The toddler (2) in a high chair; Hailey watching cartoons on a tablet.",
+   "set": "kitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s062",
+   "start": 204.95,
+   "end": 209.23,
+   "line": "A week after you turn two, you look up from your high chair at breakfast.",
+   "scene": "The toddler slowly looks up.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s063",
+   "start": 209.23,
+   "end": 213.97,
+   "line": "Can we watch something else? I can't do baby shark again.",
+   "scene": "He speaks in a full, tired sentence.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BUG",
+      "text": "Can we watch something else?",
+      "at": 209.38,
+      "to": 210.8
+     },
+     {
+      "who": "BUG",
+      "text": "I can't do Baby Shark again.",
+      "at": 211.32,
+      "to": 213.14
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s064",
+   "start": 213.97,
+   "end": 215.91,
+   "line": "Mom drops her coffee.",
+   "scene": "Slow motion: Mom's mug falls and smashes.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s065",
+   "start": 215.91,
+   "end": 217.91,
+   "line": "You could tell Hailey everything now.",
+   "scene": "The toddler's face: he could say it now.",
+   "set": "kitchen",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s066",
+   "start": 217.91,
+   "end": 220.05,
+   "line": "You practice it in the bathtub.",
+   "scene": "Bathtub, bubbles, rubber duck. The toddler rehearses into the duck.",
+   "set": "bathroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s067",
+   "start": 220.05,
+   "end": 224.15,
+   "line": "But every time you get close, she kisses your head and calls you bug.",
+   "scene": "He walks up to Hailey and opens his mouth; she scoops him up and kisses his head.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s068",
+   "start": 224.15,
+   "end": 225.95,
+   "line": "And you chicken out.",
+   "scene": "He deflates. A tiny chicken icon pops beside his head.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s069",
+   "start": 225.95,
+   "end": 230.09,
+   "line": "You've watched Hailey do every homework since the day you were born.",
+   "scene": "Montage: Hailey's homework stacked over the years, the baby always watching.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s070",
+   "start": 230.09,
+   "end": 233.49,
+   "line": "So when she gets stuck on eighth grade math, you do it for her.",
+   "scene": "Hailey slumps over eighth-grade math, head on the table.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s071",
+   "start": 233.49,
+   "end": 236.43,
+   "line": "From your high chair in crayon.",
+   "scene": "The toddler scrawls the algebra in red crayon on her worksheet.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s072",
+   "start": 236.43,
+   "end": 239.89,
+   "line": "She gets her first A in math. Ever.",
+   "scene": "The test: a big red A. Card: EVER.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s073",
+   "start": 239.89,
+   "end": 241.79,
+   "line": "Mom puts it on the fridge.",
+   "scene": "Mom pins the test on the fridge with a magnet.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s074",
+   "start": 241.79,
+   "end": 245.63,
+   "line": "Then Hailey's friends start bringing you their questions. About boys.",
+   "scene": "Hailey's room: a ring of girls around the toddler like an oracle.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s075",
+   "start": 245.63,
+   "end": 249.87,
+   "line": "Every boy in eighth grade used to be in your class.",
+   "scene": "Memory: Noah's old class, every boy at his desk.",
+   "set": "science",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s076",
+   "start": 249.87,
+   "end": 251.51,
+   "line": "You know all of them.",
+   "scene": "The toddler, knowing everything.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s077",
+   "start": 251.51,
+   "end": 255.83,
+   "line": "Is Tyler cute? Tyler eats his boogers.",
+   "scene": "A girl (Jada, puffs) leans in.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "JADA",
+      "text": "Is Tyler cute?",
+      "at": 251.66,
+      "to": 252.88
+     },
+     {
+      "who": "BUG",
+      "text": "Tyler eats his boogers.",
+      "at": 253.54,
+      "to": 255.1
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s078",
+   "start": 255.83,
+   "end": 258.11,
+   "line": "Jada screams into a pillow.",
+   "scene": "Jada screams into a pillow.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s079",
+   "start": 258.11,
+   "end": 260.79,
+   "line": "Hailey films the whole thing and posts it.",
+   "scene": "Hailey holds up her phone, recording.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s080",
+   "start": 260.79,
+   "end": 263.01,
+   "line": "She calls it ask bug.",
+   "scene": "Phone screen: video titled ASK BUG, logo in yellow.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 263.01,
+   "end": 266.35,
+   "line": "By Friday, it has two million views.",
+   "scene": "View counter spinning up to 2,000,000.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 266.35,
+   "end": 270.03,
+   "line": "Nobody can figure out how a two -year -old knows what Tyler eats.",
+   "scene": "Comment avalanche: HOW DOES HE KNOW?? ??",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 270.03,
+   "end": 272.23,
+   "line": "Hailey swears she never told you.",
+   "scene": "Hailey, hands up, innocent.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s084",
+   "start": 272.23,
+   "end": 274.99,
+   "line": "Tyler wears his hood up for a month.",
+   "scene": "A boy (Tyler) in a school hallway with his hood pulled tight.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s085",
+   "start": 274.99,
+   "end": 278.33,
+   "line": "Girls from all over America send in questions.",
+   "scene": "A US map lights up with question pins.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 278.33,
+   "end": 282.87,
+   "line": "Should I text him first? Does he like me? Should I go to the dance with him?",
+   "scene": "Question cards fly in, one per question.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GIRL",
+      "text": "Should I text him first?",
+      "at": 278.48,
+      "to": 279.64
+     },
+     {
+      "who": "GIRL2",
+      "text": "Does he like me?",
+      "at": 280.08,
+      "to": 280.78
+     },
+     {
+      "who": "GIRL3",
+      "text": "Should I go to the dance with him?",
+      "at": 281.22,
+      "to": 282.42
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 282.87,
+   "end": 285.75,
+   "line": "You say no to all of them.",
+   "scene": "Toddler, deadpan, into the camera: NO stamped on each card.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s088",
+   "start": 285.75,
+   "end": 291.99,
+   "line": "By summer, Ask Bug has six million followers. And the answer is always no.",
+   "scene": "Follower count: 6,000,000. A stamp: ANSWER: NO.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 291.99,
+   "end": 295.59,
+   "line": "Under every single video, there's a comment from Caleb.",
+   "scene": "Comments scroll; one keeps reappearing: @caleb_r.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 295.59,
+   "end": 298.19,
+   "line": "This kid reminds me of my best friend.",
+   "scene": "Zoom on the comment: 'this kid reminds me of my best friend'.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 298.19,
+   "end": 302.87,
+   "line": "In July, a morning show in New York puts you and Hailey on its couch.",
+   "scene": "Morning-show studio, New York skyline backdrop. Hailey and the toddler on a bright couch.",
+   "set": "studio",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "applause",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s092",
+   "start": 302.87,
+   "end": 306.29,
+   "line": "The host asks what you remember about being a baby.",
+   "scene": "The host (big hair, cue cards) leans in.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s093",
+   "start": 306.29,
+   "end": 310.19,
+   "line": "Most grown -ups can't remember anything from before they were about three.",
+   "scene": "Data card: CHILDHOOD AMNESIA. Most adults remember almost nothing before about age 3.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 310.19,
+   "end": 314.41,
+   "line": "You tell the whole country that Hailey snores like a leaf blower.",
+   "scene": "The toddler, to the camera: she snores like a leaf blower.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s095",
+   "start": 314.41,
+   "end": 318.81,
+   "line": "Hailey puts a pillow over her face on live TV.",
+   "scene": "Hailey slams a cushion over her face. LIVE badge.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s096",
+   "start": 318.81,
+   "end": 321.31,
+   "line": "Bug, do you have a girlfriend?",
+   "scene": "Host leans closer.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HOST",
+      "text": "Bug, do you have a girlfriend?",
+      "at": 318.96,
+      "to": 320.44
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s097",
+   "start": 321.31,
+   "end": 323.05,
+   "line": "You point at Hailey.",
+   "scene": "The toddler points straight at Hailey.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s098",
+   "start": 323.05,
+   "end": 325.91,
+   "line": "The whole studio goes aww.",
+   "scene": "The studio audience: AWWW, hearts floating.",
+   "set": "studio",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s099",
+   "start": 325.91,
+   "end": 327.99,
+   "line": "Hailey kisses you on the cheek.",
+   "scene": "Hailey kisses his cheek.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s100",
+   "start": 327.99,
+   "end": 331.17,
+   "line": "Live, in front of four million people.",
+   "scene": "Studio monitor: LIVE · 4,000,000 VIEWERS.",
+   "set": "studio",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s101",
+   "start": 331.17,
+   "end": 335.19,
+   "line": "Then the biggest pop star in America sends in a question.",
+   "scene": "A verified pop star's DM pops in, purple and glittering.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "phonebuzz",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 335.19,
+   "end": 337.47,
+   "line": "Should she get back with her ex?",
+   "scene": "Her question: 'should I get back with my ex?'",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 337.47,
+   "end": 339.13,
+   "line": "You say no.",
+   "scene": "The toddler: no.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s104",
+   "start": 339.13,
+   "end": 340.41,
+   "line": "She doesn't.",
+   "scene": "Headline: POP STAR STAYS SINGLE.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 340.41,
+   "end": 343.15,
+   "line": "Her next song has your name in the chorus.",
+   "scene": "Spinning record: lyric card 'bug said no, no, no'.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 343.15,
+   "end": 347.41,
+   "line": "A juice company puts your face on a grape juice box. Bug juice.",
+   "scene": "A grape juice box with the toddler's face: BUG JUICE.",
+   "set": "grocery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s107",
+   "start": 347.41,
+   "end": 350.45,
+   "line": "It's in every grocery store in America.",
+   "scene": "Grocery aisle walls of Bug Juice boxes.",
+   "set": "grocery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s108",
+   "start": 350.45,
+   "end": 352.61,
+   "line": "Mom quits her second job.",
+   "scene": "Mom tears off a diner name tag and tosses it.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s109",
+   "start": 352.61,
+   "end": 355.93,
+   "line": "Hailey's college gets paid for. Twice.",
+   "scene": "A college-fund jar overflowing twice. Card: TWICE.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 355.93,
+   "end": 362.77,
+   "line": "On her first day of high school, the seniors save Hailey a seat at their table. She's a freshman.",
+   "scene": "High-school cafeteria: the senior table waves Hailey over. Freshman sticker on her backpack.",
+   "set": "lunch",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s111",
+   "start": 362.77,
+   "end": 370.05,
+   "line": "At the homecoming game, Hailey carries you onto the field at halftime, and 3 ,000 people chant your name.",
+   "scene": "Night, stadium lights. Hailey carries the toddler onto the field at halftime; the stands roar BUG! BUG!",
+   "set": "field",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s112",
+   "start": 370.05,
+   "end": 373.17,
+   "line": "3 ,000 people are looking at Hailey now.",
+   "scene": "But every face in the stands is turned to Hailey.",
+   "set": "field",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s113",
+   "start": 373.17,
+   "end": 375.89,
+   "line": "One of them is Hunter Shaw.",
+   "scene": "In the crowd: Hunter Shaw, taller now, staring.",
+   "set": "field",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s114",
+   "start": 375.89,
+   "end": 379.39,
+   "line": "After the game, Hunter asks Hailey to the homecoming dance.",
+   "scene": "By the fence, Hunter asks; the toddler on Hailey's hip between them.",
+   "set": "field",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s115",
+   "start": 379.39,
+   "end": 381.93,
+   "line": "She says yes before he's done asking.",
+   "scene": "Hailey: YES, before he finishes.",
+   "set": "field",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s116",
+   "start": 381.93,
+   "end": 384.39,
+   "line": "You're on her hip. You hear the whole thing.",
+   "scene": "The toddler's face: he heard everything.",
+   "set": "field",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s117",
+   "start": 384.39,
+   "end": 392.83,
+   "line": "Kids spend more time out of school with their brothers and sisters than with anybody else. More than with their parents. More than with their friends.",
+   "scene": "Data card: time spent outside school. Siblings biggest bar, then parents, then friends.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 392.83,
+   "end": 395.53,
+   "line": "So you're there for all of it.",
+   "scene": "The toddler seated on the couch armrest like a chaperone.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s119",
+   "start": 395.53,
+   "end": 401.17,
+   "line": "Mom makes Hailey put you in the dance pictures. You're in every single one, standing between them.",
+   "scene": "Dance photos by the stairs: Hailey in a gown, Hunter in a tux, the kid planted between them.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "flash",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s120",
+   "start": 401.17,
+   "end": 404.93,
+   "line": "Hunter puts his arm around her, right over your head.",
+   "scene": "Hunter's arm reaches over the kid's head.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "flash",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s121",
+   "start": 404.93,
+   "end": 411.39,
+   "line": "On their first real date, Mom makes Hailey take you to the movies. This time, Hunter gets the seat next to her.",
+   "scene": "Back at the movies. Hailey, Hunter, then the kid.",
+   "set": "movies",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s122",
+   "start": 411.39,
+   "end": 413.49,
+   "line": "You get the seat next to Hunter.",
+   "scene": "The kid next to Hunter, glaring sideways.",
+   "set": "movies",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s123",
+   "start": 413.49,
+   "end": 416.43,
+   "line": "Now Hunter's on your couch every night.",
+   "scene": "Night TV glow: Hunter sprawled on the couch.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s124",
+   "start": 416.43,
+   "end": 422.49,
+   "line": "He messes up your hair with the hand that flushed your head in fourth grade, and he calls you little dude.",
+   "scene": "Hunter ruffles the kid's hair.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HUNTER",
+      "text": "little dude",
+      "at": 420.98,
+      "to": 421.66
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s125",
+   "start": 422.49,
+   "end": 425.21,
+   "line": "The class picture comes off Hailey's mirror.",
+   "scene": "The mirror: the class photo slides out of the frame.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s126",
+   "start": 425.21,
+   "end": 428.05,
+   "line": "A picture of her and Hunter goes up.",
+   "scene": "A selfie of Hailey and Hunter goes up in its place.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s127",
+   "start": 428.05,
+   "end": 432.93,
+   "line": "Hunter posts every date. He tags Ask Bug in all of them.",
+   "scene": "Hunter's feed: date after date, every post tagged @AskBug.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 432.93,
+   "end": 440.25,
+   "line": "One night, he sticks his phone in your face, starts filming, and asks Ask Bug if he's the best boyfriend ever.",
+   "scene": "Hunter's phone shoved in the kid's face, recording.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s129",
+   "start": 440.25,
+   "end": 443.19,
+   "line": "No. He deletes it.",
+   "scene": "The kid, flat. Hunter's phone: DELETE VIDEO? Swoosh.",
+   "set": "living",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "BUG",
+      "text": "No.",
+      "at": 440.4,
+      "to": 440.82
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s130",
+   "start": 443.19,
+   "end": 447.01,
+   "line": "In February, Hunter hits 50 ,000 followers.",
+   "scene": "Follower counter: 50,000. Confetti.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 447.01,
+   "end": 450.47,
+   "line": "That same night, he breaks up with her by text.",
+   "scene": "Hailey's phone: 'we should break up' text bubble.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phonebuzz",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 450.47,
+   "end": 453.53,
+   "line": "She cries into her pillow until she can't breathe.",
+   "scene": "Night. Hailey sobbing into her pillow.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s133",
+   "start": 453.53,
+   "end": 455.97,
+   "line": "And you climb into her bed.",
+   "scene": "The kid climbs up and curls beside her.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s134",
+   "start": 455.97,
+   "end": 459.25,
+   "line": "Why can't boys be like you, Bug?",
+   "scene": "Hailey, tear-streaked, hugging him.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Why can't boys be like you, Bug?",
+      "at": 456.12,
+      "to": 458.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s135",
+   "start": 459.25,
+   "end": 466.85,
+   "line": "In March, on the day you died, Hailey takes flowers to your grave. She's babysitting, so you come too.",
+   "scene": "Grey March morning, cemetery. Hailey with flowers, the kid holding her hand.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s136",
+   "start": 466.85,
+   "end": 468.97,
+   "line": "Caleb's already there, sitting in the grass.",
+   "scene": "Caleb sits in the grass by a headstone: NOAH.",
+   "set": "cemetery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s137",
+   "start": 468.97,
+   "end": 473.09,
+   "line": "He sets a blue raspberry slurpee down by the stone.",
+   "scene": "A blue raspberry Slurpee set down by the stone.",
+   "set": "cemetery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s138",
+   "start": 473.09,
+   "end": 475.89,
+   "line": "Still owe you five bucks, Noah.",
+   "scene": "Caleb, quietly to the stone.",
+   "set": "cemetery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "Still owe you five bucks, Noah.",
+      "at": 473.24,
+      "to": 474.98
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s139",
+   "start": 475.89,
+   "end": 480.27,
+   "line": "Then he does his half of your secret handshake. With nobody.",
+   "scene": "Caleb does half a handshake with the empty air.",
+   "set": "cemetery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s140",
+   "start": 480.27,
+   "end": 484.05,
+   "line": "Hailey sits down next to him. They tell stories about you.",
+   "scene": "Hailey sits beside him. The kid stands, small, behind.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s141",
+   "start": 484.05,
+   "end": 488.73,
+   "line": "The time you threw up on the field trip bus, the time you got your head stuck in the bleachers.",
+   "scene": "Memory: field-trip bus; Noah green, then stuck in the bleachers.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s142",
+   "start": 488.73,
+   "end": 493.23,
+   "line": "Caleb tells that one wrong. It was the county fair, not the school gym.",
+   "scene": "The memory corrects itself: the bleachers become the county fair, a big ✗ over SCHOOL GYM.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s143",
+   "start": 493.23,
+   "end": 495.21,
+   "line": "You can't say anything.",
+   "scene": "The kid's face, holding it in.",
+   "set": "cemetery",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s144",
+   "start": 495.21,
+   "end": 497.49,
+   "line": "Hailey laughs so hard she snorts.",
+   "scene": "Hailey snort-laughing; Caleb laughing too.",
+   "set": "cemetery",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s145",
+   "start": 497.49,
+   "end": 500.31,
+   "line": "Then she takes Caleb's hand.",
+   "scene": "Their hands meet in the grass.",
+   "set": "cemetery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s146",
+   "start": 500.31,
+   "end": 504.43,
+   "line": "You're sitting on your own name, holding a juice box.",
+   "scene": "Wide: the kid sitting on the headstone that says NOAH, sipping a juice box.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s147",
+   "start": 504.43,
+   "end": 508.69,
+   "line": "A week later, the doorbell rings, and Hailey yells for you to get it.",
+   "scene": "Front door. Doorbell. Hailey shouting from upstairs.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s148",
+   "start": 508.69,
+   "end": 511.47,
+   "line": "It's Caleb holding flowers.",
+   "scene": "Doorway: Caleb with flowers, cap backwards.",
+   "set": "porch",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s149",
+   "start": 511.47,
+   "end": 513.79,
+   "line": "Hey, Bug, is your sister home?",
+   "scene": "Caleb grins down.",
+   "set": "porch",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "Hey, Bug, is your sister home?",
+      "at": 511.62,
+      "to": 513.34
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s150",
+   "start": 513.79,
+   "end": 515.93,
+   "line": "You shut the door in his face.",
+   "scene": "SLAM.",
+   "set": "porch",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.41,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s151",
+   "start": 515.93,
+   "end": 518.05,
+   "line": "Hailey opens it again.",
+   "scene": "The door swings open: Hailey, Caleb still there.",
+   "set": "porch",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s152",
+   "start": 518.05,
+   "end": 522.41,
+   "line": "Now Caleb's everywhere. He's at dinner in the chair next to Hailey.",
+   "scene": "Dinner: Caleb in the chair next to Hailey.",
+   "set": "kitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s153",
+   "start": 522.41,
+   "end": 524.59,
+   "line": "He's on the couch, playing Mario Kart with her.",
+   "scene": "Couch: Caleb and Hailey playing a kart game.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s154",
+   "start": 524.59,
+   "end": 525.97,
+   "line": "As Yoshi.",
+   "scene": "TV: a green dinosaur racer, Caleb's pick.",
+   "set": "living",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s155",
+   "start": 525.97,
+   "end": 528.23,
+   "line": "You were always Yoshi.",
+   "scene": "Memory: Noah and Caleb on the same couch years ago.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s156",
+   "start": 528.23,
+   "end": 530.27,
+   "line": "He teaches you how to drift.",
+   "scene": "Caleb shows the kid the drift button.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s157",
+   "start": 530.27,
+   "end": 532.23,
+   "line": "You taught him how to drift.",
+   "scene": "Memory: Noah teaching Caleb the very same thing.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s158",
+   "start": 532.23,
+   "end": 537.51,
+   "line": "At the county fair, Caleb wins Hailey a giant stuffed banana at the ring toss.",
+   "scene": "County fair at dusk: Ferris wheel, lights. Caleb wins a giant stuffed banana at the ring toss.",
+   "set": "fair",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s159",
+   "start": 537.51,
+   "end": 541.45,
+   "line": "You ride on his shoulders all night so you can see over the crowd.",
+   "scene": "The kid on Caleb's shoulders above the crowd.",
+   "set": "fair",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s160",
+   "start": 541.45,
+   "end": 544.63,
+   "line": "From up there, you can see them holding hands.",
+   "scene": "Top-down: Hailey's and Caleb's hands linking.",
+   "set": "fair",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s161",
+   "start": 544.63,
+   "end": 550.99,
+   "line": "Where the class picture used to be, there's a strip of photo booth pictures from the fair now. Hailey and Caleb laughing.",
+   "scene": "The mirror: a photo-booth strip from the fair.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s162",
+   "start": 550.99,
+   "end": 555.17,
+   "line": "You're in the last one, on his shoulders, looking the other way.",
+   "scene": "Bottom frame: the kid on Caleb's shoulders, looking away.",
+   "set": "hroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s163",
+   "start": 555.17,
+   "end": 559.55,
+   "line": "When Caleb gets his license, he drives Hailey to school every morning.",
+   "scene": "Morning car ride: Caleb driving, Hailey shotgun.",
+   "set": "car",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "carpass",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s164",
+   "start": 559.55,
+   "end": 564.13,
+   "line": "You're in the back, in your car seat, because they drop you at preschool on the way.",
+   "scene": "The kid in a car seat in the back, arms crossed.",
+   "set": "car",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s165",
+   "start": 564.13,
+   "end": 567.45,
+   "line": "On your fourth birthday, he gives you a nerf blaster.",
+   "scene": "Birthday party: Caleb hands over a Nerf blaster.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s166",
+   "start": 567.45,
+   "end": 570.83,
+   "line": "It's the exact one you wanted when you were 11.",
+   "scene": "Memory: eleven-year-old Noah pressed against a toy-store window.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s167",
+   "start": 570.83,
+   "end": 577.15,
+   "line": "In May, Caleb takes Hailey to meet your first mom. Hailey's babysitting, so you come too.",
+   "scene": "Your old house, May sunshine. Caleb, Hailey and the kid on the walk.",
+   "set": "oldhouse",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s168",
+   "start": 577.15,
+   "end": 578.53,
+   "line": "You're back in your old kitchen.",
+   "scene": "Your old kitchen. Same table, same clock.",
+   "set": "oldkitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s169",
+   "start": 578.53,
+   "end": 584.33,
+   "line": "Your first mom gives you a great popsicle and holds you on her lap the whole time.",
+   "scene": "Your first mom (short curly hair) holds the kid on her lap; he holds a grape popsicle.",
+   "set": "oldkitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s170",
+   "start": 584.33,
+   "end": 587.03,
+   "line": "She smells exactly the same.",
+   "scene": "The kid's eyes close.",
+   "set": "oldkitchen",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s171",
+   "start": 587.03,
+   "end": 589.39,
+   "line": "Noah would have liked you, Hailey.",
+   "scene": "First mom to Hailey.",
+   "set": "oldkitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "FIRSTMOM",
+      "text": "Noah would have liked you, Hailey.",
+      "at": 587.18,
+      "to": 589.08
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s172",
+   "start": 589.39,
+   "end": 593.47,
+   "line": "Hailey looks down at the table and doesn't say anything.",
+   "scene": "Hailey looks down. Silence.",
+   "set": "oldkitchen",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s173",
+   "start": 593.47,
+   "end": 597.71,
+   "line": "That night, Caleb kisses Hailey on the porch, under the light.",
+   "scene": "Night porch under the light: Caleb kisses Hailey.",
+   "set": "porch",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s174",
+   "start": 597.71,
+   "end": 600.77,
+   "line": "You watch from your window in your dinosaur pajamas.",
+   "scene": "Upstairs window: the kid in dinosaur pyjamas, nose to the glass.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s175",
+   "start": 600.77,
+   "end": 604.89,
+   "line": "Then Hailey comes up to tuck you in and she leans down close.",
+   "scene": "Bedtime: Hailey tucks him in and leans close.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s176",
+   "start": 604.89,
+   "end": 608.73,
+   "line": "Can you keep a secret? I love him.",
+   "scene": "Hailey whispers.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Can you keep a secret?",
+      "at": 605.04,
+      "to": 606.2
+     },
+     {
+      "who": "HAILEY",
+      "text": "I love him.",
+      "at": 606.2,
+      "to": 607.8
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s177",
+   "start": 608.73,
+   "end": 614.03,
+   "line": "So you decide nobody's getting Hailey. Not even your best friend.",
+   "scene": "The kid's eyes narrow in the dark.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s178",
+   "start": 614.03,
+   "end": 617.07,
+   "line": "You're four and you fight dirty.",
+   "scene": "Card: AGE 4. FIGHTS DIRTY.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s179",
+   "start": 617.07,
+   "end": 620.67,
+   "line": "When Caleb comes over, you scream until he leaves.",
+   "scene": "The kid screaming; Caleb backing out the door.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s180",
+   "start": 620.67,
+   "end": 622.65,
+   "line": "You put a worm in his sneaker.",
+   "scene": "A worm dropped into a sneaker.",
+   "set": "porch",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s181",
+   "start": 622.65,
+   "end": 625.01,
+   "line": "You lick every slice of his pizza.",
+   "scene": "Pizza box: the kid licking each slice.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s182",
+   "start": 625.01,
+   "end": 628.13,
+   "line": "You tell mom you saw them kissing in the garage.",
+   "scene": "The kid tattling to Mom, pointing at the garage.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s183",
+   "start": 628.13,
+   "end": 631.57,
+   "line": "Caleb just laughs. He's good with little kids.",
+   "scene": "Caleb laughing, unbothered, kid hanging off his arm.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s184",
+   "start": 631.57,
+   "end": 633.19,
+   "line": "That makes it worse.",
+   "scene": "The kid fuming.",
+   "set": "living",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s185",
+   "start": 633.19,
+   "end": 639.69,
+   "line": "So on your fifth birthday, while everybody's singing, you walk up to Caleb and hold out your hand.",
+   "scene": "Fifth birthday: everyone singing, cake candles. The kid walks to Caleb, hand out.",
+   "set": "living",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "cheer",
+     "gain": -22
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s186",
+   "start": 639.69,
+   "end": 643.89,
+   "line": "Then you do your half of the handshake. All 14 moves.",
+   "scene": "The handshake, move by move.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s187",
+   "start": 643.89,
+   "end": 647.63,
+   "line": "The elbow, the wiggle fingers, the fake sneeze.",
+   "scene": "Handshake diagram: 14 moves, 3 highlighted: ELBOW, WIGGLE FINGERS, FAKE SNEEZE.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.23,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.11,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.53,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 647.63,
+   "end": 649.77,
+   "line": "Caleb drops his plate.",
+   "scene": "The plate hits the floor.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s189",
+   "start": 649.77,
+   "end": 652.79,
+   "line": "Who showed you that? You know who.",
+   "scene": "Caleb, pale.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "Who showed you that?",
+      "at": 649.92,
+      "to": 650.9
+     },
+     {
+      "who": "BUG",
+      "text": "You know who.",
+      "at": 651.66,
+      "to": 652.32
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s190",
+   "start": 652.79,
+   "end": 657.03,
+   "line": "Caleb leaves before the cake. He stops coming over.",
+   "scene": "Caleb walking out, birthday hat crooked.",
+   "set": "porch",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s191",
+   "start": 657.03,
+   "end": 662.25,
+   "line": "Two weeks later, he breaks up with Hailey over the phone and he can't tell her why.",
+   "scene": "A phone call: CALEB, CALL ENDED.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phonering",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 662.25,
+   "end": 667.19,
+   "line": "Hailey cries in her room for a week. She doesn't know why it happened.",
+   "scene": "Hailey's room for a week: tissues piling up, days flipping.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s193",
+   "start": 667.19,
+   "end": 668.63,
+   "line": "You do.",
+   "scene": "The kid in the doorway.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s194",
+   "start": 668.63,
+   "end": 673.05,
+   "line": "So one night, you climb into her bed and tell her the truth.",
+   "scene": "Night. The kid climbs into Hailey's bed.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s195",
+   "start": 673.05,
+   "end": 676.29,
+   "line": "Hailey, it's me. It's Noah.",
+   "scene": "He says it.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "NOAH",
+      "text": "Hailey, it's me. It's Noah.",
+      "at": 673.2,
+      "to": 675.72
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s196",
+   "start": 676.29,
+   "end": 680.07,
+   "line": "She sits up and looks at you for a long time.",
+   "scene": "Hailey sits up, staring.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s197",
+   "start": 680.07,
+   "end": 682.53,
+   "line": "Don't. That's not funny.",
+   "scene": "Hailey, hurt.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Don't. That's not funny.",
+      "at": 680.22,
+      "to": 682.04
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s198",
+   "start": 682.53,
+   "end": 685.55,
+   "line": "She cries harder than she did over Caleb.",
+   "scene": "She sobs. He sits there.",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s199",
+   "start": 685.55,
+   "end": 689.93,
+   "line": "In the morning, she tells mom. Mom takes you to a doctor.",
+   "scene": "Morning: Hailey talking to Mom.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s200",
+   "start": 689.93,
+   "end": 695.87,
+   "line": "The doctor says some little kids talk about having another life with another name and another mom.",
+   "scene": "Doctor's office: kind doctor with a clipboard; the kid on the exam table.",
+   "set": "doctor",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s201",
+   "start": 695.87,
+   "end": 698.87,
+   "line": "They usually stop by the time they're six or seven.",
+   "scene": "Data card: usually fades by age 6–7.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 698.87,
+   "end": 701.33,
+   "line": "So he'll grow out of it.",
+   "scene": "The doctor smiles at Mom.",
+   "set": "doctor",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "DOCTOR",
+      "text": "So he'll grow out of it.",
+      "at": 699.02,
+      "to": 700.78
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s203",
+   "start": 701.33,
+   "end": 703.51,
+   "line": "So at six, you grow out of it.",
+   "scene": "Card: AGE 6.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 703.51,
+   "end": 705.97,
+   "line": "You never say Noah again.",
+   "scene": "The kid's mouth shut.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s205",
+   "start": 705.97,
+   "end": 708.27,
+   "line": "You stop climbing into Hailey's bed.",
+   "scene": "Hailey's door, closed; the kid walks past.",
+   "set": "hroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s206",
+   "start": 708.27,
+   "end": 711.29,
+   "line": "When she tries to kiss your head, you duck.",
+   "scene": "Hailey leans in; the kid ducks.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s207",
+   "start": 711.29,
+   "end": 714.61,
+   "line": "In first grade, everybody plays tag at recess.",
+   "scene": "Recess: kids playing tag.",
+   "set": "playground",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -22
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s208",
+   "start": 714.61,
+   "end": 716.23,
+   "line": "You sit on the bench and read.",
+   "scene": "The kid alone on a bench with a book.",
+   "set": "playground",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s209",
+   "start": 716.23,
+   "end": 720.89,
+   "line": "You're too old for tag and too little for anything else.",
+   "scene": "The kid. Too old, too little.",
+   "set": "playground",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s210",
+   "start": 720.89,
+   "end": 726.41,
+   "line": "The night before Hailey leaves for college, she asks you to do one last ask bug with her.",
+   "scene": "Packed boxes. Hailey holds up her phone: one last Ask Bug?",
+   "set": "hroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s211",
+   "start": 726.41,
+   "end": 727.87,
+   "line": "You say no.",
+   "scene": "The kid: no.",
+   "set": "hroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s212",
+   "start": 727.87,
+   "end": 731.65,
+   "line": "In the morning, she hugs you by the car for a long time.",
+   "scene": "Driveway: a packed car. Hailey hugs the kid for a long time.",
+   "set": "porch",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s213",
+   "start": 731.65,
+   "end": 733.39,
+   "line": "You don't hug back.",
+   "scene": "His arms stay at his sides.",
+   "set": "porch",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s214",
+   "start": 733.39,
+   "end": 737.07,
+   "line": "Mom says she cried all the way to Columbus.",
+   "scene": "Road map: home to Columbus, a line of tear drops.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s215",
+   "start": 737.07,
+   "end": 740.71,
+   "line": "By the time you're seven, bug juice has gone from the stores.",
+   "scene": "The juice aisle: an empty shelf, CLEARANCE.",
+   "set": "grocery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s216",
+   "start": 740.71,
+   "end": 744.95,
+   "line": "Girls still send questions to ask bug. Nobody answers them.",
+   "scene": "Unanswered questions pile up: 99+.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s217",
+   "start": 744.95,
+   "end": 750.43,
+   "line": "When you're eight, there's a yard sale on your old street, at your old house.",
+   "scene": "Your old street, summer. YARD SALE sign at your old house.",
+   "set": "oldhouse",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s218",
+   "start": 750.43,
+   "end": 759.19,
+   "line": "Your first mom is sitting in a lawn chair selling your stuff, your Legos, your bike, your mustard yellow hoodie for a dollar.",
+   "scene": "First mom in a lawn chair beside tables of your stuff: Legos, the bike, and the mustard yellow hoodie, tag $1.",
+   "set": "oldhouse",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s219",
+   "start": 759.19,
+   "end": 760.39,
+   "line": "You buy it.",
+   "scene": "The kid hands over a crumpled dollar.",
+   "set": "oldhouse",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s220",
+   "start": 760.39,
+   "end": 763.79,
+   "line": "In the pocket, folded tiny, there's the note.",
+   "scene": "The pocket unzips: the folded note.",
+   "set": "oldhouse",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s221",
+   "start": 763.79,
+   "end": 765.99,
+   "line": "Both boxes are still empty.",
+   "scene": "The note: YES □ NO □, both empty.",
+   "set": "oldhouse",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s222",
+   "start": 765.99,
+   "end": 767.87,
+   "line": "That was my son's.",
+   "scene": "First mom, softly.",
+   "set": "oldhouse",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "FIRSTMOM",
+      "text": "That was my son's.",
+      "at": 766.14,
+      "to": 767.62
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s223",
+   "start": 767.87,
+   "end": 770.41,
+   "line": "She gives you a lemonade for free.",
+   "scene": "She hands him a lemonade.",
+   "set": "oldhouse",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s224",
+   "start": 770.41,
+   "end": 774.93,
+   "line": "You walk home in your own hoodie. It comes down to your knees.",
+   "scene": "The eight-year-old walks home in the hoodie; it comes down to his knees.",
+   "set": "oldhouse",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s225",
+   "start": 774.93,
+   "end": 778.73,
+   "line": "When you're nine, you ride your bike to the cemetery in March.",
+   "scene": "Nine years old, on a bike, at the cemetery gate.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s226",
+   "start": 778.73,
+   "end": 782.21,
+   "line": "There's a blue raspberry slurpee by your name. Still cold.",
+   "scene": "A fresh Slurpee by NOAH, condensation dripping.",
+   "set": "cemetery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s227",
+   "start": 782.21,
+   "end": 785.53,
+   "line": "Caleb's car is just pulling out of the gate.",
+   "scene": "Through the gate: Caleb's car pulling away.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "carpass",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s228",
+   "start": 785.53,
+   "end": 791.51,
+   "line": "When you're 10, Hailey comes home for Thanksgiving, and Caleb's with her. They're back together.",
+   "scene": "Thanksgiving dinner: Hailey and Caleb together again.",
+   "set": "kitchen",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s229",
+   "start": 791.51,
+   "end": 795.73,
+   "line": "After dinner, Caleb knocks on your door with two controllers.",
+   "scene": "Caleb outside the kid's closed door with two controllers.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s230",
+   "start": 795.73,
+   "end": 796.85,
+   "line": "Rematch?",
+   "scene": "Caleb through the door.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "Rematch?",
+      "at": 795.88,
+      "to": 796.32
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s231",
+   "start": 796.85,
+   "end": 798.57,
+   "line": "You don't open it.",
+   "scene": "Inside, the ten-year-old stares at the door.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s232",
+   "start": 798.57,
+   "end": 801.11,
+   "line": "When you're 11, Hailey calls from Ohio.",
+   "scene": "Phone on speaker: OHIO. Mom shrieks.",
+   "set": "kitchen",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phonering",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s233",
+   "start": 801.11,
+   "end": 804.57,
+   "line": "She's getting married to Caleb.",
+   "scene": "Photo: a ring.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s234",
+   "start": 804.57,
+   "end": 808.55,
+   "line": "Caleb asks you to stand up with him at the wedding and hold the rings.",
+   "scene": "Caleb kneels to the eleven-year-old's height.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s235",
+   "start": 808.55,
+   "end": 811.15,
+   "line": "My best friend would have done it.",
+   "scene": "Caleb.",
+   "set": "living",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "My best friend would have done it.",
+      "at": 808.7,
+      "to": 810.62
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s236",
+   "start": 811.15,
+   "end": 812.41,
+   "line": "You say yes.",
+   "scene": "The kid nods.",
+   "set": "living",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s237",
+   "start": 812.41,
+   "end": 814.19,
+   "line": "The wedding's in June.",
+   "scene": "June. A white church, flowers, light pouring through stained glass.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s238",
+   "start": 814.19,
+   "end": 815.69,
+   "line": "You're 12 again.",
+   "scene": "Noah, twelve again, in a little suit.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s239",
+   "start": 815.69,
+   "end": 818.59,
+   "line": "And the note's still in the hoodie pocket.",
+   "scene": "Suit pocket: the folded note.",
+   "set": "church",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s240",
+   "start": 818.59,
+   "end": 820.89,
+   "line": "200 people pack the church.",
+   "scene": "Pews packed.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s241",
+   "start": 820.89,
+   "end": 824.23,
+   "line": "Mom's crying before anything's even happened.",
+   "scene": "Mom already sobbing in the front pew.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s242",
+   "start": 824.23,
+   "end": 827.27,
+   "line": "Your first mom is in the third row. Caleb invited her.",
+   "scene": "Third row: first mom.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s243",
+   "start": 827.27,
+   "end": 831.33,
+   "line": "In the back room, Caleb ties your tie for you.",
+   "scene": "Back room. Caleb kneels, tying Noah's tie.",
+   "set": "backroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s244",
+   "start": 831.33,
+   "end": 834.73,
+   "line": "It takes him four tries because his hands are shaking.",
+   "scene": "Shaking hands, the tie fumbling. Counter: 1, 2, 3, 4.",
+   "set": "backroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s245",
+   "start": 834.73,
+   "end": 836.49,
+   "line": "Got the rings?",
+   "scene": "Caleb looks up.",
+   "set": "backroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "CALEB",
+      "text": "Got the rings?",
+      "at": 834.88,
+      "to": 835.82
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s246",
+   "start": 836.49,
+   "end": 838.51,
+   "line": "You pat one pocket of your suit.",
+   "scene": "Noah pats one pocket. Rings.",
+   "set": "backroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s247",
+   "start": 838.51,
+   "end": 840.41,
+   "line": "The note's in the other one.",
+   "scene": "The other pocket: the note.",
+   "set": "backroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s248",
+   "start": 840.41,
+   "end": 842.71,
+   "line": "You stand at the front next to Caleb.",
+   "scene": "The altar: Noah beside Caleb.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s249",
+   "start": 842.71,
+   "end": 846.27,
+   "line": "Then the door's open, and Hailey walks down the aisle.",
+   "scene": "The doors swing open; light. Hailey in a wedding dress.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s250",
+   "start": 846.27,
+   "end": 850.45,
+   "line": "For a second, she looks exactly the way she did in science.",
+   "scene": "Match cut: Hailey at twelve in science, turning around.",
+   "set": "science",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s251",
+   "start": 850.45,
+   "end": 851.87,
+   "line": "She looks at Caleb.",
+   "scene": "Hailey's eyes on Caleb.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s252",
+   "start": 851.87,
+   "end": 854.73,
+   "line": "Then she looks at you, and she winks.",
+   "scene": "Then on Noah. She winks.",
+   "set": "church",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.97,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s253",
+   "start": 854.73,
+   "end": 858.55,
+   "line": "Caleb's vows start at a grave with a slurpee.",
+   "scene": "Caleb reading his vows, paper shaking.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s254",
+   "start": 858.55,
+   "end": 861.15,
+   "line": "Half the church is crying by the end.",
+   "scene": "Pews full of tissues.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s255",
+   "start": 861.15,
+   "end": 863.71,
+   "line": "Then the pastor looks out at the room.",
+   "scene": "The pastor (white collar, grey beard) looks out.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s256",
+   "start": 863.71,
+   "end": 870.39,
+   "line": "If anyone here knows a reason these two should not be married, speak now or forever hold your peace.",
+   "scene": "The pastor.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "PASTOR",
+      "text": "If anyone here knows a reason these two should not be married, speak now or forever hold your peace.",
+      "at": 863.86,
+      "to": 869.64
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s257",
+   "start": 870.39,
+   "end": 874.21,
+   "line": "That line is more than 400 years old.",
+   "scene": "Data card: 'speak now or forever hold your peace', from the 1549 Book of Common Prayer.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s258",
+   "start": 874.21,
+   "end": 876.31,
+   "line": "The church goes quiet.",
+   "scene": "Silence. Dust in the light.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s259",
+   "start": 876.31,
+   "end": 880.11,
+   "line": "Somebody's phone buzzes, and nobody moves to get it.",
+   "scene": "A phone buzzing on a pew.",
+   "set": "church",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phonebuzz",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s260",
+   "start": 880.11,
+   "end": 881.15,
+   "line": "You step forward.",
+   "scene": "Noah steps forward.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s261",
+   "start": 881.15,
+   "end": 884.77,
+   "line": "200 people gasp at once.",
+   "scene": "Two hundred gasps.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s262",
+   "start": 884.77,
+   "end": 886.79,
+   "line": "Mom grabs dad's arm.",
+   "scene": "Mom clutches Dad.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s263",
+   "start": 886.79,
+   "end": 889.11,
+   "line": "Your first mom grips the pew in front of her.",
+   "scene": "First mom gripping the pew.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s264",
+   "start": 889.11,
+   "end": 891.15,
+   "line": "Hailey's smile is gone.",
+   "scene": "Hailey.",
+   "set": "church",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s265",
+   "start": 891.15,
+   "end": 893.27,
+   "line": "Caleb doesn't move.",
+   "scene": "Caleb.",
+   "set": "church",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s266",
+   "start": 893.27,
+   "end": 896.13,
+   "line": "Your hand is in your pocket. On the note.",
+   "scene": "Noah's hand in his pocket, on the note.",
+   "set": "church",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s267",
+   "start": 896.13,
+   "end": 899.39,
+   "line": "You could say it. Right here. All of it.",
+   "scene": "Noah's face, the whole truth behind it.",
+   "set": "church",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s268",
+   "start": 899.39,
+   "end": 903.27,
+   "line": "You take your hand out of your pocket, and you hold it out to Caleb.",
+   "scene": "He takes his hand out and holds it out to Caleb.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s269",
+   "start": 903.27,
+   "end": 906.09,
+   "line": "He looks at it for a long time.",
+   "scene": "Caleb staring at the hand.",
+   "set": "church",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s270",
+   "start": 906.09,
+   "end": 907.75,
+   "line": "Then he takes it.",
+   "scene": "Caleb's hand closes on Noah's.",
+   "set": "church",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s271",
+   "start": 907.75,
+   "end": 910.55,
+   "line": "You do the handshake. Your half and his half.",
+   "scene": "The handshake, both halves.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s272",
+   "start": 910.55,
+   "end": 914.63,
+   "line": "All 14 moves. In front of 200 people.",
+   "scene": "Wide: two hundred people watching.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s273",
+   "start": 914.63,
+   "end": 915.45,
+   "line": "The elbow.",
+   "scene": "Elbow.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s274",
+   "start": 915.45,
+   "end": 916.61,
+   "line": "The wiggle fingers.",
+   "scene": "Wiggle fingers.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s275",
+   "start": 916.61,
+   "end": 918.03,
+   "line": "The fake sneeze.",
+   "scene": "Fake sneeze.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s276",
+   "start": 918.03,
+   "end": 922.87,
+   "line": "The whole church cracks up. Everybody thinks it's a bit.",
+   "scene": "Laughter rolls through the pews.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s277",
+   "start": 922.87,
+   "end": 925.29,
+   "line": "Only two people aren't laughing.",
+   "scene": "The laughter blurs; two faces stay sharp.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s278",
+   "start": 925.29,
+   "end": 929.01,
+   "line": "Caleb's crying so hard the pastor has to hand him a tissue.",
+   "scene": "Caleb crying; the pastor hands him a tissue.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s279",
+   "start": 929.01,
+   "end": 933.15,
+   "line": "And in the third row, your first mom has both hands over her mouth.",
+   "scene": "First mom, both hands over her mouth.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s280",
+   "start": 933.15,
+   "end": 937.51,
+   "line": "She watched that handshake in her kitchen a thousand times.",
+   "scene": "Memory: two boys doing the handshake in her kitchen.",
+   "set": "oldkitchen",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s281",
+   "start": 937.51,
+   "end": 938.81,
+   "line": "You give Caleb the rings.",
+   "scene": "The rings pass from hand to hand.",
+   "set": "church",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s282",
+   "start": 938.81,
+   "end": 942.69,
+   "line": "You step back. You hold your peace.",
+   "scene": "Noah steps back into line.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s283",
+   "start": 942.69,
+   "end": 943.95,
+   "line": "They get married.",
+   "scene": "I do.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s284",
+   "start": 943.95,
+   "end": 947.71,
+   "line": "Caleb kisses the bride and 200 people cheer.",
+   "scene": "The kiss. Cheering. Petals.",
+   "set": "church",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "cheer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s285",
+   "start": 947.71,
+   "end": 949.35,
+   "line": "You clap too.",
+   "scene": "Noah clapping.",
+   "set": "church",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "applause",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s286",
+   "start": 949.35,
+   "end": 953.31,
+   "line": "At the reception, there's a table by the door for the people who couldn't be there.",
+   "scene": "Reception hall, string lights. A small table by the door with candles and photos.",
+   "set": "reception",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s287",
+   "start": 953.31,
+   "end": 955.51,
+   "line": "Grandpa. Hailey's old dog.",
+   "scene": "Photos: Grandpa, an old dog, the sixth-grade class picture.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s288",
+   "start": 955.51,
+   "end": 959.99,
+   "line": "And the sixth grade class picture with you in the back row blinking.",
+   "scene": "The class photo: back row, blinking.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s289",
+   "start": 959.99,
+   "end": 961.73,
+   "line": "Caleb's toast is short.",
+   "scene": "Caleb stands with a glass.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s290",
+   "start": 961.73,
+   "end": 965.47,
+   "line": "He raises his glass to his best friend who should have been here.",
+   "scene": "He raises it.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s291",
+   "start": 965.47,
+   "end": 967.39,
+   "line": "200 people drink to Noah.",
+   "scene": "Glasses rise across the room.",
+   "set": "reception",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s292",
+   "start": 967.39,
+   "end": 970.25,
+   "line": "You raise your apple juice.",
+   "scene": "Noah raises an apple juice.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s293",
+   "start": 970.25,
+   "end": 974.17,
+   "line": "Your first mom finds you by the cake. She doesn't say anything.",
+   "scene": "By the cake, first mom kneels and fixes his tie.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s294",
+   "start": 974.17,
+   "end": 977.33,
+   "line": "She just fixes your tie the way she did on picture day.",
+   "scene": "Her hands on the tie.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s295",
+   "start": 977.33,
+   "end": 981.01,
+   "line": "And she holds on to it a little too long.",
+   "scene": "She holds on a little too long.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s296",
+   "start": 981.01,
+   "end": 983.39,
+   "line": "Hailey's first dance is with Caleb.",
+   "scene": "Dance floor: Hailey and Caleb.",
+   "set": "reception",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s297",
+   "start": 983.39,
+   "end": 985.33,
+   "line": "Her second is with dad.",
+   "scene": "Hailey and Dad.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s298",
+   "start": 985.33,
+   "end": 987.41,
+   "line": "Her third one is with you.",
+   "scene": "Hailey and Noah.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s299",
+   "start": 987.41,
+   "end": 990.29,
+   "line": "Halfway through the song, you hand her the note.",
+   "scene": "Noah hands her the note.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s300",
+   "start": 990.29,
+   "end": 995.35,
+   "line": "She unfolds it. Hailey, do you like me? Yes. No.",
+   "scene": "The note unfolds: HAILEY, DO YOU LIKE ME? YES / NO.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s301",
+   "start": 995.35,
+   "end": 997.65,
+   "line": "She stops dancing.",
+   "scene": "Hailey stops.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s302",
+   "start": 997.65,
+   "end": 999.57,
+   "line": "She knows that handwriting.",
+   "scene": "The handwriting glows.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s303",
+   "start": 999.57,
+   "end": 1003.83,
+   "line": "In science, a hundred papers got passed up to her from the desk behind.",
+   "scene": "Memory: papers passing forward from the desk behind, a hundred times.",
+   "set": "science",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s304",
+   "start": 1003.83,
+   "end": 1007.77,
+   "line": "Where did you get this? His mom's yard sale.",
+   "scene": "Hailey, barely.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Where did you get this?",
+      "at": 1003.98,
+      "to": 1005.24
+     },
+     {
+      "who": "BUG",
+      "text": "His mom's yard sale.",
+      "at": 1006.08,
+      "to": 1007.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s305",
+   "start": 1007.77,
+   "end": 1011.95,
+   "line": "She looks at you for a long time. Right there in the middle of the dance floor.",
+   "scene": "A long look.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s306",
+   "start": 1011.95,
+   "end": 1013.57,
+   "line": "The band keeps playing.",
+   "scene": "The band plays on.",
+   "set": "reception",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s307",
+   "start": 1013.57,
+   "end": 1017.25,
+   "line": "Caleb's watching from the cake table. He doesn't come over.",
+   "scene": "Caleb at the cake table, not coming over.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s308",
+   "start": 1017.25,
+   "end": 1022.05,
+   "line": "Then she walks to the guest book table, picks up the pen and checks a box.",
+   "scene": "Hailey at the guestbook table, pen in hand.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s309",
+   "start": 1022.05,
+   "end": 1023.19,
+   "line": "Yes.",
+   "scene": "She checks YES.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s310",
+   "start": 1023.19,
+   "end": 1026.13,
+   "line": "She folds it back up and puts it in your hand.",
+   "scene": "Note folded into his hand.",
+   "set": "reception",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s311",
+   "start": 1026.13,
+   "end": 1028.29,
+   "line": "Take it to him for me?",
+   "scene": "Hailey.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "HAILEY",
+      "text": "Take it to him for me?",
+      "at": 1026.28,
+      "to": 1027.6
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s312",
+   "start": 1028.29,
+   "end": 1029.55,
+   "line": "You nod.",
+   "scene": "Noah nods.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s313",
+   "start": 1029.55,
+   "end": 1033.41,
+   "line": "She kisses the top of your head, the way she did when you were a baby.",
+   "scene": "She kisses the top of his head.",
+   "set": "reception",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s314",
+   "start": 1033.41,
+   "end": 1035.87,
+   "line": "This time, you don't duck.",
+   "scene": "He doesn't duck.",
+   "set": "reception",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s315",
+   "start": 1035.87,
+   "end": 1038.55,
+   "line": "Then she goes back to Caleb.",
+   "scene": "She returns to Caleb.",
+   "set": "reception",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s316",
+   "start": 1038.55,
+   "end": 1041.43,
+   "line": "On Sunday, you ride your bike to the cemetery.",
+   "scene": "Sunday morning: Noah on his bike at the cemetery.",
+   "set": "cemetery",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s317",
+   "start": 1041.43,
+   "end": 1047.25,
+   "line": "You set the note down by your name under a blue raspberry slurpee so it doesn't blow away.",
+   "scene": "The note under a blue Slurpee.",
+   "set": "cemetery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s318",
+   "start": 1047.25,
+   "end": 1048.77,
+   "line": "The box says yes.",
+   "scene": "Close: YES ☑.",
+   "set": "cemetery",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s319",
+   "start": 1048.77,
+   "end": 1052.75,
+   "line": "A week later, a postcard comes from Hawaii.",
+   "scene": "A postcard: HAWAII.",
+   "set": "porch",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s320",
+   "start": 1052.75,
+   "end": 1057.33,
+   "line": "There's $5 taped to the back. It doesn't say anything else.",
+   "scene": "Flip: five dollars taped on.",
+   "set": "porch",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s321",
+   "start": 1057.33,
+   "end": 1061.11,
+   "line": "When they get home, Caleb knocks on your door with two controllers.",
+   "scene": "Caleb at the door with two controllers.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s322",
+   "start": 1061.11,
+   "end": 1062.49,
+   "line": "This time, you open it.",
+   "scene": "Noah opens the door.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s323",
+   "start": 1062.49,
+   "end": 1065.27,
+   "line": "He's still terrible at drifting.",
+   "scene": "Couch: Caleb spinning out; Noah laughing.",
+   "set": "living",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s324",
+   "start": 1065.27,
+   "end": 1070.39,
+   "line": "Mom puts the wedding picture on the fridge. You're in the middle between Haley and Caleb.",
+   "scene": "Fridge: wedding photo; Noah in the middle.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s325",
+   "start": 1070.39,
+   "end": 1072.69,
+   "line": "Nobody had to make you.",
+   "scene": "Push in on Noah's smile in the photo.",
+   "set": "kitchen",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s326",
+   "start": 1072.69,
+   "end": 1076.01,
+   "line": "On Saturdays, you mow your first mom's lawn.",
+   "scene": "Noah mowing his first mom's lawn.",
+   "set": "oldhouse",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s327",
+   "start": 1076.01,
+   "end": 1077.87,
+   "line": "She pays you in lemonade.",
+   "scene": "First mom with lemonade on the porch.",
+   "set": "oldhouse",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s328",
+   "start": 1077.87,
+   "end": 1084.45,
+   "line": "Hunter Shaw has a podcast now. He asks Haley if Askbug will come on. Just once.",
+   "scene": "A podcast setup: Hunter with headphones.",
+   "set": "studio",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s329",
+   "start": 1084.45,
+   "end": 1085.93,
+   "line": "You say no.",
+   "scene": "Noah: no.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s330",
+   "start": 1085.93,
+   "end": 1088.93,
+   "line": "Haley calls every Sunday from her new apartment.",
+   "scene": "Video call: Hailey in her new apartment.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s331",
+   "start": 1088.93,
+   "end": 1091.49,
+   "line": "Now you're the one who tells her everything.",
+   "scene": "Noah talking, Hailey listening.",
+   "set": "noahroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s332",
+   "start": 1091.49,
+   "end": 1092.93,
+   "line": "Almost everything.",
+   "scene": "Noah, a small smile.",
+   "set": "noahroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s333",
+   "start": 1092.93,
+   "end": 1099.79,
+   "line": "In seventh grade, your second seventh grade, the new kid in science is terrible at Mario Kart.",
+   "scene": "Science class again, seventh grade, second time. A new kid sits down next to Noah.",
+   "set": "science",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s334",
+   "start": 1099.79,
+   "end": 1101.43,
+   "line": "You teach him how to drift.",
+   "scene": "Noah shows the new kid the drift on a handheld.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s335",
+   "start": 1101.43,
+   "end": 1106.37,
+   "line": "He asks how you got so good at seventh grade. You tell him you've had practice.",
+   "scene": "The new kid asks.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s336",
+   "start": 1106.37,
+   "end": 1110.47,
+   "line": "The two of you make up a handshake. It's only six moves.",
+   "scene": "A new handshake, six moves.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s337",
+   "start": 1110.47,
+   "end": 1113.43,
+   "line": "And the mustard hoodie fits now.",
+   "scene": "Noah zips the mustard yellow hoodie. It fits.",
+   "set": "science",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s338",
+   "start": 1113.43,
+   "end": 1118.976,
+   "line": "So, would you want to be reborn as your crush's little brother?",
+   "scene": "End card: WOULD YOU WANT TO BE REBORN AS YOUR CRUSH'S LITTLE BROTHER?",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 10.99
+  },
+  {
+   "start": 10.99,
+   "mood": "playful",
+   "intensity": 0.45,
+   "end": 26.07
+  },
+  {
+   "start": 26.07,
+   "mood": "wonder",
+   "intensity": 0.4,
+   "end": 33.59
+  },
+  {
+   "start": 33.59,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 43.85
+  },
+  {
+   "start": 43.85,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 92.07
+  },
+  {
+   "start": 92.07,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 139.93
+  },
+  {
+   "start": 139.93,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 164.17
+  },
+  {
+   "start": 164.17,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 184.05
+  },
+  {
+   "start": 184.05,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 202.99
+  },
+  {
+   "start": 202.99,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 241.79
+  },
+  {
+   "start": 241.79,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 298.19
+  },
+  {
+   "start": 298.19,
+   "mood": "triumph",
+   "intensity": 0.5,
+   "end": 355.93
+  },
+  {
+   "start": 355.93,
+   "mood": "epic",
+   "intensity": 0.5,
+   "end": 384.39
+  },
+  {
+   "start": 384.39,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 450.47
+  },
+  {
+   "start": 450.47,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 459.25
+  },
+  {
+   "start": 459.25,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 504.43
+  },
+  {
+   "start": 504.43,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 532.23
+  },
+  {
+   "start": 532.23,
+   "mood": "wonder",
+   "intensity": 0.45,
+   "end": 570.83
+  },
+  {
+   "start": 570.83,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 608.73
+  },
+  {
+   "start": 608.73,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 633.19
+  },
+  {
+   "start": 633.19,
+   "mood": "dark",
+   "intensity": 0.45,
+   "end": 662.25
+  },
+  {
+   "start": 662.25,
+   "mood": "sad",
+   "intensity": 0.4,
+   "end": 711.29
+  },
+  {
+   "start": 711.29,
+   "mood": "sad",
+   "intensity": 0.3,
+   "end": 744.95
+  },
+  {
+   "start": 744.95,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 785.53
+  },
+  {
+   "start": 785.53,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 812.41
+  },
+  {
+   "start": 812.41,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 863.71
+  },
+  {
+   "start": 863.71,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 899.39
+  },
+  {
+   "start": 899.39,
+   "mood": "wonder",
+   "intensity": 0.45,
+   "end": 918.03
+  },
+  {
+   "start": 918.03,
+   "mood": "triumph",
+   "intensity": 0.5,
+   "end": 949.35
+  },
+  {
+   "start": 949.35,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 987.41
+  },
+  {
+   "start": 987.41,
+   "mood": "wonder",
+   "intensity": 0.45,
+   "end": 1038.55
+  },
+  {
+   "start": 1038.55,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 1092.93
+  },
+  {
+   "start": 1092.93,
+   "mood": "triumph",
+   "intensity": 0.45,
+   "end": 1118.976
+  }
+ ]
+}
