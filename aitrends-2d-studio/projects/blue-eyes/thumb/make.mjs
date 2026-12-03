@@ -12,6 +12,10 @@ const browser = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { execut
 const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); page.on('pageerror', e => console.log('[pageerror]', e.message));
 await page.goto(`http://localhost:${port}/player.html`); await page.waitForFunction('window.READY === true || !!window.BOOT_ERROR', null, { timeout: 120000 });
 const [w, h] = await page.evaluate('window.OUT'); await page.setViewportSize({ width: w, height: h });
-await page.evaluate(async () => { const m = await import('/project/thumb/draw.js?' + Date.now()); const { E } = await import('/engine/core.js'); const c = document.getElementById('main'), g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height); g.setTransform(E.PX, 0, 0, E.PX, 0, 0); m.draw(g); });
-fs.mkdirSync(path.join(PROJECT, 'out'), { recursive: true }); const big = path.join(PROJECT, 'build', 'thumb_full.png'); await page.screenshot({ path: big });
-await browser.close(); server.close(); console.log('wrote', big);
+// usage: make.mjs [module=draw.js] [variants=1]  -> build/thumb_<module>_<v>.png
+const mod = process.argv[2] || 'draw.js', vs = (process.argv[3] || '1').split(',').map(Number);
+for (const v of vs) {
+  await page.evaluate(async ([mod, v]) => { const m = await import('/project/thumb/' + mod); const { E } = await import('/engine/core.js'); const c = document.getElementById('main'), g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height); g.setTransform(E.PX, 0, 0, E.PX, 0, 0); m.draw(g, v); }, [mod, v]);
+  const big = path.join(PROJECT, 'build', `thumb_full_${v}.png`); await page.screenshot({ path: big }); console.log('wrote', big);
+}
+await browser.close(); server.close();
