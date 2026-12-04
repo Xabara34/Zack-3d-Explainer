@@ -8,9 +8,10 @@ import * as FX from '/engine/fx2d.js';
 import * as UI from '/engine/ui2d.js';
 import { toScreen, bubbles, holoTags, shimmer, nameTag, thoughtCloud, speechBubble, SPEAKER_COLORS } from './comic.js';
 import * as SETS from '../sets/sets.js';
+import * as SETS2 from '../sets/sets2.js';
 import * as C from '../cast.js';
 
-export const SETFN = SETS.SETFN;
+export const SETFN = { ...SETS.SETFN, ...SETS2.SETFN2 };
 export const OUTFIT = { ...C, X: { top: 'none', head: 'none' } };
 const SCALE = {};
 export const ALIAS = C.ALIAS;
@@ -137,7 +138,7 @@ export function direct(g, t, info, spec) {
     const M = mood(spec.setOpt?.mood || defaultMood(spec.set)), r = (f.r ?? V(300, 330)) * (1 + (f.push ?? 0.05) * k);
     const cx = E.W / 2 + (f.x ?? V(200, 0)) * (spec.flip ? -1 : 1), cy = E.H * V(0.6, 0.55) + (f.y || 0);
     let [sx, sy] = cs.shake && t > tk(cs.shake[0], info) ? shake(t, (cs.shake[1] ?? 14) * Math.max(0, 1 - (t - tk(cs.shake[0], info)) / 0.8), 9) : [0, 0];
-    const who = ALIAS[f.c] || f.c, talkB = (info.bubbles || []).filter(b => b.who === who);
+    const who = f.as || ALIAS[f.c] || f.c, talkB = (info.bubbles || []).filter(b => b.who === who);
     const talk = talkB.reduce((a, b) => Math.max(a, talkAmount(info.globalT, b.at - 0.02, b.to + 0.05)), 0);
     if (spec.under) spec.under(g, t, info, { cx, cy, r });
     bigFace(g, cx + sx, cy + sy, r, { outfit: f.outfit || OUTFIT[f.c], expr: keyed(f.e, t, info, 'neutral'), look: keyed(f.look, t, info, undefined), talk, blink: (t % 3.3) > 3.18, rimColor: M.rim, rimSide: f.x != null && f.x < 0 ? -1 : 1, tilt: (f.tilt || 0) + 0.025 * Math.sin(t * 1.1) });
@@ -176,7 +177,7 @@ export function direct(g, t, info, spec) {
   bubbles(g, info, anchors, spec.bubbleOpt || {});
 }
 function offAnchors(spec) { const a = {}; for (const [w, v] of Object.entries(spec.off || {})) a[w] = { at: [E.W / 2 + v[0], v[1]], side: v[2] ?? (v[0] < 0 ? 1 : -1) }; return a; }
-function defaultMood(set) { return SETS.MOODS[set] || 'interiorWarm'; }
+function defaultMood(set) { return SETS.MOODS[set] || SETS2.MOODS2[set] || 'interiorWarm'; }
 // tags: { on, items: [[str, timeKey, opts]], tone, dx, dy, all, out }
 function tagsFor(g, info, tg, h, t) {
   const items = tg.items.map(([str, at, o]) => ({ str, at: tg.all ? info.shot.start - 1 : info.shot.start + tk(at ?? 0, info), tone: (o && o.tone) || tg.tone || 'gold', ...(o || {}),

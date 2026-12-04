@@ -253,6 +253,7 @@ function toonFace2(g, hx, hy, R, o) {
     const lid = ex.lid ?? 0.2, tilt = (ex.tilt || 0) * side * (front ? 1 : 1);
     if (lid > 0.01) { g.fillStyle = HEAD; const ly = ey - h * big + lid * 2 * h * big; g.beginPath(); g.moveTo(x - w * 1.3, ly - tilt * h * 0.35 - h * 2); g.lineTo(x + w * 1.3, ly - h * 2 + tilt * h * 0.35); g.lineTo(x + w * 1.3, ly + tilt * h * 0.35); g.lineTo(x - w * 1.3, ly - tilt * h * 0.35); g.closePath(); g.fill(); }
     g.restore();
+    if (of.shadow) { g.save(); g.globalAlpha *= 0.9; g.strokeStyle = of.shadow; g.lineWidth = R * 0.09; g.beginPath(); g.ellipse(x, ey, w * 1.05, h * 1.05, 0, Math.PI * 1.08, Math.PI * 1.92); g.stroke(); g.restore(); }
     if (of.lashes) { g.strokeStyle = HEAD; g.lineWidth = R * 0.045; g.beginPath(); g.moveTo(x + side * w * 0.75, ey - h * 0.55 + lid * h); g.lineTo(x + side * w * 1.2, ey - h * 0.85 + lid * h); g.stroke(); g.strokeStyle = WHITE; g.lineWidth = R * 0.03; g.stroke(); }
     if (ex.tearDrop && i === 1) { g.fillStyle = '#9fd8ff'; g.beginPath(); g.ellipse(x + w * 0.2, ey + h * 1.25, w * 0.16, w * 0.26, 0, 0, 7); g.fill(); }
   });
