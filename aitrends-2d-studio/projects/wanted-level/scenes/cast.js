@@ -1,0 +1,55 @@
+// cast.js — toon outfits (see lib/toon.js for the keys). Everyone shares the black round head; hair + clothes tell them apart.
+const HAIL = { hair: 'long', hairColor: '#8a3a22', bow: '#ff6aa8', lashes: true };
+export const NOAH = { age: 'teen', top: 'hoodie', color: '#ffc61a', legs: '#2a3550', hair: 'tuft', hairColor: '#101018' };       // 12, the mustard hoodie
+export const NOAH_SUIT = { age: 'teen', top: 'suit', color: '#1f2a48', legs: '#1f2a48', shoes: '#1a1a20', tie: '#3a8ad8', hair: 'tuft', hairColor: '#101018', flower: '#fff' };
+export const BUG = { age: 'baby', top: 'onesie', color: '#9fd0f0', hair: 'tuft', hairColor: '#101018' };                          // baby
+export const BUG_SHADOW = { ...BUG, shadow: '#2a8af0' };
+export const BUG2 = { age: 'toddler', top: 'tee', color: '#ffc61a', legs: '#3a5a9a', print: '★', hair: 'tuft', hairColor: '#101018' };
+export const BUG4 = { age: 'kid', top: 'tee', color: '#3a8ad8', legs: '#2a3550', print: 'T-REX', hair: 'short', hairColor: '#2a1a12' };
+export const BUG_PJ = { age: 'kid', top: 'pjs', color: '#7ac08a', color2: '#2f7a4a', legs: '#7ac08a', hair: 'short', hairColor: '#2a1a12', barefoot: true };
+export const BUG8 = { age: 'kid', top: 'hoodie', color: '#ffc61a', legs: '#2a3550', hair: 'short', hairColor: '#2a1a12' };
+export const BUG10 = { age: 'kid', top: 'tee', color: '#4a4a5a', legs: '#2a3550', hair: 'short', hairColor: '#2a1a12', headScale: 0.92 };
+export const BUG_PEANUT = { ...BUG, hat: 'peanut', top: 'onesie', color: '#d8a860' };
+export const HAILEY = { age: 'teen', top: 'tee', color: '#b89ae8', legs: '#3a4a7a', ...HAIL };
+export const HAILEY_PJ = { age: 'teen', top: 'pjs', color: '#f2a8c8', color2: '#ffffff', legs: '#f2a8c8', ...HAIL, barefoot: true };
+export const HAILEY_HS = { age: 'adult', top: 'cardigan', color: '#c86aa0', color2: '#f2efe6', legs: '#2a3550', ...HAIL, headScale: 1.05 };
+export const HAILEY_WITCH = { ...HAILEY, top: 'dress', color: '#3a2a5a', hat: 'beanie', hatColor: '#2a1a3a' };
+export const HAILEY_GOWN = { age: 'adult', top: 'dress', color: '#4a9ad8', ...HAIL, headScale: 1.05 };
+export const HAILEY_BRIDE = { age: 'adult', top: 'gown', ...HAIL, hat: 'veil', bow: null, headScale: 1.05 };
+export const CALEB = { age: 'teen', top: 'tee', color: '#3aa060', legs: '#2a3040', hat: 'capBack', hatColor: '#1f6a3a' };
+export const CALEB_HS = { age: 'adult', top: 'hoodie', color: '#3aa060', legs: '#2a3040', hat: 'capBack', hatColor: '#1f6a3a', headScale: 1.05 };
+export const CALEB_SUIT = { age: 'adult', top: 'suit', color: '#5a5a66', legs: '#5a5a66', shoes: '#1a1a20', tie: '#c8a0e0', hair: 'short', hairColor: '#3a2416', flower: '#fff', headScale: 1.05 };
+export const HUNTER = { age: 'teen', top: 'jacket', color: '#c8302a', color2: '#f2efe6', letter: 'W', legs: '#2a3040', hair: 'spiky', hairColor: '#f2c84a' };
+export const HUNTER_HS = { ...HUNTER, age: 'adult', headScale: 1.05 };
+export const HUNTER_TUX = { ...HUNTER_HS, top: 'suit', color: '#16161e', tie: '#16161e', legs: '#16161e', shoes: '#111' };
+export const MOM = { age: 'adult', top: 'cardigan', color: '#e07a5a', color2: '#f2efe6', legs: '#3a3a5a', hair: 'bun', hairColor: '#6a3a22', lashes: true };
+export const DAD = { age: 'adult', top: 'polo', color: '#3a6ab0', legs: '#4a4a52', hair: 'short', hairColor: '#3a2416', glasses: true };
+export const FIRSTMOM = { age: 'adult', top: 'cardigan', color: '#7a5ab0', color2: '#f2efe6', legs: '#3a3a4a', hair: 'curly', hairColor: '#7a6a5a', lashes: true };
+export const TEACHER = { age: 'adult', top: 'polo', color: '#e8e4da', legs: '#4a4a52', glasses: true, tie: '#a03a2a' };
+export const BRIANNA = { age: 'teen', top: 'tee', color: '#f2c21a', legs: '#4a5a8a', hair: 'curly', hairColor: '#2a1a12', lashes: true };
+export const JADA = { age: 'teen', top: 'tee', color: '#3ac0b0', legs: '#2a3040', hair: 'pony', hairColor: '#2a1a12', bow: '#f2c21a', lashes: true };
+export const GIRL = { age: 'teen', top: 'tee', color: '#ff8a6a', legs: '#3a4a7a', hair: 'bob', hairColor: '#e8c060', lashes: true };
+export const GIRL2 = { age: 'teen', top: 'hoodie', color: '#8a6ad8', legs: '#2a3040', hair: 'pony', hairColor: '#4a2a1a', lashes: true };
+export const BOY = { age: 'teen', top: 'tee', color: '#5a7ab0', legs: '#2a3040', hair: 'short', hairColor: '#2a1a12' };
+export const BOY2 = { age: 'teen', top: 'hoodie', color: '#4a4a5a', legs: '#2a3040', hat: 'beanie', hatColor: '#c8402c' };
+export const TYLER = { age: 'teen', top: 'hoodie', color: '#6a8a4a', legs: '#2a3040', hat: 'hood', hatColor: '#6a8a4a' };
+export const HOST = { age: 'adult', top: 'suit', color: '#c83a5a', legs: '#c83a5a', tie: '#f2efe6', hair: 'swoop', hairColor: '#f2d27a', lashes: true };
+export const DOCTOR = { age: 'adult', top: 'suit', color: '#f2f2f6', legs: '#4a4a52', tie: '#3a8ad8', hair: 'short', hairColor: '#8a8a90', glasses: true };
+export const PASTOR = { age: 'adult', top: 'robe', hair: 'short', hairColor: '#c8c8cc', glasses: '#c8c8cc' };
+export const KIDX = { age: 'kid', top: 'tee', color: '#e04a3a', legs: '#2a3040', hair: 'short', hairColor: '#2a1a12' };
+// ---- What If You Had a Wanted Level ----
+export const MAX = { age: 'adult', top: 'hoodie', color: '#ffc61a', legs: '#2a3550', hair: 'tuft', hairColor: '#101018', headScale: 1.05 };   // the yellow hoodie
+export const MAXKID = { age: 'kid', top: 'hoodie', color: '#ffc61a', legs: '#2a3550', hair: 'tuft', hairColor: '#101018' };
+export const LEO = { age: 'adult', top: 'jacket', color: '#2f6a8a', color2: '#f2efe6', legs: '#2a3040', hat: 'beanie', hatColor: '#d64a33', headScale: 1.05 };   // red beanie
+export const LEOKID = { age: 'kid', top: 'tee', color: '#2f6a8a', legs: '#2a3040', hat: 'beanie', hatColor: '#d64a33' };
+export const GUARD = { age: 'adult', top: 'jacket', color: '#22242c', color2: '#ffd23a', legs: '#22242c', hat: 'cap', hatColor: '#22242c', headScale: 1.08 };
+export const DRIVER = { age: 'adult', top: 'polo', color: '#5a7ab0', legs: '#3a3a4a', hair: 'short', hairColor: '#6a6a70', glasses: true };
+export const WOMAN = { age: 'adult', top: 'cardigan', color: '#c86aa0', color2: '#f2efe6', legs: '#3a3a5a', hair: 'bun', hairColor: '#2a1a12', lashes: true };
+export const CYCLIST = { age: 'adult', top: 'tee', color: '#3aa060', legs: '#22242c', hat: 'cap', hatColor: '#f2efe6' };
+export const CHILD = { age: 'kid', top: 'tee', color: '#ff8a6a', legs: '#3a4a7a', hair: 'pony', hairColor: '#2a1a12', bow: '#3ac0b0', lashes: true };
+export const FILMER = { age: 'teen', top: 'hoodie', color: '#8a6ad8', legs: '#2a3040', hair: 'pony', hairColor: '#4a2a1a', lashes: true };
+export const YELLER = { age: 'adult', top: 'polo', color: '#e07a3a', legs: '#3a3a4a', hair: 'spiky', hairColor: '#2a1a12' };
+export const VENDOR = { age: 'adult', top: 'apron', color: '#f2efe6', legs: '#3a3a4a', hair: 'short', hairColor: '#2a1a12', hat: 'cap', hatColor: '#3aa060' };
+export const ALIAS = { MAXKID: 'MAX', LEOKID: 'LEO', NOAH_SUIT: 'NOAH', BUG_SHADOW: 'BUG', BUG2: 'BUG', BUG4: 'BUG', BUG_PJ: 'BUG', BUG8: 'BUG', BUG10: 'BUG', BUG_PEANUT: 'BUG',
+  HAILEY_PJ: 'HAILEY', HAILEY_HS: 'HAILEY', HAILEY_WITCH: 'HAILEY', HAILEY_GOWN: 'HAILEY', HAILEY_BRIDE: 'HAILEY', CALEB_HS: 'CALEB', CALEB_SUIT: 'CALEB',
+  HUNTER_HS: 'HUNTER', HUNTER_TUX: 'HUNTER' };

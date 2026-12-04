@@ -1,0 +1,3804 @@
+{
+ "title": "What If You Had a GTA Wanted Level?",
+ "duration": 384.32,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.73,
+   "line": "Five stars. Above your head.",
+   "scene": "Black frame. Five gold stars slam in, one per beat, over a silhouette of Max's head. The light comes up: low angle on Max (yellow hoodie) frozen in the dusk plaza, the stars flashing above him like a crown nobody wants.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "starpop",
+     "gain": -8
+    },
+    {
+     "at": 0.2,
+     "name": "starpop",
+     "gain": -9
+    },
+    {
+     "at": 0.35,
+     "name": "starpop",
+     "gain": -9
+    },
+    {
+     "at": 0.5,
+     "name": "starpop",
+     "gain": -9
+    },
+    {
+     "at": 0.65,
+     "name": "starpop",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.73,
+   "end": 5.21,
+   "line": "Every person in the plaza can see them.",
+   "scene": "Wide: the whole festival crowd turns at once, every head tilting up toward the stars; phones start rising.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.21,
+   "end": 7.29,
+   "line": "A siren cuts through the music.",
+   "scene": "Red/blue light sweeps the stalls; the music notes drifting over the crowd snap off mid-air.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "siren",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.29,
+   "end": 10.07,
+   "line": "Your best friend Leo is behind a steel barrier.",
+   "scene": "Leo (red beanie) behind a steel crowd barrier, gripping the rail, eyes wide.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s005",
+   "start": 10.07,
+   "end": 13.57,
+   "line": "A delivery van is rolling down the hill toward the crowd.",
+   "scene": "The access road slopes down from the right: a white delivery van creeps forward, nobody inside, aimed at the crowd. A dotted arrow draws its path.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s006",
+   "start": 13.57,
+   "end": 15.69,
+   "line": "Security shouts your name.",
+   "scene": "A security guard (black cap, SECURITY tee) points across the plaza and yells.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "GUARD",
+      "text": "MAX!",
+      "at": 13.72,
+      "to": 13.86
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s007",
+   "start": 15.69,
+   "end": 16.89,
+   "line": "You could run.",
+   "scene": "Max's eyes dart left: a glowing RUN arrow appears.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s008",
+   "start": 16.89,
+   "end": 18.01,
+   "line": "You could hide.",
+   "scene": "Game-style choice wheel: RUN / HIDE / ??? spinning around Max's head.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s009",
+   "start": 18.01,
+   "end": 20.57,
+   "line": "But the van... keeps coming.",
+   "scene": "Low close-up: the van's front tyre rolling over the cobbles, slow and heavy.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hum",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s010",
+   "start": 20.57,
+   "end": 23.83,
+   "line": "And the stars... keep flashing.",
+   "scene": "Max, giant close-up, five stars flashing gold-red-gold, freeze-frame with dust hanging in the air.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "freeze",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s011",
+   "start": 23.83,
+   "end": 24.81,
+   "line": "Three hours earlier,",
+   "scene": "Rewind: the whole scene scrubs backwards (VHS lines), sun jumps up the sky, the plaza is quiet at noon. THREE HOURS EARLIER.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s012",
+   "start": 24.81,
+   "end": 26.91,
+   "line": "your biggest problem was choosing lunch.",
+   "scene": "Noon, food truck: Max squints at the menu. A thought cloud flips between a burger and tacos.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s013",
+   "start": 26.91,
+   "end": 28.99,
+   "line": "Your name is Max.",
+   "scene": "Max with a burger; a name tag MAX pops in. Leo beside him, stealing a fry.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s014",
+   "start": 28.99,
+   "end": 32.05,
+   "line": "And today, the world gives you a wanted level.",
+   "scene": "Max mid-bite; a faint gold shimmer gathers above his head. Something is loading.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s015",
+   "start": 32.05,
+   "end": 33.31,
+   "line": "Not on a screen...",
+   "scene": "A game screen with a little HUD meter of five star outlines; the stars peel off the screen and fly out at the camera.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 33.31,
+   "end": 35.49,
+   "line": "over your actual head.",
+   "scene": "The five empty star outlines land in a row above Max's real head. He doesn't notice. Leo does.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s017",
+   "start": 35.49,
+   "end": 40.81,
+   "line": "One star for risk. Two when someone might get hurt. Three when danger spreads.",
+   "scene": "Data card, THE SCALE: a column of five stars lighting one by one with labels: RISK · SOMEONE MIGHT GET HURT · DANGER SPREADS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "starpop",
+     "gain": -12
+    },
+    {
+     "at": 1.53,
+     "name": "starpop",
+     "gain": -12
+    },
+    {
+     "at": 3.37,
+     "name": "starpop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 40.81,
+   "end": 46.49,
+   "line": "Four for serious threat. Five... everyone expects the worst.",
+   "scene": "The card continues: SERIOUS THREAT, then the fifth star blazes red: EVERYONE EXPECTS THE WORST.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "starpop",
+     "gain": -11
+    },
+    {
+     "at": 2.17,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 46.49,
+   "end": 50.87,
+   "line": "The rule? The meter reacts to what people can see... not what you meant.",
+   "scene": "Blueprint diagram: an EYE feeds the meter (green arrow); a BRAIN with what you meant is unplugged (red X).",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 50.87,
+   "end": 52.45,
+   "line": "It cannot read your mind.",
+   "scene": "A scanner beam sweeps Max's head: MIND · NO SIGNAL.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s021",
+   "start": 52.45,
+   "end": 54.35,
+   "line": "It only sees the moment.",
+   "scene": "A camera viewfinder snaps a single frame of Max: THE MOMENT. Everything outside the frame goes grey.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.19,
+     "name": "shutter",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s022",
+   "start": 54.35,
+   "end": 56.97,
+   "line": "So what if you had a wanted level in real life?",
+   "scene": "TITLE: WHAT IF YOU HAD A WANTED LEVEL? with five stars stamping on behind the letters.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s023",
+   "start": 56.97,
+   "end": 59.53,
+   "line": "At first, it's hilarious.",
+   "scene": "Sunny city street: Max and Leo stroll toward a zebra crossing, laughing.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s024",
+   "start": 59.53,
+   "end": 61.43,
+   "line": "You cross before the light changes.",
+   "scene": "Max steps off the kerb; the pedestrian light is still red.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s025",
+   "start": 61.43,
+   "end": 62.89,
+   "line": "A driver brakes hard...",
+   "scene": "A blue car slams on its brakes inches away, skid marks, camera shake.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "screech",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s026",
+   "start": 62.89,
+   "end": 64.83,
+   "line": "One gold star pops above you.",
+   "scene": "POP: one gold star appears above Max, spinning into place.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.61,
+     "name": "starpop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s027",
+   "start": 64.83,
+   "end": 65.53,
+   "line": "What?",
+   "scene": "Max, confused face, the star bobbing above.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "What?",
+      "at": 64.98,
+      "to": 65.26
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s028",
+   "start": 65.53,
+   "end": 66.43,
+   "line": "You look up.",
+   "scene": "POV looking straight up: blue sky, and a single gold star hovering right there.",
+   "set": "crossing",
+   "kind": "POV",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s029",
+   "start": 66.43,
+   "end": 67.71,
+   "line": "The driver points.",
+   "scene": "The driver leans out of the window and points up.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s030",
+   "start": 67.71,
+   "end": 69.17,
+   "line": "A woman gasps.",
+   "scene": "A woman on the pavement gasps, hand over mouth.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s031",
+   "start": 69.17,
+   "end": 70.47,
+   "line": "Leo stares.",
+   "scene": "Leo stares, deadpan, chip halfway to his mouth.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s032",
+   "start": 70.47,
+   "end": 72.49,
+   "line": "Mate... you've got a star.",
+   "scene": "Two-shot: Leo points at the star.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "Mate... you've got a star.",
+      "at": 70.62,
+      "to": 72.12
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s033",
+   "start": 72.49,
+   "end": 74.47,
+   "line": "Look past the stars, you say.",
+   "scene": "Max grins and spreads his hands like a magician.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "Look past the stars.",
+      "at": 72.64,
+      "to": 73.68
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s034",
+   "start": 74.47,
+   "end": 75.71,
+   "line": "It's just a glitch.",
+   "scene": "Max shrugs; the star glitches for a frame, then snaps back.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "It's just a glitch.",
+      "at": 74.62,
+      "to": 75.36
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s035",
+   "start": 75.71,
+   "end": 76.75,
+   "line": "You wave it away.",
+   "scene": "Max swats at the star like a fly; it dodges.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s036",
+   "start": 76.75,
+   "end": 77.87,
+   "line": "It stays.",
+   "scene": "The star, smug, bobbing back into place.",
+   "set": "crossing",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s037",
+   "start": 77.87,
+   "end": 80.03,
+   "line": "You step back... still there.",
+   "scene": "Max hops backwards; the star follows exactly.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s038",
+   "start": 80.03,
+   "end": 81.59,
+   "line": "You walk around the block.",
+   "scene": "Top-down map of the block: Max's dotted path loops all the way around; the star rides above him the whole way.",
+   "set": "void",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 81.59,
+   "end": 82.75,
+   "line": "Still there.",
+   "scene": "Max, out of breath, deadpan. Star: still there.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s040",
+   "start": 82.75,
+   "end": 85.53,
+   "line": "Then you try to prove it's harmless.",
+   "scene": "Shopping-centre entrance: glass sliding doors, shop signs, Max striding in like he's proving a point.",
+   "set": "mall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s041",
+   "start": 85.53,
+   "end": 89.25,
+   "line": "At a shopping centre, you squeeze through a closing door before it shuts.",
+   "scene": "The glass doors slide shut; Max squeezes through sideways at the last second.",
+   "set": "mall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s042",
+   "start": 89.25,
+   "end": 90.43,
+   "line": "The alarm chirps.",
+   "scene": "A red alarm light above the doors flashes.",
+   "set": "mall",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "alarm",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s043",
+   "start": 90.43,
+   "end": 91.41,
+   "line": "Two stars.",
+   "scene": "A second star pops beside the first.",
+   "set": "mall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "starpop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s044",
+   "start": 91.41,
+   "end": 92.77,
+   "line": "A guard approaches.",
+   "scene": "A mall security guard walks in from the right, radio up.",
+   "set": "mall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 92.77,
+   "end": 95.59,
+   "line": "What now? Explain? Apologise?",
+   "scene": "Max, nervous; two option bubbles pop beside him: EXPLAIN? APOLOGISE?",
+   "set": "mall",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.03,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 1.45,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 95.59,
+   "end": 96.65,
+   "line": "You try both.",
+   "scene": "Max talks fast with both hands; the guard folds his arms.",
+   "set": "mall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s047",
+   "start": 96.65,
+   "end": 98.59,
+   "line": "He sees the alarm and you.",
+   "scene": "Over the guard's shoulder: what he sees is just Max, a flashing alarm, and two stars.",
+   "set": "mall",
+   "kind": "OTS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s048",
+   "start": 98.59,
+   "end": 101.03,
+   "line": "You leave. The stars follow.",
+   "scene": "Max walks out; the stars follow like balloons on a string.",
+   "set": "mall",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s049",
+   "start": 101.03,
+   "end": 106.05,
+   "line": "Plus: everyone can see the meter. Minus: nobody knows what caused it.",
+   "scene": "Plus/minus card: + EVERYONE CAN SEE THE METER / − NOBODY KNOWS WHAT CAUSED IT.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.71,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 106.05,
+   "end": 107.27,
+   "line": "Someone films you.",
+   "scene": "A teen holds up a phone, recording; red REC dot.",
+   "set": "mall",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shutter",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s051",
+   "start": 107.27,
+   "end": 108.93,
+   "line": "The clip starts after the alarm.",
+   "scene": "Phone video scrubber: the clip begins AFTER the alarm; the start of the story is missing.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 108.93,
+   "end": 111.91,
+   "line": "Online, you're the guy who broke in.",
+   "scene": "Social feed: GUY BREAKS INTO MALL ⭐⭐, views counting up, comments piling in.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 111.91,
+   "end": 114.69,
+   "line": "Who saw the beginning? Who saw the whole thing?",
+   "scene": "Timeline bar: BEGINNING (0 people) | ALARM | CLIP (40K people). Who saw the whole thing? Nobody.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 114.69,
+   "end": 116.99,
+   "line": "And now you make your worst decision.",
+   "scene": "Max, jaw set, eyes narrowed, stars glinting. Bad idea loading.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s055",
+   "start": 116.99,
+   "end": 118.89,
+   "line": "You try to outrun the label.",
+   "scene": "Max sprints; a giant sticker label, THE GUY WHO BROKE IN, chases him.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s056",
+   "start": 118.89,
+   "end": 120.81,
+   "line": "You sprint through a crowded plaza.",
+   "scene": "Running through the crowded plaza, speed lines, people blurred.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s057",
+   "start": 120.81,
+   "end": 122.07,
+   "line": "People jump aside.",
+   "scene": "Two people leap out of the way, arms flailing.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s058",
+   "start": 122.07,
+   "end": 123.47,
+   "line": "A cyclist swerves.",
+   "scene": "A cyclist swerves around Max, wobbling.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 0.3,
+     "name": "screech",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s059",
+   "start": 123.47,
+   "end": 124.67,
+   "line": "Three stars.",
+   "scene": "Third star: the row turns orange and starts flashing.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "starpop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s060",
+   "start": 124.67,
+   "end": 126.05,
+   "line": "Leo catches up.",
+   "scene": "Leo running after him, beanie flying.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s061",
+   "start": 126.05,
+   "end": 127.07,
+   "line": "Max, stop!",
+   "scene": "Leo reaches out.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "Max, stop!",
+      "at": 126.2,
+      "to": 126.76
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s062",
+   "start": 127.07,
+   "end": 128.45,
+   "line": "But you keep moving.",
+   "scene": "Max keeps running, smaller and smaller.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s063",
+   "start": 128.45,
+   "end": 131.91,
+   "line": "Can you outrun a symbol above your head? Not really.",
+   "scene": "Side-scroller gag: Max runs on a loop, the three stars glued above him no matter how fast. NOT REALLY.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.81,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 131.91,
+   "end": 138.45,
+   "line": "A wanted meter is not how real policing works. Real officers don't use a universal five-star scale.",
+   "scene": "Blueprint: a five-star scale with a big red line through it: NOT HOW REAL POLICING WORKS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 138.45,
+   "end": 141.67,
+   "line": "Real emergencies depend on the details and the danger.",
+   "scene": "Blueprint: an officer silhouette with two checkboxes: THE DETAILS · THE DANGER.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 141.67,
+   "end": 143.23,
+   "line": "But your neighbours don't know that.",
+   "scene": "Evening street: neighbours on doorsteps and in windows, all watching Max walk home under three stars.",
+   "set": "street",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s067",
+   "start": 143.23,
+   "end": 147.53,
+   "line": "They see five symbols from a video game... and fill in the story themselves.",
+   "scene": "Thought clouds over the neighbours fill themselves in: ROBBER? ESCAPED? DANGEROUS?",
+   "set": "street",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s068",
+   "start": 147.53,
+   "end": 148.61,
+   "line": "The hidden cost?",
+   "scene": "Night, Max's room: Max alone on the bed, hood up, stars lighting the ceiling gold.",
+   "set": "maxroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s069",
+   "start": 148.61,
+   "end": 151.43,
+   "line": "You start acting like the person everyone thinks you are.",
+   "scene": "Max in shadow, face half lit by the stars, looking like the person on the clip.",
+   "set": "maxroom",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s070",
+   "start": 151.43,
+   "end": 154.39,
+   "line": "You stop explaining. You stop asking for help.",
+   "scene": "Messages to Leo: 'it wasn't what it looked li…' typed, then deleted.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 154.39,
+   "end": 156.45,
+   "line": "Every stare feels accusing.",
+   "scene": "Max walking; windows full of eyes turning to follow him.",
+   "set": "street",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s072",
+   "start": 156.45,
+   "end": 160.71,
+   "line": "Is the meter making you dangerous... or making people treat you that way?",
+   "scene": "Mirror: Max's reflection wears a villain's grin under the stars. Max himself just looks tired.",
+   "set": "maxroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s073",
+   "start": 160.71,
+   "end": 167.15,
+   "line": "Stress makes the problem worse. In frightening events, people don't record every detail like a camera.",
+   "scene": "Blueprint: a CAMERA records the full scene; an EYE beside it.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 167.15,
+   "end": 168.89,
+   "line": "Their attention can narrow.",
+   "scene": "The eye's view-cone narrows to a tunnel around a pair of flashing stars.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 168.89,
+   "end": 171.01,
+   "line": "Their memory can be imperfect.",
+   "scene": "A memory puzzle with missing pieces.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 171.01,
+   "end": 179.93,
+   "line": "A 2004 meta-analysis examined twenty-seven tests of eyewitness identification and thirty-six tests of memory for event details.",
+   "scene": "Data card: 2004 META-ANALYSIS. Counters: 27 tests (eyewitness ID) and 36 tests (event details).",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.27,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.49,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 5.81,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 179.93,
+   "end": 183.89,
+   "line": "It found that high stress reduced accuracy overall.",
+   "scene": "Bars: accuracy under LOW STRESS vs HIGH STRESS, the high-stress bar drops.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 183.89,
+   "end": 187.01,
+   "line": "Does that make every witness wrong? No.",
+   "scene": "A crowd of witness icons; the word NO stamps across them.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.17,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 187.01,
+   "end": 189.75,
+   "line": "Confidence is not a perfect recording.",
+   "scene": "A witness says 'I'm 100% sure!' beside a cracked video tape.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 189.75,
+   "end": 192.83,
+   "line": "Leo knows you better. He has one habit.",
+   "scene": "Night stoop outside Max's building: Leo sits down next to him, three stars glowing overhead.",
+   "set": "stoop",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s081",
+   "start": 192.83,
+   "end": 196.45,
+   "line": "When he wants you to slow down, he taps his chest twice.",
+   "scene": "Close on Leo's fist tapping his chest: tap, tap, two rings ripple out.",
+   "set": "stoop",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "kick",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s082",
+   "start": 196.45,
+   "end": 198.05,
+   "line": "You used to laugh at it.",
+   "scene": "Memory (warm ink): two kids on a bus, little Leo tapping his chest and little Max cracking up.",
+   "set": "flash",
+   "kind": "FLASH",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink"
+  },
+  {
+   "id": "s083",
+   "start": 198.05,
+   "end": 200.75,
+   "line": "Now he does it again. Two taps.",
+   "scene": "Back on the stoop: Leo taps twice, holding Max's eye.",
+   "set": "stoop",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.75,
+     "name": "kick",
+     "gain": -12
+    },
+    {
+     "at": 1.97,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s084",
+   "start": 200.75,
+   "end": 204.01,
+   "line": "Look at me. Breathe.",
+   "scene": "Leo, steady, kind. Glowing words between them: LOOK AT ME. BREATHE.",
+   "set": "stoop",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s085",
+   "start": 204.01,
+   "end": 206.93,
+   "line": "You promise him you'll stop chasing the stars.",
+   "scene": "Max nods; they bump fists. The stars dim a little.",
+   "set": "stoop",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s086",
+   "start": 206.93,
+   "end": 209.03,
+   "line": "Then the festival happens.",
+   "scene": "Dusk: the plaza transformed into a street fair: lights, stalls, crowd, music.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s087",
+   "start": 209.03,
+   "end": 211.09,
+   "line": "You're helping Leo at a street fair.",
+   "scene": "Max carries a crate to Leo's lemonade stall; Leo by the steel barrier.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s088",
+   "start": 211.09,
+   "end": 214.93,
+   "line": "An unattended van starts rolling down the sloped access road...",
+   "scene": "Up the sloped access road: the parked van jolts and starts to roll. Nobody inside.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "kick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s089",
+   "start": 214.93,
+   "end": 217.11,
+   "line": "straight toward the crowd.",
+   "scene": "Top-down: the slope, the van's dotted path straight into the crowd blobs.",
+   "set": "void",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 217.11,
+   "end": 218.49,
+   "line": "Leo is near the barrier.",
+   "scene": "Leo by the barrier, back to the road, laughing with a customer.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s091",
+   "start": 218.49,
+   "end": 220.49,
+   "line": "A child is just beyond him.",
+   "scene": "A little girl with a balloon, just past Leo, right in the path.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s092",
+   "start": 220.49,
+   "end": 221.99,
+   "line": "You see everything.",
+   "scene": "Max, eyes wide; time freezes, dust hangs in the air, a cool tint.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "freeze",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s093",
+   "start": 221.99,
+   "end": 223.71,
+   "line": "The crowd sees you running.",
+   "scene": "Max bolts; the crowd only sees a guy with three stars running.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s094",
+   "start": 223.71,
+   "end": 225.17,
+   "line": "You vault the barrier.",
+   "scene": "Max vaults the steel barrier, speed lines.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s095",
+   "start": 225.17,
+   "end": 226.25,
+   "line": "Four stars.",
+   "scene": "Fourth star slams on, the row turns red.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "starpop",
+     "gain": -5
+    },
+    {
+     "at": 0.1,
+     "name": "siren",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s096",
+   "start": 226.25,
+   "end": 229.75,
+   "line": "You climb through the open driver's door... five stars.",
+   "scene": "Max hauls himself through the van's open driver door, fifth star pops.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.33,
+     "name": "starpop",
+     "gain": -5
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s097",
+   "start": 229.75,
+   "end": 230.89,
+   "line": "Security turns.",
+   "scene": "The guard spins round.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s098",
+   "start": 230.89,
+   "end": 231.97,
+   "line": "Phones rise.",
+   "scene": "A forest of phones rises over the crowd, REC dots everywhere.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shutter",
+     "gain": -10
+    },
+    {
+     "at": 0.5,
+     "name": "shutter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s099",
+   "start": 231.97,
+   "end": 234.15,
+   "line": "Someone yells, He's stealing the truck!",
+   "scene": "A man in the crowd points and yells.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "YELLER",
+      "text": "He's stealing the truck!",
+      "at": 232.88,
+      "to": 233.88
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s100",
+   "start": 234.15,
+   "end": 236.99,
+   "line": "But you're trying to stop it before it reaches the people.",
+   "scene": "Inside the van: Max's hand stretching for the handbrake; the windscreen full of crowd.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s101",
+   "start": 236.99,
+   "end": 242.01,
+   "line": "The rule hasn't changed. The meter shows what people see... not why you're doing it.",
+   "scene": "Split card: the meter shows WHAT PEOPLE SEE (five stars); WHY YOU'RE DOING IT is greyed out.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 242.01,
+   "end": 246.01,
+   "line": "The van picks up speed... at about eighty kilometres per hour,",
+   "scene": "Blueprint speedometer: the needle swings to 80 km/h.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.65,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 246.01,
+   "end": 249.55,
+   "line": "it covers more than twenty-two metres every second.",
+   "scene": "Ruler: the van covers 22 m every second; a 1-second clock ticks.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.89,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 249.55,
+   "end": 256.73,
+   "line": "NHTSA training material gives drivers about one and a half seconds to perceive a hazard, react and apply the brakes.",
+   "scene": "Timer: PERCEIVE → REACT → BRAKE = 1.5 s.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4.01,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 5.13,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 6.43,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 256.73,
+   "end": 262.27,
+   "line": "At that speed, the vehicle travels roughly thirty-three metres before braking even begins.",
+   "scene": "Distance bar: 33 m travelled before braking even begins.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.47,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 262.27,
+   "end": 270.21,
+   "line": "And that is not the full stopping distance. In its fifty-mile-per-hour example, the total is about sixty-seven metres.",
+   "scene": "The bar keeps going: 50 MPH EXAMPLE: total stopping distance about 67 m.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 5.77,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 270.21,
+   "end": 272.11,
+   "line": "You have seconds.",
+   "scene": "Max in the cab, a red countdown ring closing around him.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s108",
+   "start": 272.11,
+   "end": 275.81,
+   "line": "Leo taps his chest twice. The signal. Look at me.",
+   "scene": "Through the windscreen: Leo, outside, taps his chest twice.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.93,
+     "name": "kick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s109",
+   "start": 275.81,
+   "end": 277.55,
+   "line": "You can let go and run.",
+   "scene": "Max: the open door to his left glows RUN.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s110",
+   "start": 277.55,
+   "end": 279.79,
+   "line": "Maybe the stars will follow someone else.",
+   "scene": "The five stars drift off Max toward a random bystander... tempting.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s111",
+   "start": 279.79,
+   "end": 283.43,
+   "line": "Or you can stay... and keep the crowd safe.",
+   "scene": "Max turns back to the wheel, determined.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s112",
+   "start": 283.43,
+   "end": 287.75,
+   "line": "What matters more? Clearing your name... or getting everyone out of the way?",
+   "scene": "Balance scale: CLEARING YOUR NAME vs EVERYONE OUT OF THE WAY. The scale tips to everyone.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 287.75,
+   "end": 291.99,
+   "line": "You pull the brake and shout for everyone to get behind the concrete posts.",
+   "scene": "Max yanks the handbrake with both hands; sparks at the wheels.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "screech",
+     "gain": -5
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s114",
+   "start": 291.99,
+   "end": 293.89,
+   "line": "Leo helps guide the child away.",
+   "scene": "Leo scoops the child and her balloon behind a concrete post.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "Everyone behind the posts!",
+      "at": 292.14,
+      "to": 292.9
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s115",
+   "start": 293.89,
+   "end": 296.49,
+   "line": "The van clips the barrier and stops.",
+   "scene": "The van clips the steel barrier and jolts to a stop; dust, shake.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "crunch",
+     "gain": -4
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s116",
+   "start": 296.49,
+   "end": 297.71,
+   "line": "Nobody is hurt.",
+   "scene": "Dust settles. Everyone stands up, unhurt; the balloon floats free.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s117",
+   "start": 297.71,
+   "end": 299.75,
+   "line": "And you... don't run.",
+   "scene": "Max climbing out of the van, five stars blazing. Everybody waits for him to run.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s118",
+   "start": 299.75,
+   "end": 302.47,
+   "line": "You lower your hands. You step back.",
+   "scene": "Max raises his hands, then lowers them slowly.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s119",
+   "start": 302.47,
+   "end": 304.87,
+   "line": "Look past the stars, you say.",
+   "scene": "Max to the guard, calm.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "Look past the stars.",
+      "at": 302.62,
+      "to": 303.68
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s120",
+   "start": 304.87,
+   "end": 307.35,
+   "line": "You tell security exactly what happened.",
+   "scene": "Max explains; the guard listens, radio lowered.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s121",
+   "start": 307.35,
+   "end": 311.23,
+   "line": "You point to the van, the slope and the camera above the loading bay.",
+   "scene": "Max points; callout labels pop: THE VAN · THE SLOPE · THE CAMERA above the loading bay.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.79,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.49,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.29,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s122",
+   "start": 311.23,
+   "end": 313.59,
+   "line": "You ask them to check the full recording.",
+   "scene": "Security office: a wall of CCTV monitors; the guard sits at the desk.",
+   "set": "cctv",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 313.59,
+   "end": 320.43,
+   "line": "The video shows you crossing the barrier... then the van rolling toward the crowd. Then you stopping it.",
+   "scene": "CCTV monitor playback, frame by frame: Max crosses the barrier... the van rolling... Max stopping it. FULL RECORDING.",
+   "set": "cctv",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s124",
+   "start": 320.43,
+   "end": 321.99,
+   "line": "The five stars flicker.",
+   "scene": "Max, five stars flickering.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s125",
+   "start": 321.99,
+   "end": 323.37,
+   "line": "One disappears.",
+   "scene": "One star pops out of existence.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s126",
+   "start": 323.37,
+   "end": 324.65,
+   "line": "Then another.",
+   "scene": "And another.",
+   "set": "plaza",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s127",
+   "start": 324.65,
+   "end": 329.25,
+   "line": "Not because you escaped... but because the full story is visible.",
+   "scene": "Wide: the crowd lowers phones; someone claps; the stars fade one by one.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "applause",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s128",
+   "start": 329.25,
+   "end": 331.05,
+   "line": "Leo taps his chest twice.",
+   "scene": "Leo taps his chest twice.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.03,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s129",
+   "start": 331.05,
+   "end": 332.49,
+   "line": "You tap yours back.",
+   "scene": "Max taps back. Both grin. No stars.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s130",
+   "start": 332.49,
+   "end": 334.57,
+   "line": "You could have tried to beat the meter.",
+   "scene": "Dusk, festival back on: Max and Leo by the stall, the van behind the barrier.",
+   "set": "plaza",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s131",
+   "start": 334.57,
+   "end": 337.39,
+   "line": "Instead, you chose the people in front of you.",
+   "scene": "The kid hands Max her balloon. Max laughs.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s132",
+   "start": 337.39,
+   "end": 339.05,
+   "line": "Is any of this real?",
+   "scene": "Title card: IS ANY OF THIS REAL?",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "stinger"
+  },
+  {
+   "id": "s133",
+   "start": 339.05,
+   "end": 343.99,
+   "line": "The wanted stars are fiction. Real police work has no shared video-game meter.",
+   "scene": "Checklist: WANTED STARS: FICTION (red stamp). REAL POLICE METER: DOESN'T EXIST.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.19,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 343.99,
+   "end": 352.31,
+   "line": "But the physics is real: speed means distance covered before a person can react, and braking takes extra distance after that.",
+   "scene": "Checklist: PHYSICS: REAL (green), with the reaction + braking distance bar.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.29,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 352.31,
+   "end": 357.67,
+   "line": "Stress can affect what witnesses remember... though researchers still test when those effects appear.",
+   "scene": "Checklist: STRESS & MEMORY: REAL, STILL BEING TESTED (amber).",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.33,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 357.67,
+   "end": 359.99,
+   "line": "A glowing number cannot prove guilt.",
+   "scene": "A glowing star in a courtroom: a gavel taps NOT PROOF.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 359.99,
+   "end": 362.75,
+   "line": "And a dramatic clip is not the whole event.",
+   "scene": "The viral clip zooms out to reveal the full timeline it was cut from.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 362.75,
+   "end": 364.81,
+   "line": "So what should a wanted level measure?",
+   "scene": "Max, calm, one gentle star outline above him.",
+   "set": "plaza",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s139",
+   "start": 364.81,
+   "end": 367.55,
+   "line": "Not how scary you look... what you do next.",
+   "scene": "The star outline turns into a little action icon: WHAT YOU DO NEXT.",
+   "set": "plaza",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s140",
+   "start": 367.55,
+   "end": 372.59,
+   "line": "What would your wanted level be after one bad decision? Tell us in the comments.",
+   "scene": "End screen: WHAT WOULD YOUR WANTED LEVEL BE AFTER ONE BAD DECISION? Comment bubble.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 372.59,
+   "end": 378.45,
+   "line": "And if you'd stay to help when everyone misunderstood you... hit like, and subscribe for more What Ifs.",
+   "scene": "Like + subscribe pills, Max and Leo waving.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.49,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.17,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 378.45,
+   "end": 384.32,
+   "line": "Because the next time you see five stars above someone... look past the stars.",
+   "scene": "Final card: five stars float up and fade. LOOK PAST THE STARS.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.69,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 23.83
+  },
+  {
+   "start": 23.83,
+   "mood": "playful",
+   "intensity": 0.45,
+   "end": 35.49
+  },
+  {
+   "start": 35.49,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 54.35
+  },
+  {
+   "start": 54.35,
+   "mood": "epic",
+   "intensity": 0.55,
+   "end": 56.97
+  },
+  {
+   "start": 56.97,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 82.75
+  },
+  {
+   "start": 82.75,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 101.03
+  },
+  {
+   "start": 101.03,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 114.69
+  },
+  {
+   "start": 114.69,
+   "mood": "action",
+   "intensity": 0.6,
+   "end": 131.91
+  },
+  {
+   "start": 131.91,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 147.53
+  },
+  {
+   "start": 147.53,
+   "mood": "sad",
+   "intensity": 0.4,
+   "end": 160.71
+  },
+  {
+   "start": 160.71,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 189.75
+  },
+  {
+   "start": 189.75,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 206.93
+  },
+  {
+   "start": 206.93,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 211.09
+  },
+  {
+   "start": 211.09,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 221.99
+  },
+  {
+   "start": 221.99,
+   "mood": "action",
+   "intensity": 0.7,
+   "end": 242.01
+  },
+  {
+   "start": 242.01,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 270.21
+  },
+  {
+   "start": 270.21,
+   "mood": "epic",
+   "intensity": 0.6,
+   "end": 287.75
+  },
+  {
+   "start": 287.75,
+   "mood": "action",
+   "intensity": 0.7,
+   "end": 296.49
+  },
+  {
+   "start": 296.49,
+   "mood": "wonder",
+   "intensity": 0.4,
+   "end": 320.43
+  },
+  {
+   "start": 320.43,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 331.05
+  },
+  {
+   "start": 331.05,
+   "mood": "triumph",
+   "intensity": 0.5,
+   "end": 337.39
+  },
+  {
+   "start": 337.39,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 367.55
+  },
+  {
+   "start": 367.55,
+   "mood": "triumph",
+   "intensity": 0.45,
+   "end": 384.32
+  }
+ ]
+}

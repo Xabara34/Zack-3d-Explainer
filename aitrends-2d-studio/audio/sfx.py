@@ -287,6 +287,58 @@ def buzz(dur=1.5, seed=35, **_):
     return normalize(np.stack([x * l, x * r], 1).astype(np.float32), -6)
 
 
+@sfx("police-style two-tone siren wail, passing", 2.5)
+def siren(dur=2.5, seed=40, **_):
+    n = secs(dur); t = t_axis(n); u = np.linspace(0, 1, n)
+    f = 700 + 350 * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 1.6 * t)))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)) * np.sin(np.pi * u) ** 0.5
+    return normalize(fade(reverb(stereo(lp(x.astype(np.float32), 4000), 0, 0.3), 0.25, 0.2)), -4)
+
+
+@sfx("tyre screech / hard braking", 1.2)
+def screech(dur=1.2, seed=41, **_):
+    n = secs(dur); t = t_axis(n); u = np.linspace(0, 1, n)
+    f = 1900 + 300 * np.sin(2 * np.pi * 9 * t) - 500 * u
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) * 0.5 + bp(noise(n, seed), 1800, 3200) * 1.2
+    x = x * np.minimum(1, u * 20) * (1 - u) ** 0.6
+    return normalize(fade(stereo(x.astype(np.float32), 0, 0.4)), -4)
+
+
+@sfx("electronic security alarm chirps", 1.0)
+def alarm(dur=1.0, seed=42, **_):
+    n = secs(dur); t = t_axis(n)
+    gate = (np.sin(2 * np.pi * 6 * t) > 0).astype(np.float32)
+    x = osc("square", 2600, n) * 0.4 * gate + sine(np.full(n, 1300.0), n) * 0.3 * gate
+    return normalize(fade(stereo(lp(x, 6000).astype(np.float32), 0, 0.3)), -6)
+
+
+@sfx("arcade star chime (wanted star pops on)", 0.8)
+def starpop(dur=0.8, seed=43, **_):
+    n = secs(dur); out = np.zeros(n, np.float32)
+    for k, m in enumerate([76, 83, 88]):
+        a = secs(0.06 * k); m_ = n - a
+        out[a:] += (osc("square", midi_hz(m), m_) * 0.25 + sine(np.full(m_, midi_hz(m + 12)), m_) * 0.3) * expdec(m_, 0.18)
+    return normalize(reverb(stereo(out, 0, 0.5), 0.2, 0.25), -3)
+
+
+@sfx("phone camera shutter click", 0.3)
+def shutter(dur=0.3, seed=44, **_):
+    n = secs(dur); x = np.zeros(n, np.float32)
+    for a in (0, secs(0.07)): m = secs(0.03); x[a:a + m] += hp(noise(m, seed + a), 2000) * expdec(m, 0.008)
+    return normalize(stereo(x, 0, 0.2), -6)
+
+
+@sfx("metal crunch impact (vehicle hits barrier)", 1.2)
+def crunch(dur=1.2, seed=45, **_):
+    n = secs(dur); x = _thump(n, 120, 35, 0.35, 0.8, seed) * 1.2
+    x += bp(noise(n, seed), 600, 4000) * expdec(n, 0.12) * 0.9
+    for k in range(6):
+        a = secs(0.05 + 0.08 * k); m = n - a; x[a:] += sine(np.full(m, 900.0 + 400 * k), m) * expdec(m, 0.05) * 0.15
+    return normalize(reverb(stereo(x.astype(np.float32), 0, 0.4), 0.3, 0.25), -2)
+
+
 def make(name, **kw):
     if name not in LIB: raise KeyError(f"unknown sfx '{name}'. Available: {', '.join(LIB)}")
     k = {"dur": LIB[name]["dur"], **{a: b for a, b in kw.items() if b is not None}}
