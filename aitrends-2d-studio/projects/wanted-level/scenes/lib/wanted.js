@@ -9,6 +9,7 @@ export function star(g, x, y, R, fill = '#ffd23a', o = {}) {
 export const starColor = (n, t) => n >= 4 ? ((Math.floor(t * 4) % 2) ? '#ff3a3a' : '#ffd23a') : n === 3 ? '#ff9a2a' : '#ffd23a';
 // n stars (0-5) in a row centred at x,y. o: { slots (show empty outlines), popT (seconds since last star appeared), flash, gone:[[i, tGone]], R }
 export function wanted(g, x, y, R, n, t, o = {}) {
+  if (o.popT != null && o.popT < 0) o = { ...o, popT: null };
   const sp = R * 2.35, total = o.slots ? 5 : Math.ceil(n), x0 = x - (total - 1) * sp / 2, bob = Math.sin(t * 2.2) * R * 0.12;
   for (let i = 0; i < total; i++) {
     const sx = x0 + i * sp, sy = y + bob + Math.sin(t * 2.2 + i * 0.7) * R * 0.05; const on = i < n;
