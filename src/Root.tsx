@@ -1,6 +1,7 @@
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
+import { FreestylePreview } from "./infographic/FreestylePreview";
 
 // Welcome to the Remotion Three Starter Kit!
 // Two compositions have been created, showing how to use
@@ -51,6 +52,14 @@ export const RemotionRoot: React.FC = () => {
             },
           };
         }}
+      />
+      <Composition
+        id="FreestylePreview"
+        component={FreestylePreview}
+        fps={30}
+        durationInFrames={750}
+        width={1920}
+        height={1080}
       />
     </>
   );
