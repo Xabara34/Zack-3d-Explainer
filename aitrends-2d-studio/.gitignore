@@ -3,3 +3,4 @@ build/
 out/
 __pycache__/
 projects/_preview_mix/
+projects/*/input/*.wav
