@@ -4,6 +4,8 @@ import { getMediaMetadata } from "./helpers/get-media-metadata";
 import { FreestylePreview } from "./infographic/FreestylePreview";
 import { SandwichLine, SANDWICH_FRAMES } from "./sandwich/SandwichLine";
 import { MoneySystems, SYSTEMS_FRAMES } from "./systems/MoneySystems";
+import { TheWell, WELL_FRAMES } from "./redpack/TheWell";
+import { YourMove, MOVE_FRAMES } from "./redpack/YourMove";
 
 // Welcome to the Remotion Three Starter Kit!
 // Two compositions have been created, showing how to use
@@ -78,6 +80,22 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={SYSTEMS_FRAMES}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="TheWell"
+        component={TheWell}
+        fps={30}
+        durationInFrames={WELL_FRAMES}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="YourMove"
+        component={YourMove}
+        fps={30}
+        durationInFrames={MOVE_FRAMES}
+        width={1080}
+        height={1920}
       />
     </>
   );
