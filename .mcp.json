@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openmotion": {
+      "type": "http",
+      "url": "https://apps.open-design.ai/mcp"
+    }
+  }
+}
