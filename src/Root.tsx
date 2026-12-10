@@ -3,6 +3,7 @@ import { Scene, myCompSchema } from "./Scene";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
 import { FreestylePreview } from "./infographic/FreestylePreview";
 import { SandwichLine, SANDWICH_FRAMES } from "./sandwich/SandwichLine";
+import { MoneySystems, SYSTEMS_FRAMES } from "./systems/MoneySystems";
 
 // Welcome to the Remotion Three Starter Kit!
 // Two compositions have been created, showing how to use
@@ -69,6 +70,14 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={SANDWICH_FRAMES}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="MoneySystems"
+        component={MoneySystems}
+        fps={30}
+        durationInFrames={SYSTEMS_FRAMES}
+        width={1920}
+        height={1080}
       />
     </>
   );
