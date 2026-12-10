@@ -137,6 +137,15 @@ Unless the user specifies otherwise:
 - Do not add a logo, watermark, channel name, music, or SFX unless requested.
 - Do not imitate exact shot sequences, wording, or unique artwork from the reference videos. Recreate the general design principles with original scenes and assets.
 
+## Optional: OpenMotion hybrid layer
+
+When the OpenMotion MCP is connected and a scene would genuinely benefit from cinematic depth, layered composition, 3D-style movement, particles, advanced transitions or camera movement, consult `references/openmotion-hybrid.md`.
+
+- It is optional. Without it, or without OpenMotion, this skill works exactly as described above.
+- It is renderer-independent: use the project's existing stack and do not add a renderer for it.
+- Every scene starts at the flat vector level; use a higher effect level only with a stated storytelling reason. Aim for 1–3 OpenMotion hero moments at most, with roughly 15% of running time as a soft ceiling, never a target.
+- The eight phases, the visual identity, the audio rules and the preview approval gate are unchanged.
+
 ## Files to consult
 
 - `references/visual-style.md` — visual rules grounded in the two supplied videos.
@@ -145,3 +154,4 @@ Unless the user specifies otherwise:
 - `references/production-checklist.md` — preview and final-render checks.
 - `templates/project-brief.md` — reusable brief for a new project.
 - `scripts/probe-media.sh` — inspect media metadata with FFprobe.
+- `references/openmotion-hybrid.md` — optional effect levels and OpenMotion hero moments (read only when used).

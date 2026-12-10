@@ -28,3 +28,4 @@ Or ask Claude Code to use the skill in ordinary language:
 - If a new renderer is needed, Claude should choose a lightweight 2D vector-based approach compatible with the installed environment.
 - It does not include the source videos or copy their exact scenes.
 - The skill describes the shared visual language and gives Claude a repeatable production workflow.
+- Optional: `references/openmotion-hybrid.md` adds selective cinematic depth and OpenMotion hero moments; it is not required and does not change the default workflow.
