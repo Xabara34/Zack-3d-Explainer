@@ -1,0 +1,198 @@
+[00:00.00 -> 00:00.83] Day seven.
+[00:00.83 -> 00:02.36] Eleven o'clock at night.
+[00:02.90 -> 00:05.12] You are standing on the roof of a parking garage.
+[00:05.58 -> 00:07.88] In the corner of your eye, there is a small map.
+[00:08.30 -> 00:10.60] A yellow marker is blinking on the next roof.
+[00:11.20 -> 00:12.16] Above it, a number.
+[00:12.16 -> 00:14.50] Ten thousand dollars.
+[00:14.50 -> 00:15.70] Your health bar is full.
+[00:16.14 -> 00:17.68] Your bank balance is not.
+[00:18.16 -> 00:21.80] It says minus two thousand, three hundred and forty dollars.
+[00:21.80 -> 00:24.22] The gap between the two roofs is four meters.
+[00:24.22 -> 00:27.00] Behind you, the stairwell door opens.
+[00:27.44 -> 00:27.88] It is Leo.
+[00:28.40 -> 00:29.44] He is holding your phone.
+[00:29.90 -> 00:33.36] He says, Max, you didn't read rule five.
+[00:33.36 -> 00:35.88] Seven days earlier, none of this made sense.
+[00:36.36 -> 00:37.40] Your name is Max.
+[00:37.92 -> 00:41.48] On Monday morning, you wake up and the world has a screen on it.
+[00:41.78 -> 00:43.54] There is a map in the corner of your eye.
+[00:43.92 -> 00:45.42] There is a green bar under it.
+[00:45.68 -> 00:48.66] And there is a number that says zero dollars.
+[00:48.66 -> 00:49.90] Your phone buzzes.
+[00:50.10 -> 00:51.48] A message from no one.
+[00:51.48 -> 00:52.12] Welcome.
+[00:52.68 -> 00:55.00] For seven days, you live by game rules.
+[00:55.60 -> 00:56.40] Rule one.
+[00:56.40 -> 00:59.10] If you get hurt, rest, and your health comes back.
+[00:59.60 -> 01:00.48] Rule two.
+[01:00.48 -> 01:03.34] If your health reaches zero, you wake up at the hospital.
+[01:03.72 -> 01:05.20] The hospital bill is real.
+[01:05.72 -> 01:06.74] Rule three.
+[01:06.74 -> 01:08.44] Every day, markers will appear.
+[01:08.92 -> 01:10.20] Finish them, and you get paid.
+[01:10.68 -> 01:11.72] Rule four.
+[01:11.72 -> 01:14.00] You can only save your progress when you sleep.
+[01:14.60 -> 01:15.70] There is a fifth line.
+[01:16.16 -> 01:17.92] It is long and grey.
+[01:17.92 -> 01:18.96] You scroll past it.
+[01:19.42 -> 01:20.48] Nobody reads the terms.
+[01:20.48 -> 01:21.70] Remember that.
+[01:22.22 -> 01:23.72] On day one, you test it.
+[01:24.08 -> 01:25.00] You sprint to school.
+[01:25.44 -> 01:26.42] You don't slow down.
+[01:26.82 -> 01:27.92] Your lungs don't burn.
+[01:28.38 -> 01:30.34] In real life, this is impossible.
+[01:30.84 -> 01:34.54] Even elite sprinters can only hold their top speed for a few seconds.
+[01:34.94 -> 01:38.36] After that, the body runs out of fast fuel and slows down.
+[01:38.70 -> 01:40.70] In the game, you just keep going.
+[01:41.12 -> 01:42.80] At lunch, you fall off a wall.
+[01:43.22 -> 01:44.70] Your green bar drops to half.
+[01:45.26 -> 01:46.04] Leo runs over.
+[01:46.42 -> 01:48.08] You sit on a bench for one minute.
+[01:48.38 -> 01:49.60] The bar fills back up.
+[01:49.60 -> 01:51.56] The scrape on your arm is gone.
+[01:52.18 -> 01:53.34] Leo stares at your arm.
+[01:53.84 -> 01:55.08] That is not normal.
+[01:55.52 -> 01:56.10] He is right.
+[01:56.50 -> 01:58.98] In real life, a scrape takes days to heal.
+[01:59.32 -> 02:01.92] A broken bone usually needs six to eight weeks.
+[02:02.36 -> 02:03.92] Your body does not refill.
+[02:04.38 -> 02:07.58] It repairs, slowly, and it keeps a record.
+[02:08.02 -> 02:10.10] But on day one, you don't care about that.
+[02:10.40 -> 02:12.20] You feel like you can't get hurt.
+[02:12.70 -> 02:15.12] On day two, the first yellow marker appears.
+[02:15.54 -> 02:16.32] It is on Mrs.
+[02:16.54 -> 02:18.30] Okafor's door, two streets away.
+[02:18.30 -> 02:21.08] The task says, carry the shopping home.
+[02:21.56 -> 02:23.54] You carry four bags up three floors.
+[02:24.06 -> 02:24.88] A message appears.
+[02:25.40 -> 02:26.02] Mission passed.
+[02:26.52 -> 02:28.08] Plus fifty dollars.
+[02:28.08 -> 02:30.86] Your number changes from zero to fifty.
+[02:30.86 -> 02:32.46] Leo looks at the screen on your phone.
+[02:32.94 -> 02:34.66] You are getting paid for errands?
+[02:35.08 -> 02:37.18] By the evening, you have done six markers.
+[02:37.70 -> 02:39.64] You have three hundred dollars.
+[02:39.64 -> 02:41.34] You walk past your favourite bakery.
+[02:41.74 -> 02:42.98] You walk past Leo's house.
+[02:43.42 -> 02:45.34] You walk past your own street sign.
+[02:45.34 -> 02:47.10] You stop looking at the street.
+[02:47.56 -> 02:48.90] You only look at the map.
+[02:49.52 -> 02:55.42] A 2020 study found that people who relied more on GPS had weaker spatial memory over time.
+[02:55.78 -> 02:59.62] They could follow the line, but they learned less about the place around them.
+[02:59.98 -> 03:01.48] That is what happens to you.
+[03:01.88 -> 03:03.20] You stop seeing the city.
+[03:03.64 -> 03:04.92] You only see markers.
+[03:05.68 -> 03:07.88] On day three, the markers get harder.
+[03:08.30 -> 03:09.64] Each one pays more.
+[03:10.16 -> 03:13.50] One says, cross the skate park in under thirty seconds.
+[03:14.24 -> 03:15.92] Reward, two hundred dollars.
+[03:15.92 -> 03:17.06] You take the high ramp.
+[03:17.40 -> 03:18.48] You don't check the landing.
+[03:18.92 -> 03:19.54] Why would you?
+[03:19.96 -> 03:21.08] Your health comes back.
+[03:21.44 -> 03:22.50] You land on the rail.
+[03:22.94 -> 03:24.32] The bar drops to zero.
+[03:24.80 -> 03:26.62] The world goes grey.
+[03:26.62 -> 03:28.22] You wake up in a hospital bed.
+[03:28.56 -> 03:30.14] A nurse is writing on a clipboard.
+[03:30.70 -> 03:31.68] She hands you a paper.
+[03:32.24 -> 03:32.72] Ambulance.
+[03:32.72 -> 03:34.22] X-ray.
+[03:34.22 -> 03:34.22] Treatment.
+[03:34.22 -> 03:37.10] Two thousand, six hundred and forty dollars.
+[03:37.10 -> 03:38.56] Your number changes.
+[03:39.18 -> 03:41.84] Minus two thousand, three hundred and forty.
+[03:41.84 -> 03:44.32] In a game, the hospital is a reset button.
+[03:44.78 -> 03:52.18] In real life, an ambulance ride alone can cost hundreds or even thousands of dollars, and that is before any treatment.
+[03:52.78 -> 03:53.92] Leo is in the waiting room.
+[03:54.30 -> 03:55.98] He has been there for three hours.
+[03:56.46 -> 03:58.20] He says, I thought you were gone.
+[03:58.64 -> 04:00.28] You say, I can't be gone.
+[04:00.64 -> 04:01.24] That's the rule.
+[04:01.24 -> 04:02.14] Quick pause.
+[04:02.70 -> 04:06.74] If you could live one week by the rules of any game, which game would you pick?
+[04:07.18 -> 04:08.02] Write it in the comments.
+[04:08.36 -> 04:10.50] The most requested one could be the next video.
+[04:10.96 -> 04:13.04] On day four, Leo wants to try.
+[04:13.40 -> 04:15.38] He watched you jump the wall on day one.
+[04:15.72 -> 04:16.76] He thinks it is easy.
+[04:17.18 -> 04:18.68] He runs at the same wall.
+[04:19.08 -> 04:22.32] You look at him, and for the first time, you notice something.
+[04:22.90 -> 04:24.58] Leo has no green bar.
+[04:25.06 -> 04:25.74] Nobody does.
+[04:26.20 -> 04:26.76] Not Leo.
+[04:27.18 -> 04:27.66] Not Mrs.
+[04:27.78 -> 04:28.18] Okafor.
+[04:28.50 -> 04:29.12] Not the nurse.
+[04:29.12 -> 04:32.74] You are the only person in the city with a health bar.
+[04:33.22 -> 04:34.94] You grab his jacket before he jumps.
+[04:35.32 -> 04:36.60] You both fall on the grass.
+[04:37.10 -> 04:37.72] He is fine.
+[04:38.08 -> 04:39.46] But you are shaking.
+[04:40.24 -> 04:43.74] Falls are one of the most common causes of serious injury in the world.
+[04:44.08 -> 04:49.10] The World Health Organization lists them as the second leading cause of accidental injury deaths.
+[04:49.50 -> 04:52.00] Everyone around you is playing with one life.
+[04:52.36 -> 04:55.14] You forgot that, because you thought you had more.
+[04:55.14 -> 04:58.58] On day five, you try to fix your debt the fast way.
+[04:59.08 -> 05:00.58] The markers are getting stranger.
+[05:01.20 -> 05:01.84] Climb the crane.
+[05:02.32 -> 05:03.04] Jump the canal.
+[05:03.54 -> 05:05.82] Each one pays a little more than the last.
+[05:06.26 -> 05:08.02] You climb the first ladder of the crane.
+[05:08.50 -> 05:10.92] Halfway up, the wind starts to push you.
+[05:11.22 -> 05:12.18] Your hands are cold.
+[05:12.62 -> 05:14.80] The marker says three hundred dollars.
+[05:14.80 -> 05:15.96] You climb back down.
+[05:16.50 -> 05:17.74] Leo is waiting at the bottom.
+[05:18.14 -> 05:19.04] He doesn't ask why.
+[05:19.44 -> 05:21.00] You notice something about the markers.
+[05:21.52 -> 05:24.76] The reward always goes up when the danger goes up.
+[05:24.76 -> 05:27.82] Nobody pays you three hundred dollars to carry shopping.
+[05:28.32 -> 05:31.36] They pay you to risk the thing you only have one of.
+[05:31.76 -> 05:33.12] The game doesn't care about you.
+[05:33.46 -> 05:34.44] It only counts.
+[05:35.32 -> 05:36.88] On day six, you don't sleep.
+[05:37.30 -> 05:38.80] You stay up looking at the map.
+[05:39.28 -> 05:42.96] In real life, sleep is when your brain stores what happened during the day.
+[05:43.36 -> 05:45.70] Without it, memory and judgment get worse.
+[05:46.24 -> 05:48.58] In the game, sleep is when you save.
+[05:49.10 -> 05:49.72] You don't save.
+[05:50.36 -> 05:51.88] Now you are back on the roof.
+[05:51.88 -> 05:53.02] Day seven.
+[05:53.02 -> 05:55.62] Ten thousand dollars on the next roof.
+[05:56.10 -> 05:57.80] Enough to pay the hospital and more.
+[05:58.46 -> 05:59.66] Leo is at the stairwell door.
+[06:00.10 -> 06:01.78] He walks over and shows you the phone.
+[06:02.18 -> 06:02.94] He scrolled down.
+[06:03.32 -> 06:05.12] He read the long grey line.
+[06:05.54 -> 06:06.02] Rule five.
+[06:06.64 -> 06:07.60] You have one respawn.
+[06:08.22 -> 06:09.66] You used it on day three.
+[06:09.66 -> 06:10.76] At the skate park.
+[06:11.20 -> 06:14.00] If you fall now, you don't wake up in a hospital bed.
+[06:14.50 -> 06:16.06] Leo doesn't say anything else.
+[06:16.48 -> 06:17.82] He taps his chest twice.
+[06:17.82 -> 06:18.90] Look at me.
+[06:19.36 -> 06:19.86] Breathe.
+[06:20.20 -> 06:21.38] You step back from the edge.
+[06:21.84 -> 06:23.72] The yellow marker blinks one more time.
+[06:24.18 -> 06:25.22] Then it disappears.
+[06:25.78 -> 06:26.66] A message appears.
+[06:27.22 -> 06:27.84] Mission failed.
+[06:28.36 -> 06:30.92] It is the best thing you have done all week.
+[06:31.56 -> 06:33.54] On Monday morning, the map is gone.
+[06:33.94 -> 06:35.26] The green bar is gone.
+[06:35.64 -> 06:36.94] The number is gone.
+[06:37.34 -> 06:38.82] Your arm hurts where you fell.
+[06:39.24 -> 06:41.66] It will take days to heal, the normal way.
+[06:42.00 -> 06:43.80] The hospital bill is still real.
+[06:43.80 -> 06:47.24] So you get a weekend job, carrying shopping for Mrs.
+[06:47.44 -> 06:48.62] Okafor and her neighbours.
+[06:48.62 -> 06:50.10] Fifty dollars a day.
+[06:50.58 -> 06:50.98] No markers.
+[06:51.78 -> 06:54.78] In a game, you get many lives, and the city resets.
+[06:55.26 -> 07:00.44] In real life, you get one, and the best rule is having a friend who reads the fine print.
+[07:01.00 -> 07:03.44] So, would you live one week by game rules?
+[07:03.94 -> 07:05.74] And would you have read rule five?

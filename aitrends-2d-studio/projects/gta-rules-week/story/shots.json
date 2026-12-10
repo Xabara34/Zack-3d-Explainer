@@ -1,0 +1,5060 @@
+{
+ "title": "What If You Lived One Week by GTA Rules?",
+ "duration": 427.24,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.75,
+   "line": "Day seven. Eleven o'clock at night.",
+   "scene": "Night. A parking-garage roof high above a glittering city. A small figure in a yellow hoodie stands near the edge. DAY 7 stamps on.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "only": "day"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.75,
+   "end": 5.43,
+   "line": "You are standing on the roof of a parking garage.",
+   "scene": "Max on the concrete roof edge, wind tugging his hoodie, the city lights below.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "wind",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.43,
+   "end": 8.15,
+   "line": "In the corner of your eye, there is a small map.",
+   "scene": "A round minimap fades in at the bottom-left of the screen, roads glowing, a yellow arrow for Max.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "only": "map"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 8.15,
+   "end": 11.05,
+   "line": "A yellow marker is blinking on the next roof.",
+   "scene": "Across a dark gap: the next roof. A tall yellow light-marker blinks on it, an arrow bobbing above.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "only": "map"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 11.05,
+   "end": 12.01,
+   "line": "Above it, a number.",
+   "scene": "Close on the marker: a floating price tag spins in.",
+   "set": "roof",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 12.01,
+   "end": 14.35,
+   "line": "Ten thousand dollars.",
+   "scene": "$10,000 in big gold numbers over the marker.",
+   "set": "roof",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "coin",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s007",
+   "start": 14.35,
+   "end": 15.99,
+   "line": "Your health bar is full.",
+   "scene": "Max's face lit gold; the green health bar under the minimap glints, full.",
+   "set": "roof",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 15.99,
+   "end": 18.01,
+   "line": "Your bank balance is not.",
+   "scene": "The money counter at the top-right flickers in, red.",
+   "set": "roof",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 18.01,
+   "end": 21.65,
+   "line": "It says minus two thousand, three hundred and forty dollars.",
+   "scene": "Giant red counter: -$2,340, shaking slightly.",
+   "set": "roof",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.53,
+     "name": "error",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s010",
+   "start": 21.65,
+   "end": 24.07,
+   "line": "The gap between the two roofs is four meters.",
+   "scene": "Blueprint: two roofs side by side, a dimension line across the gap: 4 METRES.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.99,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 24.07,
+   "end": 27.29,
+   "line": "Behind you, the stairwell door opens.",
+   "scene": "The stairwell door behind Max bangs open; a slab of warm light spills across the roof.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "door",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s012",
+   "start": 27.29,
+   "end": 28.25,
+   "line": "It is Leo.",
+   "scene": "Leo (red beanie) in the doorway, out of breath.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 28.25,
+   "end": 29.75,
+   "line": "He is holding your phone.",
+   "scene": "Leo's hand holding up Max's phone, screen glowing.",
+   "set": "roof",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 29.75,
+   "end": 33.21,
+   "line": "He says, Max, you didn't read rule five.",
+   "scene": "Leo, steady, phone raised.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "Max, you didn't read rule five.",
+      "at": 30.9,
+      "to": 33.36
+     }
+    ],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 33.21,
+   "end": 36.21,
+   "line": "Seven days earlier, none of this made sense.",
+   "scene": "Rewind: the roof scrubs backwards, the city spins, the sky turns to morning. SEVEN DAYS EARLIER.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s016",
+   "start": 36.21,
+   "end": 37.77,
+   "line": "Your name is Max.",
+   "scene": "Morning bedroom: Max sitting up in bed, hair messy. Name tag MAX pops in.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s017",
+   "start": 37.77,
+   "end": 41.63,
+   "line": "On Monday morning, you wake up and the world has a screen on it.",
+   "scene": "Max blinks awake; the view flickers like a screen booting up, scan lines.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "boot",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s018",
+   "start": 41.63,
+   "end": 43.77,
+   "line": "There is a map in the corner of your eye.",
+   "scene": "The minimap draws itself in the corner, roads unfolding.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1,
+     "only": "map",
+     "pop": 0.1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s019",
+   "start": 43.77,
+   "end": 45.53,
+   "line": "There is a green bar under it.",
+   "scene": "The green health bar slides in under the map.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1,
+     "only": "map+hp",
+     "pop": 0.1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s020",
+   "start": 45.53,
+   "end": 48.51,
+   "line": "And there is a number that says zero dollars.",
+   "scene": "Max looks up and right: the money counter drops in, $0.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.83,
+     "name": "coin",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s021",
+   "start": 48.51,
+   "end": 49.95,
+   "line": "Your phone buzzes.",
+   "scene": "The phone on the bedside table buzzes and slides.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s022",
+   "start": 49.95,
+   "end": 51.33,
+   "line": "A message from no one.",
+   "scene": "Phone: a message from UNKNOWN, no name, no number.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 51.33,
+   "end": 52.53,
+   "line": "Welcome.",
+   "scene": "The message opens: WELCOME.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 52.53,
+   "end": 55.45,
+   "line": "For seven days, you live by game rules.",
+   "scene": "FOR 7 DAYS, YOU LIVE BY GAME RULES.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 55.45,
+   "end": 59.45,
+   "line": "Rule one. If you get hurt, rest, and your health comes back.",
+   "scene": "Rules card 1: a figure gets hurt, sits, and a health bar refills.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 59.45,
+   "end": 65.57,
+   "line": "Rule two. If your health reaches zero, you wake up at the hospital. The hospital bill is real.",
+   "scene": "Rules card 2: health hits zero, a hospital bed, and a bill with a red stamp REAL.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.21,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 5.37,
+     "name": "stamp",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 65.57,
+   "end": 70.53,
+   "line": "Rule three. Every day, markers will appear. Finish them, and you get paid.",
+   "scene": "Rules card 3: a yellow marker, a tick, coins dropping.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.29,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.33,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 70.53,
+   "end": 74.45,
+   "line": "Rule four. You can only save your progress when you sleep.",
+   "scene": "Rules card 4: a bed with a floppy-disk SAVE icon.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 74.45,
+   "end": 77.77,
+   "line": "There is a fifth line. It is long and grey.",
+   "scene": "Back on the phone: a fifth line, tiny and long and grey.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 77.77,
+   "end": 79.27,
+   "line": "You scroll past it.",
+   "scene": "Max's thumb flicks; the grey line whips up and off the screen.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 79.27,
+   "end": 80.33,
+   "line": "Nobody reads the terms.",
+   "scene": "A giant TERMS & CONDITIONS scroll unrolls forever, nobody reading it.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 80.33,
+   "end": 82.07,
+   "line": "Remember that.",
+   "scene": "Freeze: the grey line is circled in red. RULE 5.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "freeze",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 82.07,
+   "end": 83.93,
+   "line": "On day one, you test it.",
+   "scene": "DAY 1 card stamps over a sunny street. Max stretches like an athlete.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1,
+     "dayCard": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s034",
+   "start": 83.93,
+   "end": 85.29,
+   "line": "You sprint to school.",
+   "scene": "Max sprints past the shops, speed lines.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s035",
+   "start": 85.29,
+   "end": 86.67,
+   "line": "You don't slow down.",
+   "scene": "Running, past a jogger who is bent over panting.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s036",
+   "start": 86.67,
+   "end": 88.23,
+   "line": "Your lungs don't burn.",
+   "scene": "Max running, calm, breathing easily.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s037",
+   "start": 88.23,
+   "end": 90.69,
+   "line": "In real life, this is impossible.",
+   "scene": "Blueprint: REAL LIFE vs GAME. A sprinter icon with a red X.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 90.69,
+   "end": 94.79,
+   "line": "Even elite sprinters can only hold their top speed for a few seconds.",
+   "scene": "Blueprint: a speed curve that peaks for a few seconds then sags. TOP SPEED: A FEW SECONDS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 94.79,
+   "end": 98.55,
+   "line": "After that, the body runs out of fast fuel and slows down.",
+   "scene": "A fuel gauge labelled FAST FUEL drains to empty; the runner slows.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 98.55,
+   "end": 100.97,
+   "line": "In the game, you just keep going.",
+   "scene": "Back on the street: Max still running at full speed, a flat line on a mini speed graph.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s041",
+   "start": 100.97,
+   "end": 103.07,
+   "line": "At lunch, you fall off a wall.",
+   "scene": "Schoolyard at lunch: Max balancing on a brick wall, then slipping off.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "thud",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.97,
+       1
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s042",
+   "start": 103.07,
+   "end": 105.11,
+   "line": "Your green bar drops to half.",
+   "scene": "Max on the ground; the health bar drains to half.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.77,
+       0.5
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s043",
+   "start": 105.11,
+   "end": 106.27,
+   "line": "Leo runs over.",
+   "scene": "Leo running across the yard.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 0.5
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s044",
+   "start": 106.27,
+   "end": 108.23,
+   "line": "You sit on a bench for one minute.",
+   "scene": "Max on a bench, a small clock icon ticking one minute.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 0.5
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 108.23,
+   "end": 109.45,
+   "line": "The bar fills back up.",
+   "scene": "The health bar fills back up with a chime.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heal",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": [
+      [
+       0,
+       0.5
+      ],
+      [
+       0.3,
+       1
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 109.45,
+   "end": 112.03,
+   "line": "The scrape on your arm is gone.",
+   "scene": "Close on Max's arm: a red scrape fades away to nothing, sparkle.",
+   "set": "school",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s047",
+   "start": 112.03,
+   "end": 113.69,
+   "line": "Leo stares at your arm.",
+   "scene": "Leo staring at the arm, eyes wide.",
+   "set": "school",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s048",
+   "start": 113.69,
+   "end": 115.37,
+   "line": "That is not normal.",
+   "scene": "Leo, flat.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "That is not normal.",
+      "at": 113.84,
+      "to": 115.08
+     }
+    ],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s049",
+   "start": 115.37,
+   "end": 116.35,
+   "line": "He is right.",
+   "scene": "Blueprint: HEALING TIMES.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 116.35,
+   "end": 119.17,
+   "line": "In real life, a scrape takes days to heal.",
+   "scene": "Row: SCRAPE, a bar filling over DAYS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.75,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 119.17,
+   "end": 122.21,
+   "line": "A broken bone usually needs six to eight weeks.",
+   "scene": "Row: BROKEN BONE, a longer bar: 6-8 WEEKS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.69,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 122.21,
+   "end": 124.23,
+   "line": "Your body does not refill.",
+   "scene": "An X over a refill arrow. BODY ≠ HEALTH BAR.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 124.23,
+   "end": 127.87,
+   "line": "It repairs, slowly, and it keeps a record.",
+   "scene": "Blueprint arm: tiny repair crews patch a bone; a notebook logs every injury. IT KEEPS A RECORD.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 127.87,
+   "end": 130.25,
+   "line": "But on day one, you don't care about that.",
+   "scene": "Max shrugs, grinning; Leo shakes his head.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s055",
+   "start": 130.25,
+   "end": 132.55,
+   "line": "You feel like you can't get hurt.",
+   "scene": "Max, smug, a shield icon glinting.",
+   "set": "school",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 1,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s056",
+   "start": 132.55,
+   "end": 135.39,
+   "line": "On day two, the first yellow marker appears.",
+   "scene": "DAY 2 stamps on. Street: the minimap blinks; far away a yellow marker rises.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1,
+     "marker": true,
+     "dayCard": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s057",
+   "start": 135.39,
+   "end": 138.15,
+   "line": "It is on Mrs. Okafor's door, two streets away.",
+   "scene": "A brick apartment building; the yellow marker glows on a front door. Mrs. Okafor at the window.",
+   "set": "okafor",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s058",
+   "start": 138.15,
+   "end": 141.41,
+   "line": "The task says, carry the shopping home.",
+   "scene": "Mission card: CARRY THE SHOPPING HOME.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 141.41,
+   "end": 143.91,
+   "line": "You carry four bags up three floors.",
+   "scene": "Stairwell: Max hauling four grocery bags up the stairs, floor numbers passing: 1, 2, 3.",
+   "set": "stairs",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s060",
+   "start": 143.91,
+   "end": 145.25,
+   "line": "A message appears.",
+   "scene": "At the top, Mrs. Okafor takes the bags, smiling.",
+   "set": "stairs",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s061",
+   "start": 145.25,
+   "end": 146.37,
+   "line": "Mission passed.",
+   "scene": "MISSION PASSED banner sweeps across the screen in gold.",
+   "set": "stairs",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "fanfare",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1,
+     "banner": [
+      "MISSION PASSED",
+      "",
+      0.15,
+      "#ffd23a"
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s062",
+   "start": 146.37,
+   "end": 147.93,
+   "line": "Plus fifty dollars.",
+   "scene": "+$50 drops in under the banner.",
+   "set": "stairs",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "coin",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 0,
+     "hp": 1,
+     "banner": [
+      "MISSION PASSED",
+      "+$50",
+      0,
+      "#ffd23a"
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s063",
+   "start": 147.93,
+   "end": 150.71,
+   "line": "Your number changes from zero to fifty.",
+   "scene": "Max watching the counter tick from $0 to $50.",
+   "set": "stairs",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.01,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": [
+      0,
+      50,
+      2.01
+     ],
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s064",
+   "start": 150.71,
+   "end": 152.79,
+   "line": "Leo looks at the screen on your phone.",
+   "scene": "On the street, Leo peers at Max's phone.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 50,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s065",
+   "start": 152.79,
+   "end": 154.93,
+   "line": "You are getting paid for errands?",
+   "scene": "Leo, eyebrows up.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "You are getting paid for errands?",
+      "at": 152.94,
+      "to": 154.66
+     }
+    ],
+    "hud": {
+     "day": 2,
+     "money": 50,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s066",
+   "start": 154.93,
+   "end": 157.55,
+   "line": "By the evening, you have done six markers.",
+   "scene": "Montage at sunset: six markers ticked off on a checklist; Max carrying a dog, a box, a ladder.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 1.1,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": [
+      50,
+      250,
+      1.6
+     ],
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s067",
+   "start": 157.55,
+   "end": 159.49,
+   "line": "You have three hundred dollars.",
+   "scene": "Max grinning, the counter hits $300.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.49,
+     "name": "coin",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": [
+      250,
+      300,
+      0.49
+     ],
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s068",
+   "start": 159.49,
+   "end": 161.59,
+   "line": "You walk past your favourite bakery.",
+   "scene": "Max walks past the BAKERY without looking, eyes on the minimap.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s069",
+   "start": 161.59,
+   "end": 163.27,
+   "line": "You walk past Leo's house.",
+   "scene": "He walks past Leo's front door; Leo waves; Max doesn't see.",
+   "set": "crossing",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s070",
+   "start": 163.27,
+   "end": 165.19,
+   "line": "You walk past your own street sign.",
+   "scene": "His own street sign slides by, out of focus.",
+   "set": "crossing",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s071",
+   "start": 165.19,
+   "end": 169.37,
+   "line": "You stop looking at the street. You only look at the map.",
+   "scene": "Max's eyes locked down-left at the minimap; the street behind him goes blurry.",
+   "set": "crossing",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true,
+     "bigMap": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s072",
+   "start": 169.37,
+   "end": 175.63,
+   "line": "A 2020 study found that people who relied more on GPS had weaker spatial memory over time.",
+   "scene": "Blueprint: 2020 STUDY. A GPS phone and a brain with a map inside; arrows.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 175.63,
+   "end": 179.83,
+   "line": "They could follow the line, but they learned less about the place around them.",
+   "scene": "A dotted line followed perfectly, but the city around it is blank.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 179.83,
+   "end": 183.49,
+   "line": "That is what happens to you. You stop seeing the city.",
+   "scene": "The real street fades to grey wireframe around Max; only the markers stay bright.",
+   "set": "crossing",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s075",
+   "start": 183.49,
+   "end": 185.53,
+   "line": "You only see markers.",
+   "scene": "POV: a grey world with three glowing yellow markers.",
+   "set": "crossing",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 2,
+     "money": 300,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s076",
+   "start": 185.53,
+   "end": 190.01,
+   "line": "On day three, the markers get harder. Each one pays more.",
+   "scene": "DAY 3 stamps on. A skate park: ramps, rails, kids watching.",
+   "set": "skate",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1,
+     "marker": true,
+     "dayCard": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s077",
+   "start": 190.01,
+   "end": 194.09,
+   "line": "One says, cross the skate park in under thirty seconds.",
+   "scene": "Mission card: CROSS THE SKATE PARK IN UNDER 30 SECONDS.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 194.09,
+   "end": 195.77,
+   "line": "Reward, two hundred dollars.",
+   "scene": "REWARD: $200 glows.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 195.77,
+   "end": 197.25,
+   "line": "You take the high ramp.",
+   "scene": "Max on a borrowed board at the top of the high ramp; a 30-second timer counts down.",
+   "set": "skate",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1,
+     "timer": 195.77
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s080",
+   "start": 197.25,
+   "end": 198.77,
+   "line": "You don't check the landing.",
+   "scene": "Max drops in, eyes on the timer, not the ground.",
+   "set": "skate",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "roll",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1,
+     "timer": 195.77
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s081",
+   "start": 198.77,
+   "end": 201.29,
+   "line": "Why would you? Your health comes back.",
+   "scene": "Max mid-air, smug.",
+   "set": "skate",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1,
+     "timer": 195.77
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s082",
+   "start": 201.29,
+   "end": 202.79,
+   "line": "You land on the rail.",
+   "scene": "Slow motion: the board hits the rail; Max flies off it.",
+   "set": "skate",
+   "kind": "MED",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "crunch",
+     "gain": -4
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.15,
+       0.1
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s083",
+   "start": 202.79,
+   "end": 204.65,
+   "line": "The bar drops to zero.",
+   "scene": "The health bar drains to zero and flashes red.",
+   "set": "skate",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": [
+      [
+       0,
+       0.1
+      ],
+      [
+       1.23,
+       0
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s084",
+   "start": 204.65,
+   "end": 206.47,
+   "line": "The world goes grey.",
+   "scene": "The colour drains out of the skate park; everything goes grey and slow.",
+   "set": "skate",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "flatline",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 0,
+     "grey": [
+      [
+       0,
+       0
+      ],
+      [
+       0.6,
+       1
+      ]
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s085",
+   "start": 206.47,
+   "end": 208.41,
+   "line": "You wake up in a hospital bed.",
+   "scene": "Hospital room: Max in bed, a heart monitor beeping.",
+   "set": "hospital",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "beep",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s086",
+   "start": 208.41,
+   "end": 210.55,
+   "line": "A nurse is writing on a clipboard.",
+   "scene": "A nurse in teal scrubs writes on a clipboard.",
+   "set": "hospital",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pen",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s087",
+   "start": 210.55,
+   "end": 212.09,
+   "line": "She hands you a paper.",
+   "scene": "The nurse hands Max a long paper.",
+   "set": "hospital",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "paper",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s088",
+   "start": 212.09,
+   "end": 214.07,
+   "line": "Ambulance. X-ray. Treatment.",
+   "scene": "The bill, line by line: AMBULANCE, X-RAY, TREATMENT, each price popping in.",
+   "set": "hospital",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.63,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.13,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s089",
+   "start": 214.07,
+   "end": 216.95,
+   "line": "Two thousand, six hundred and forty dollars.",
+   "scene": "TOTAL: $2,640 stamps on in red.",
+   "set": "hospital",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s090",
+   "start": 216.95,
+   "end": 219.03,
+   "line": "Your number changes.",
+   "scene": "Max, staring up at the counter.",
+   "set": "hospital",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s091",
+   "start": 219.03,
+   "end": 221.69,
+   "line": "Minus two thousand, three hundred and forty.",
+   "scene": "The counter crashes from $300 to -$2,340 and turns red.",
+   "set": "hospital",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "error",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": [
+      300,
+      -2340,
+      0.2
+     ],
+     "hp": 1,
+     "bigMoney": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s092",
+   "start": 221.69,
+   "end": 224.63,
+   "line": "In a game, the hospital is a reset button.",
+   "scene": "Blueprint: GAME. A hospital icon as a big round RESET button.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 224.63,
+   "end": 232.63,
+   "line": "In real life, an ambulance ride alone can cost hundreds or even thousands of dollars, and that is before any treatment.",
+   "scene": "Blueprint: REAL LIFE. An ambulance with a receipt that keeps growing: $100s… $1,000s… + TREATMENT.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.03,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.13,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 232.63,
+   "end": 234.15,
+   "line": "Leo is in the waiting room.",
+   "scene": "Hospital waiting room: Leo alone on a plastic chair under a buzzing light.",
+   "set": "waiting",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s095",
+   "start": 234.15,
+   "end": 236.31,
+   "line": "He has been there for three hours.",
+   "scene": "The wall clock spins three hours forward.",
+   "set": "waiting",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s096",
+   "start": 236.31,
+   "end": 238.49,
+   "line": "He says, I thought you were gone.",
+   "scene": "Leo stands up as Max walks out.",
+   "set": "waiting",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "LEO",
+      "text": "I thought you were gone.",
+      "at": 237.36,
+      "to": 238.2
+     }
+    ],
+    "hud": {
+     "day": 3,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s097",
+   "start": 238.49,
+   "end": 241.09,
+   "line": "You say, I can't be gone. That's the rule.",
+   "scene": "Max, shrugging it off.",
+   "set": "waiting",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [
+     {
+      "who": "MAX",
+      "text": "I can't be gone. That's the rule.",
+      "at": 239.52,
+      "to": 241.24
+     }
+    ],
+    "hud": {
+     "day": 3,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s098",
+   "start": 241.09,
+   "end": 242.55,
+   "line": "Quick pause.",
+   "scene": "Pause screen: the game freezes, a PAUSED menu slides in.",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "pause",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 242.55,
+   "end": 247.03,
+   "line": "If you could live one week by the rules of any game, which game would you pick?",
+   "scene": "Menu: CHOOSE YOUR GAME, with blank cartridges labelled ???",
+   "set": "void",
+   "kind": "TITLE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 247.03,
+   "end": 250.81,
+   "line": "Write it in the comments. The most requested one could be the next video.",
+   "scene": "A comment bubble: WHICH GAME? TELL US.",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 250.81,
+   "end": 253.25,
+   "line": "On day four, Leo wants to try.",
+   "scene": "DAY 4 stamps on. Schoolyard: Leo eyeing the brick wall, rolling his shoulders.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1,
+     "dayCard": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s102",
+   "start": 253.25,
+   "end": 255.57,
+   "line": "He watched you jump the wall on day one.",
+   "scene": "Memory flash (warm ink): Max jumping the wall on day one.",
+   "set": "school",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "grade": "ink",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s103",
+   "start": 255.57,
+   "end": 257.03,
+   "line": "He thinks it is easy.",
+   "scene": "Leo, confident grin.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s104",
+   "start": 257.03,
+   "end": 258.93,
+   "line": "He runs at the same wall.",
+   "scene": "Leo sprints at the wall.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s105",
+   "start": 258.93,
+   "end": 262.75,
+   "line": "You look at him, and for the first time, you notice something.",
+   "scene": "Max looks at Leo, then above Leo's head.",
+   "set": "school",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s106",
+   "start": 262.75,
+   "end": 264.91,
+   "line": "Leo has no green bar.",
+   "scene": "Above Leo: an empty dotted outline where a health bar would be. Nothing.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s107",
+   "start": 264.91,
+   "end": 266.05,
+   "line": "Nobody does.",
+   "scene": "Every kid in the yard: empty outlines above their heads.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s108",
+   "start": 266.05,
+   "end": 268.97,
+   "line": "Not Leo. Not Mrs. Okafor. Not the nurse.",
+   "scene": "Three portrait cards, each with an empty bar slot: LEO, MRS. OKAFOR, THE NURSE.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.73,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.83,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 268.97,
+   "end": 273.07,
+   "line": "You are the only person in the city with a health bar.",
+   "scene": "City map from above: thousands of dots; one has a green bar. YOU.",
+   "set": "void",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 273.07,
+   "end": 275.17,
+   "line": "You grab his jacket before he jumps.",
+   "scene": "Max lunges and grabs Leo's jacket just before he jumps.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s111",
+   "start": 275.17,
+   "end": 276.95,
+   "line": "You both fall on the grass.",
+   "scene": "Both tumble onto the grass.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "thud",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s112",
+   "start": 276.95,
+   "end": 277.93,
+   "line": "He is fine.",
+   "scene": "Leo sits up, laughing, fine.",
+   "set": "school",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s113",
+   "start": 277.93,
+   "end": 280.09,
+   "line": "But you are shaking.",
+   "scene": "Max, hands trembling.",
+   "set": "school",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s114",
+   "start": 280.09,
+   "end": 283.93,
+   "line": "Falls are one of the most common causes of serious injury in the world.",
+   "scene": "Blueprint: a globe with an injury chart; FALLS highlighted.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 283.93,
+   "end": 289.35,
+   "line": "The World Health Organization lists them as the second leading cause of accidental injury deaths.",
+   "scene": "WHO card: FALLS = 2nd LEADING CAUSE OF ACCIDENTAL INJURY DEATHS.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.37,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 289.35,
+   "end": 292.21,
+   "line": "Everyone around you is playing with one life.",
+   "scene": "Slow pan across the yard: everyone has a single small heart icon. 1 LIFE.",
+   "set": "school",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s117",
+   "start": 292.21,
+   "end": 294.99,
+   "line": "You forgot that, because you thought you had more.",
+   "scene": "Max looks at his own full health bar, quiet.",
+   "set": "school",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 4,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s118",
+   "start": 294.99,
+   "end": 298.93,
+   "line": "On day five, you try to fix your debt the fast way.",
+   "scene": "DAY 5 stamps on. A construction site at dusk, a tall crane, the counter red at -$2,340.",
+   "set": "crane",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "dayCard": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s119",
+   "start": 298.93,
+   "end": 303.39,
+   "line": "The markers are getting stranger. Climb the crane. Jump the canal.",
+   "scene": "Minimap zoomed huge: stranger markers appear with icons: CRANE, CANAL.",
+   "set": "void",
+   "kind": "TOP",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.59,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 3.77,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 303.39,
+   "end": 306.11,
+   "line": "Each one pays a little more than the last.",
+   "scene": "Prices climb on a staircase chart: $50 → $200 → $300 → $500.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "coin",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "coin",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 306.11,
+   "end": 308.35,
+   "line": "You climb the first ladder of the crane.",
+   "scene": "Max climbing the crane ladder.",
+   "set": "crane",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "clank",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s122",
+   "start": 308.35,
+   "end": 311.07,
+   "line": "Halfway up, the wind starts to push you.",
+   "scene": "Wind lines whip past; the crane sways; Max clings on, tiny.",
+   "set": "crane",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "wind",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s123",
+   "start": 311.07,
+   "end": 312.47,
+   "line": "Your hands are cold.",
+   "scene": "Close on gloved hands gripping a cold rung, frost.",
+   "set": "crane",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s124",
+   "start": 312.47,
+   "end": 314.65,
+   "line": "The marker says three hundred dollars.",
+   "scene": "Above, the marker on the crane arm: $300.",
+   "set": "crane",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.89,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s125",
+   "start": 314.65,
+   "end": 316.35,
+   "line": "You climb back down.",
+   "scene": "Max climbing down, rung by rung.",
+   "set": "crane",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s126",
+   "start": 316.35,
+   "end": 319.29,
+   "line": "Leo is waiting at the bottom. He doesn't ask why.",
+   "scene": "Leo at the bottom with two drinks; he hands one over without a word.",
+   "set": "crane",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 5,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s127",
+   "start": 319.29,
+   "end": 321.37,
+   "line": "You notice something about the markers.",
+   "scene": "Blueprint graph: DANGER on one axis, REWARD on the other.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 321.37,
+   "end": 324.61,
+   "line": "The reward always goes up when the danger goes up.",
+   "scene": "The points line up: the line climbs together, danger and reward.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 324.61,
+   "end": 328.17,
+   "line": "Nobody pays you three hundred dollars to carry shopping.",
+   "scene": "Shopping bag: $50. Crane: $300.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 328.17,
+   "end": 331.61,
+   "line": "They pay you to risk the thing you only have one of.",
+   "scene": "A single glowing heart on a price scale.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 331.61,
+   "end": 335.17,
+   "line": "The game doesn't care about you. It only counts.",
+   "scene": "A cold counter clicking: tally marks.",
+   "set": "void",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 335.17,
+   "end": 337.15,
+   "line": "On day six, you don't sleep.",
+   "scene": "DAY 6 stamps on. Night bedroom: Max awake in bed, the minimap glowing over his face.",
+   "set": "bedroom",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stamp",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 6,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "dayCard": true
+    },
+    "setOpt": {
+     "night": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s133",
+   "start": 337.15,
+   "end": 339.13,
+   "line": "You stay up looking at the map.",
+   "scene": "Max's face lit by the map, dark circles under the eyes.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 6,
+     "money": -2340,
+     "hp": 1,
+     "marker": true,
+     "bigMap": true
+    },
+    "setOpt": {
+     "night": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s134",
+   "start": 339.13,
+   "end": 343.21,
+   "line": "In real life, sleep is when your brain stores what happened during the day.",
+   "scene": "Blueprint: a sleeping head; the day's memories filed into folders.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 343.21,
+   "end": 346.09,
+   "line": "Without it, memory and judgment get worse.",
+   "scene": "Two gauges, MEMORY and JUDGMENT, dropping.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 346.09,
+   "end": 348.95,
+   "line": "In the game, sleep is when you save.",
+   "scene": "A SAVE icon spinning over the bed.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "setOpt": {
+     "night": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s137",
+   "start": 348.95,
+   "end": 350.21,
+   "line": "You don't save.",
+   "scene": "The save icon cracks: NOT SAVED.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "error",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "setOpt": {
+     "night": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s138",
+   "start": 350.21,
+   "end": 352.87,
+   "line": "Now you are back on the roof. Day seven.",
+   "scene": "Back on the night roof. DAY 7.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s139",
+   "start": 352.87,
+   "end": 355.95,
+   "line": "Ten thousand dollars on the next roof.",
+   "scene": "The marker blinks across the gap: $10,000.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s140",
+   "start": 355.95,
+   "end": 358.31,
+   "line": "Enough to pay the hospital and more.",
+   "scene": "Max, tempted; the red -$2,340 in the corner.",
+   "set": "roof",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 358.31,
+   "end": 359.95,
+   "line": "Leo is at the stairwell door.",
+   "scene": "Leo in the stairwell doorway, light behind him.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 359.95,
+   "end": 362.03,
+   "line": "He walks over and shows you the phone.",
+   "scene": "Leo walks over and turns the phone round.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s143",
+   "start": 362.03,
+   "end": 363.17,
+   "line": "He scrolled down.",
+   "scene": "The phone: scrolling past rules one to four.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 363.17,
+   "end": 365.39,
+   "line": "He read the long grey line.",
+   "scene": "The long grey line, zoomed in.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 365.39,
+   "end": 368.07,
+   "line": "Rule five. You have one respawn.",
+   "scene": "RULE 5: YOU HAVE ONE RESPAWN.",
+   "set": "void",
+   "kind": "PHONE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.21,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 368.07,
+   "end": 371.05,
+   "line": "You used it on day three. At the skate park.",
+   "scene": "Flashback: the grey skate park, the rail. 1 RESPAWN → 0.",
+   "set": "skate",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 3,
+     "money": 300,
+     "hp": 0,
+     "grey": 1,
+     "only": "hp"
+    }
+   },
+   "notes": "",
+   "grade": "cold",
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s147",
+   "start": 371.05,
+   "end": 374.35,
+   "line": "If you fall now, you don't wake up in a hospital bed.",
+   "scene": "From the edge: the drop is dark and long. No marker on the ground.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s148",
+   "start": 374.35,
+   "end": 376.33,
+   "line": "Leo doesn't say anything else.",
+   "scene": "Leo, quiet.",
+   "set": "roof",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s149",
+   "start": 376.33,
+   "end": 377.67,
+   "line": "He taps his chest twice.",
+   "scene": "Leo taps his chest twice; two rings ripple out.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "kick",
+     "gain": -10
+    },
+    {
+     "at": 1.09,
+     "name": "kick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 377.67,
+   "end": 380.05,
+   "line": "Look at me. Breathe.",
+   "scene": "Leo, steady. Glowing words: LOOK AT ME. BREATHE.",
+   "set": "roof",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s151",
+   "start": 380.05,
+   "end": 381.69,
+   "line": "You step back from the edge.",
+   "scene": "Max steps back from the edge.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s152",
+   "start": 381.69,
+   "end": 384.03,
+   "line": "The yellow marker blinks one more time.",
+   "scene": "Across the gap, the marker blinks once more.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "marker": true
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s153",
+   "start": 384.03,
+   "end": 385.63,
+   "line": "Then it disappears.",
+   "scene": "The marker shrinks to a point and vanishes.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s154",
+   "start": 385.63,
+   "end": 387.07,
+   "line": "A message appears.",
+   "scene": "Max and Leo look up.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s155",
+   "start": 387.07,
+   "end": 388.21,
+   "line": "Mission failed.",
+   "scene": "MISSION FAILED banner in red across the sky.",
+   "set": "roof",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "fail",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1,
+     "banner": [
+      "MISSION FAILED",
+      "",
+      0,
+      "#ff4a4a"
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s156",
+   "start": 388.21,
+   "end": 391.41,
+   "line": "It is the best thing you have done all week.",
+   "scene": "Max and Leo sitting against the stairwell wall, laughing, the city below.",
+   "set": "roof",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 7,
+     "money": -2340,
+     "hp": 1
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s157",
+   "start": 391.41,
+   "end": 393.79,
+   "line": "On Monday morning, the map is gone.",
+   "scene": "Monday morning bedroom: Max wakes. The minimap crumbles into pixels and blows away.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 8,
+     "money": -2340,
+     "hp": 1,
+     "dissolve": "map"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s158",
+   "start": 393.79,
+   "end": 395.49,
+   "line": "The green bar is gone.",
+   "scene": "The health bar dissolves.",
+   "set": "bedroom",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 8,
+     "money": -2340,
+     "hp": 1,
+     "dissolve": "hp"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s159",
+   "start": 395.49,
+   "end": 397.19,
+   "line": "The number is gone.",
+   "scene": "The counter dissolves. Max, quiet, relieved.",
+   "set": "bedroom",
+   "kind": "FACE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": [],
+    "hud": {
+     "day": 8,
+     "money": -2340,
+     "hp": 1,
+     "dissolve": "money"
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s160",
+   "start": 397.19,
+   "end": 399.09,
+   "line": "Your arm hurts where you fell.",
+   "scene": "Close on Max's arm: a plaster on a bruise.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s161",
+   "start": 399.09,
+   "end": 401.85,
+   "line": "It will take days to heal, the normal way.",
+   "scene": "A calendar flips slowly: DAY 1, 2, 3 of healing.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 401.85,
+   "end": 403.65,
+   "line": "The hospital bill is still real.",
+   "scene": "The paper bill pinned on the wall: $2,640.",
+   "set": "bedroom",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s163",
+   "start": 403.65,
+   "end": 408.47,
+   "line": "So you get a weekend job, carrying shopping for Mrs. Okafor and her neighbours.",
+   "scene": "Weekend, sunny: Max carrying shopping bags up to Mrs. Okafor and her neighbours. No marker.",
+   "set": "okafor",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s164",
+   "start": 408.47,
+   "end": 410.43,
+   "line": "Fifty dollars a day.",
+   "scene": "Mrs. Okafor hands Max a $50 note; he smiles.",
+   "set": "okafor",
+   "kind": "MED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "coin",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s165",
+   "start": 410.43,
+   "end": 411.63,
+   "line": "No markers.",
+   "scene": "Blue sky. No markers anywhere.",
+   "set": "okafor",
+   "kind": "INSERT",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s166",
+   "start": 411.63,
+   "end": 415.11,
+   "line": "In a game, you get many lives, and the city resets.",
+   "scene": "Card: GAME. Lots of hearts and a city looping on reset.",
+   "set": "void",
+   "kind": "DATA",
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 415.11,
+   "end": 420.85,
+   "line": "In real life, you get one, and the best rule is having a friend who reads the fine print.",
+   "scene": "Max and Leo walking down the street in the sun, Leo reading something on his phone. One heart over each.",
+   "set": "okafor",
+   "kind": "WIDE",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s168",
+   "start": 420.85,
+   "end": 423.79,
+   "line": "So, would you live one week by game rules?",
+   "scene": "End card: WOULD YOU LIVE ONE WEEK BY GAME RULES?",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 423.79,
+   "end": 427.24,
+   "line": "And would you have read rule five?",
+   "scene": "Final card: the grey fine-print line, and a comment bubble. WOULD YOU HAVE READ RULE 5?",
+   "set": "void",
+   "kind": "END",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "bubbles": []
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.55,
+   "end": 33.21
+  },
+  {
+   "start": 33.21,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 51.33
+  },
+  {
+   "start": 51.33,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 82.07
+  },
+  {
+   "start": 82.07,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 88.23
+  },
+  {
+   "start": 88.23,
+   "mood": "mystery",
+   "intensity": 0.3,
+   "end": 98.55
+  },
+  {
+   "start": 98.55,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 115.37
+  },
+  {
+   "start": 115.37,
+   "mood": "mystery",
+   "intensity": 0.3,
+   "end": 127.87
+  },
+  {
+   "start": 127.87,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 132.55
+  },
+  {
+   "start": 132.55,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 169.37
+  },
+  {
+   "start": 169.37,
+   "mood": "mystery",
+   "intensity": 0.3,
+   "end": 185.53
+  },
+  {
+   "start": 185.53,
+   "mood": "action",
+   "intensity": 0.6,
+   "end": 204.65
+  },
+  {
+   "start": 204.65,
+   "mood": "dark",
+   "intensity": 0.35,
+   "end": 206.47
+  },
+  {
+   "start": 206.47,
+   "mood": "sad",
+   "intensity": 0.3,
+   "end": 241.09
+  },
+  {
+   "start": 241.09,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 250.81
+  },
+  {
+   "start": 250.81,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 280.09
+  },
+  {
+   "start": 280.09,
+   "mood": "mystery",
+   "intensity": 0.3,
+   "end": 289.35
+  },
+  {
+   "start": 289.35,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 294.99
+  },
+  {
+   "start": 294.99,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 319.29
+  },
+  {
+   "start": 319.29,
+   "mood": "dark",
+   "intensity": 0.3,
+   "end": 335.17
+  },
+  {
+   "start": 335.17,
+   "mood": "sad",
+   "intensity": 0.3,
+   "end": 350.21
+  },
+  {
+   "start": 350.21,
+   "mood": "tension",
+   "intensity": 0.55,
+   "end": 31.89
+  },
+  {
+   "start": 31.89,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 376.33
+  },
+  {
+   "start": 376.33,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 387.07
+  },
+  {
+   "start": 387.07,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 391.41
+  },
+  {
+   "start": 391.41,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 403.65
+  },
+  {
+   "start": 403.65,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 420.85
+  },
+  {
+   "start": 420.85,
+   "mood": "triumph",
+   "intensity": 0.45,
+   "end": 427.24
+  }
+ ]
+}

@@ -1,0 +1,1190 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.827,
+  "text": "Day seven."
+ },
+ {
+  "i": 1,
+  "start": 0.827,
+  "end": 2.36,
+  "text": "Eleven o'clock at night."
+ },
+ {
+  "i": 2,
+  "start": 2.9,
+  "end": 5.12,
+  "text": "You are standing on the roof of a parking garage."
+ },
+ {
+  "i": 3,
+  "start": 5.58,
+  "end": 7.88,
+  "text": "In the corner of your eye, there is a small map."
+ },
+ {
+  "i": 4,
+  "start": 8.3,
+  "end": 10.6,
+  "text": "A yellow marker is blinking on the next roof."
+ },
+ {
+  "i": 5,
+  "start": 11.2,
+  "end": 12.16,
+  "text": "Above it, a number."
+ },
+ {
+  "i": 6,
+  "start": 12.16,
+  "end": 14.5,
+  "text": "Ten thousand dollars."
+ },
+ {
+  "i": 7,
+  "start": 14.5,
+  "end": 15.7,
+  "text": "Your health bar is full."
+ },
+ {
+  "i": 8,
+  "start": 16.14,
+  "end": 17.68,
+  "text": "Your bank balance is not."
+ },
+ {
+  "i": 9,
+  "start": 18.16,
+  "end": 21.8,
+  "text": "It says minus two thousand, three hundred and forty dollars."
+ },
+ {
+  "i": 10,
+  "start": 21.8,
+  "end": 24.22,
+  "text": "The gap between the two roofs is four meters."
+ },
+ {
+  "i": 11,
+  "start": 24.22,
+  "end": 27.0,
+  "text": "Behind you, the stairwell door opens."
+ },
+ {
+  "i": 12,
+  "start": 27.44,
+  "end": 27.88,
+  "text": "It is Leo."
+ },
+ {
+  "i": 13,
+  "start": 28.4,
+  "end": 29.44,
+  "text": "He is holding your phone."
+ },
+ {
+  "i": 14,
+  "start": 29.9,
+  "end": 33.36,
+  "text": "He says, Max, you didn't read rule five."
+ },
+ {
+  "i": 15,
+  "start": 33.36,
+  "end": 35.88,
+  "text": "Seven days earlier, none of this made sense."
+ },
+ {
+  "i": 16,
+  "start": 36.36,
+  "end": 37.4,
+  "text": "Your name is Max."
+ },
+ {
+  "i": 17,
+  "start": 37.92,
+  "end": 41.48,
+  "text": "On Monday morning, you wake up and the world has a screen on it."
+ },
+ {
+  "i": 18,
+  "start": 41.78,
+  "end": 43.54,
+  "text": "There is a map in the corner of your eye."
+ },
+ {
+  "i": 19,
+  "start": 43.92,
+  "end": 45.42,
+  "text": "There is a green bar under it."
+ },
+ {
+  "i": 20,
+  "start": 45.68,
+  "end": 48.66,
+  "text": "And there is a number that says zero dollars."
+ },
+ {
+  "i": 21,
+  "start": 48.66,
+  "end": 49.9,
+  "text": "Your phone buzzes."
+ },
+ {
+  "i": 22,
+  "start": 50.1,
+  "end": 51.48,
+  "text": "A message from no one."
+ },
+ {
+  "i": 23,
+  "start": 51.48,
+  "end": 52.12,
+  "text": "Welcome."
+ },
+ {
+  "i": 24,
+  "start": 52.68,
+  "end": 55.0,
+  "text": "For seven days, you live by game rules."
+ },
+ {
+  "i": 25,
+  "start": 55.6,
+  "end": 56.4,
+  "text": "Rule one."
+ },
+ {
+  "i": 26,
+  "start": 56.4,
+  "end": 59.1,
+  "text": "If you get hurt, rest, and your health comes back."
+ },
+ {
+  "i": 27,
+  "start": 59.6,
+  "end": 60.48,
+  "text": "Rule two."
+ },
+ {
+  "i": 28,
+  "start": 60.48,
+  "end": 63.34,
+  "text": "If your health reaches zero, you wake up at the hospital."
+ },
+ {
+  "i": 29,
+  "start": 63.72,
+  "end": 65.2,
+  "text": "The hospital bill is real."
+ },
+ {
+  "i": 30,
+  "start": 65.72,
+  "end": 66.74,
+  "text": "Rule three."
+ },
+ {
+  "i": 31,
+  "start": 66.74,
+  "end": 68.44,
+  "text": "Every day, markers will appear."
+ },
+ {
+  "i": 32,
+  "start": 68.92,
+  "end": 70.2,
+  "text": "Finish them, and you get paid."
+ },
+ {
+  "i": 33,
+  "start": 70.68,
+  "end": 71.72,
+  "text": "Rule four."
+ },
+ {
+  "i": 34,
+  "start": 71.72,
+  "end": 74.0,
+  "text": "You can only save your progress when you sleep."
+ },
+ {
+  "i": 35,
+  "start": 74.6,
+  "end": 75.7,
+  "text": "There is a fifth line."
+ },
+ {
+  "i": 36,
+  "start": 76.16,
+  "end": 77.92,
+  "text": "It is long and grey."
+ },
+ {
+  "i": 37,
+  "start": 77.92,
+  "end": 78.96,
+  "text": "You scroll past it."
+ },
+ {
+  "i": 38,
+  "start": 79.42,
+  "end": 80.48,
+  "text": "Nobody reads the terms."
+ },
+ {
+  "i": 39,
+  "start": 80.48,
+  "end": 81.7,
+  "text": "Remember that."
+ },
+ {
+  "i": 40,
+  "start": 82.22,
+  "end": 83.72,
+  "text": "On day one, you test it."
+ },
+ {
+  "i": 41,
+  "start": 84.08,
+  "end": 85.0,
+  "text": "You sprint to school."
+ },
+ {
+  "i": 42,
+  "start": 85.44,
+  "end": 86.42,
+  "text": "You don't slow down."
+ },
+ {
+  "i": 43,
+  "start": 86.82,
+  "end": 87.92,
+  "text": "Your lungs don't burn."
+ },
+ {
+  "i": 44,
+  "start": 88.38,
+  "end": 90.34,
+  "text": "In real life, this is impossible."
+ },
+ {
+  "i": 45,
+  "start": 90.84,
+  "end": 94.54,
+  "text": "Even elite sprinters can only hold their top speed for a few seconds."
+ },
+ {
+  "i": 46,
+  "start": 94.94,
+  "end": 98.36,
+  "text": "After that, the body runs out of fast fuel and slows down."
+ },
+ {
+  "i": 47,
+  "start": 98.7,
+  "end": 100.7,
+  "text": "In the game, you just keep going."
+ },
+ {
+  "i": 48,
+  "start": 101.12,
+  "end": 102.8,
+  "text": "At lunch, you fall off a wall."
+ },
+ {
+  "i": 49,
+  "start": 103.22,
+  "end": 104.7,
+  "text": "Your green bar drops to half."
+ },
+ {
+  "i": 50,
+  "start": 105.26,
+  "end": 106.04,
+  "text": "Leo runs over."
+ },
+ {
+  "i": 51,
+  "start": 106.42,
+  "end": 108.08,
+  "text": "You sit on a bench for one minute."
+ },
+ {
+  "i": 52,
+  "start": 108.38,
+  "end": 109.6,
+  "text": "The bar fills back up."
+ },
+ {
+  "i": 53,
+  "start": 109.6,
+  "end": 111.56,
+  "text": "The scrape on your arm is gone."
+ },
+ {
+  "i": 54,
+  "start": 112.18,
+  "end": 113.34,
+  "text": "Leo stares at your arm."
+ },
+ {
+  "i": 55,
+  "start": 113.84,
+  "end": 115.08,
+  "text": "That is not normal."
+ },
+ {
+  "i": 56,
+  "start": 115.52,
+  "end": 116.1,
+  "text": "He is right."
+ },
+ {
+  "i": 57,
+  "start": 116.5,
+  "end": 118.98,
+  "text": "In real life, a scrape takes days to heal."
+ },
+ {
+  "i": 58,
+  "start": 119.32,
+  "end": 121.92,
+  "text": "A broken bone usually needs six to eight weeks."
+ },
+ {
+  "i": 59,
+  "start": 122.36,
+  "end": 123.92,
+  "text": "Your body does not refill."
+ },
+ {
+  "i": 60,
+  "start": 124.38,
+  "end": 127.58,
+  "text": "It repairs, slowly, and it keeps a record."
+ },
+ {
+  "i": 61,
+  "start": 128.02,
+  "end": 130.1,
+  "text": "But on day one, you don't care about that."
+ },
+ {
+  "i": 62,
+  "start": 130.4,
+  "end": 132.2,
+  "text": "You feel like you can't get hurt."
+ },
+ {
+  "i": 63,
+  "start": 132.7,
+  "end": 135.12,
+  "text": "On day two, the first yellow marker appears."
+ },
+ {
+  "i": 64,
+  "start": 135.54,
+  "end": 136.32,
+  "text": "It is on Mrs."
+ },
+ {
+  "i": 65,
+  "start": 136.54,
+  "end": 138.3,
+  "text": "Okafor's door, two streets away."
+ },
+ {
+  "i": 66,
+  "start": 138.3,
+  "end": 141.08,
+  "text": "The task says, carry the shopping home."
+ },
+ {
+  "i": 67,
+  "start": 141.56,
+  "end": 143.54,
+  "text": "You carry four bags up three floors."
+ },
+ {
+  "i": 68,
+  "start": 144.06,
+  "end": 144.88,
+  "text": "A message appears."
+ },
+ {
+  "i": 69,
+  "start": 145.4,
+  "end": 146.02,
+  "text": "Mission passed."
+ },
+ {
+  "i": 70,
+  "start": 146.52,
+  "end": 148.08,
+  "text": "Plus fifty dollars."
+ },
+ {
+  "i": 71,
+  "start": 148.08,
+  "end": 150.86,
+  "text": "Your number changes from zero to fifty."
+ },
+ {
+  "i": 72,
+  "start": 150.86,
+  "end": 152.46,
+  "text": "Leo looks at the screen on your phone."
+ },
+ {
+  "i": 73,
+  "start": 152.94,
+  "end": 154.66,
+  "text": "You are getting paid for errands?"
+ },
+ {
+  "i": 74,
+  "start": 155.08,
+  "end": 157.18,
+  "text": "By the evening, you have done six markers."
+ },
+ {
+  "i": 75,
+  "start": 157.7,
+  "end": 159.64,
+  "text": "You have three hundred dollars."
+ },
+ {
+  "i": 76,
+  "start": 159.64,
+  "end": 161.34,
+  "text": "You walk past your favourite bakery."
+ },
+ {
+  "i": 77,
+  "start": 161.74,
+  "end": 162.98,
+  "text": "You walk past Leo's house."
+ },
+ {
+  "i": 78,
+  "start": 163.42,
+  "end": 165.34,
+  "text": "You walk past your own street sign."
+ },
+ {
+  "i": 79,
+  "start": 165.34,
+  "end": 167.1,
+  "text": "You stop looking at the street."
+ },
+ {
+  "i": 80,
+  "start": 167.56,
+  "end": 168.9,
+  "text": "You only look at the map."
+ },
+ {
+  "i": 81,
+  "start": 169.52,
+  "end": 175.42,
+  "text": "A 2020 study found that people who relied more on GPS had weaker spatial memory over time."
+ },
+ {
+  "i": 82,
+  "start": 175.78,
+  "end": 179.62,
+  "text": "They could follow the line, but they learned less about the place around them."
+ },
+ {
+  "i": 83,
+  "start": 179.98,
+  "end": 181.48,
+  "text": "That is what happens to you."
+ },
+ {
+  "i": 84,
+  "start": 181.88,
+  "end": 183.2,
+  "text": "You stop seeing the city."
+ },
+ {
+  "i": 85,
+  "start": 183.64,
+  "end": 184.92,
+  "text": "You only see markers."
+ },
+ {
+  "i": 86,
+  "start": 185.68,
+  "end": 187.88,
+  "text": "On day three, the markers get harder."
+ },
+ {
+  "i": 87,
+  "start": 188.3,
+  "end": 189.64,
+  "text": "Each one pays more."
+ },
+ {
+  "i": 88,
+  "start": 190.16,
+  "end": 193.5,
+  "text": "One says, cross the skate park in under thirty seconds."
+ },
+ {
+  "i": 89,
+  "start": 194.24,
+  "end": 195.92,
+  "text": "Reward, two hundred dollars."
+ },
+ {
+  "i": 90,
+  "start": 195.92,
+  "end": 197.06,
+  "text": "You take the high ramp."
+ },
+ {
+  "i": 91,
+  "start": 197.4,
+  "end": 198.48,
+  "text": "You don't check the landing."
+ },
+ {
+  "i": 92,
+  "start": 198.92,
+  "end": 199.54,
+  "text": "Why would you?"
+ },
+ {
+  "i": 93,
+  "start": 199.96,
+  "end": 201.08,
+  "text": "Your health comes back."
+ },
+ {
+  "i": 94,
+  "start": 201.44,
+  "end": 202.5,
+  "text": "You land on the rail."
+ },
+ {
+  "i": 95,
+  "start": 202.94,
+  "end": 204.32,
+  "text": "The bar drops to zero."
+ },
+ {
+  "i": 96,
+  "start": 204.8,
+  "end": 206.62,
+  "text": "The world goes grey."
+ },
+ {
+  "i": 97,
+  "start": 206.62,
+  "end": 208.22,
+  "text": "You wake up in a hospital bed."
+ },
+ {
+  "i": 98,
+  "start": 208.56,
+  "end": 210.14,
+  "text": "A nurse is writing on a clipboard."
+ },
+ {
+  "i": 99,
+  "start": 210.7,
+  "end": 211.68,
+  "text": "She hands you a paper."
+ },
+ {
+  "i": 100,
+  "start": 212.24,
+  "end": 212.72,
+  "text": "Ambulance."
+ },
+ {
+  "i": 101,
+  "start": 212.72,
+  "end": 214.22,
+  "text": "X-ray."
+ },
+ {
+  "i": 102,
+  "start": 214.22,
+  "end": 214.22,
+  "text": "Treatment."
+ },
+ {
+  "i": 103,
+  "start": 214.22,
+  "end": 217.1,
+  "text": "Two thousand, six hundred and forty dollars."
+ },
+ {
+  "i": 104,
+  "start": 217.1,
+  "end": 218.56,
+  "text": "Your number changes."
+ },
+ {
+  "i": 105,
+  "start": 219.18,
+  "end": 221.84,
+  "text": "Minus two thousand, three hundred and forty."
+ },
+ {
+  "i": 106,
+  "start": 221.84,
+  "end": 224.32,
+  "text": "In a game, the hospital is a reset button."
+ },
+ {
+  "i": 107,
+  "start": 224.78,
+  "end": 232.18,
+  "text": "In real life, an ambulance ride alone can cost hundreds or even thousands of dollars, and that is before any treatment."
+ },
+ {
+  "i": 108,
+  "start": 232.78,
+  "end": 233.92,
+  "text": "Leo is in the waiting room."
+ },
+ {
+  "i": 109,
+  "start": 234.3,
+  "end": 235.98,
+  "text": "He has been there for three hours."
+ },
+ {
+  "i": 110,
+  "start": 236.46,
+  "end": 238.2,
+  "text": "He says, I thought you were gone."
+ },
+ {
+  "i": 111,
+  "start": 238.64,
+  "end": 240.28,
+  "text": "You say, I can't be gone."
+ },
+ {
+  "i": 112,
+  "start": 240.64,
+  "end": 241.24,
+  "text": "That's the rule."
+ },
+ {
+  "i": 113,
+  "start": 241.24,
+  "end": 242.14,
+  "text": "Quick pause."
+ },
+ {
+  "i": 114,
+  "start": 242.7,
+  "end": 246.74,
+  "text": "If you could live one week by the rules of any game, which game would you pick?"
+ },
+ {
+  "i": 115,
+  "start": 247.18,
+  "end": 248.02,
+  "text": "Write it in the comments."
+ },
+ {
+  "i": 116,
+  "start": 248.36,
+  "end": 250.5,
+  "text": "The most requested one could be the next video."
+ },
+ {
+  "i": 117,
+  "start": 250.96,
+  "end": 253.04,
+  "text": "On day four, Leo wants to try."
+ },
+ {
+  "i": 118,
+  "start": 253.4,
+  "end": 255.38,
+  "text": "He watched you jump the wall on day one."
+ },
+ {
+  "i": 119,
+  "start": 255.72,
+  "end": 256.76,
+  "text": "He thinks it is easy."
+ },
+ {
+  "i": 120,
+  "start": 257.18,
+  "end": 258.68,
+  "text": "He runs at the same wall."
+ },
+ {
+  "i": 121,
+  "start": 259.08,
+  "end": 262.32,
+  "text": "You look at him, and for the first time, you notice something."
+ },
+ {
+  "i": 122,
+  "start": 262.9,
+  "end": 264.58,
+  "text": "Leo has no green bar."
+ },
+ {
+  "i": 123,
+  "start": 265.06,
+  "end": 265.74,
+  "text": "Nobody does."
+ },
+ {
+  "i": 124,
+  "start": 266.2,
+  "end": 266.76,
+  "text": "Not Leo."
+ },
+ {
+  "i": 125,
+  "start": 267.18,
+  "end": 267.66,
+  "text": "Not Mrs."
+ },
+ {
+  "i": 126,
+  "start": 267.78,
+  "end": 268.18,
+  "text": "Okafor."
+ },
+ {
+  "i": 127,
+  "start": 268.5,
+  "end": 269.12,
+  "text": "Not the nurse."
+ },
+ {
+  "i": 128,
+  "start": 269.12,
+  "end": 272.74,
+  "text": "You are the only person in the city with a health bar."
+ },
+ {
+  "i": 129,
+  "start": 273.22,
+  "end": 274.94,
+  "text": "You grab his jacket before he jumps."
+ },
+ {
+  "i": 130,
+  "start": 275.32,
+  "end": 276.6,
+  "text": "You both fall on the grass."
+ },
+ {
+  "i": 131,
+  "start": 277.1,
+  "end": 277.72,
+  "text": "He is fine."
+ },
+ {
+  "i": 132,
+  "start": 278.08,
+  "end": 279.46,
+  "text": "But you are shaking."
+ },
+ {
+  "i": 133,
+  "start": 280.24,
+  "end": 283.74,
+  "text": "Falls are one of the most common causes of serious injury in the world."
+ },
+ {
+  "i": 134,
+  "start": 284.08,
+  "end": 289.1,
+  "text": "The World Health Organization lists them as the second leading cause of accidental injury deaths."
+ },
+ {
+  "i": 135,
+  "start": 289.5,
+  "end": 292.0,
+  "text": "Everyone around you is playing with one life."
+ },
+ {
+  "i": 136,
+  "start": 292.36,
+  "end": 295.14,
+  "text": "You forgot that, because you thought you had more."
+ },
+ {
+  "i": 137,
+  "start": 295.14,
+  "end": 298.58,
+  "text": "On day five, you try to fix your debt the fast way."
+ },
+ {
+  "i": 138,
+  "start": 299.08,
+  "end": 300.58,
+  "text": "The markers are getting stranger."
+ },
+ {
+  "i": 139,
+  "start": 301.2,
+  "end": 301.84,
+  "text": "Climb the crane."
+ },
+ {
+  "i": 140,
+  "start": 302.32,
+  "end": 303.04,
+  "text": "Jump the canal."
+ },
+ {
+  "i": 141,
+  "start": 303.54,
+  "end": 305.82,
+  "text": "Each one pays a little more than the last."
+ },
+ {
+  "i": 142,
+  "start": 306.26,
+  "end": 308.02,
+  "text": "You climb the first ladder of the crane."
+ },
+ {
+  "i": 143,
+  "start": 308.5,
+  "end": 310.92,
+  "text": "Halfway up, the wind starts to push you."
+ },
+ {
+  "i": 144,
+  "start": 311.22,
+  "end": 312.18,
+  "text": "Your hands are cold."
+ },
+ {
+  "i": 145,
+  "start": 312.62,
+  "end": 314.8,
+  "text": "The marker says three hundred dollars."
+ },
+ {
+  "i": 146,
+  "start": 314.8,
+  "end": 315.96,
+  "text": "You climb back down."
+ },
+ {
+  "i": 147,
+  "start": 316.5,
+  "end": 317.74,
+  "text": "Leo is waiting at the bottom."
+ },
+ {
+  "i": 148,
+  "start": 318.14,
+  "end": 319.04,
+  "text": "He doesn't ask why."
+ },
+ {
+  "i": 149,
+  "start": 319.44,
+  "end": 321.0,
+  "text": "You notice something about the markers."
+ },
+ {
+  "i": 150,
+  "start": 321.52,
+  "end": 324.76,
+  "text": "The reward always goes up when the danger goes up."
+ },
+ {
+  "i": 151,
+  "start": 324.76,
+  "end": 327.82,
+  "text": "Nobody pays you three hundred dollars to carry shopping."
+ },
+ {
+  "i": 152,
+  "start": 328.32,
+  "end": 331.36,
+  "text": "They pay you to risk the thing you only have one of."
+ },
+ {
+  "i": 153,
+  "start": 331.76,
+  "end": 333.12,
+  "text": "The game doesn't care about you."
+ },
+ {
+  "i": 154,
+  "start": 333.46,
+  "end": 334.44,
+  "text": "It only counts."
+ },
+ {
+  "i": 155,
+  "start": 335.32,
+  "end": 336.88,
+  "text": "On day six, you don't sleep."
+ },
+ {
+  "i": 156,
+  "start": 337.3,
+  "end": 338.8,
+  "text": "You stay up looking at the map."
+ },
+ {
+  "i": 157,
+  "start": 339.28,
+  "end": 342.96,
+  "text": "In real life, sleep is when your brain stores what happened during the day."
+ },
+ {
+  "i": 158,
+  "start": 343.36,
+  "end": 345.7,
+  "text": "Without it, memory and judgment get worse."
+ },
+ {
+  "i": 159,
+  "start": 346.24,
+  "end": 348.58,
+  "text": "In the game, sleep is when you save."
+ },
+ {
+  "i": 160,
+  "start": 349.1,
+  "end": 349.72,
+  "text": "You don't save."
+ },
+ {
+  "i": 161,
+  "start": 350.36,
+  "end": 351.88,
+  "text": "Now you are back on the roof."
+ },
+ {
+  "i": 162,
+  "start": 351.88,
+  "end": 353.02,
+  "text": "Day seven."
+ },
+ {
+  "i": 163,
+  "start": 353.02,
+  "end": 355.62,
+  "text": "Ten thousand dollars on the next roof."
+ },
+ {
+  "i": 164,
+  "start": 356.1,
+  "end": 357.8,
+  "text": "Enough to pay the hospital and more."
+ },
+ {
+  "i": 165,
+  "start": 358.46,
+  "end": 359.66,
+  "text": "Leo is at the stairwell door."
+ },
+ {
+  "i": 166,
+  "start": 360.1,
+  "end": 361.78,
+  "text": "He walks over and shows you the phone."
+ },
+ {
+  "i": 167,
+  "start": 362.18,
+  "end": 362.94,
+  "text": "He scrolled down."
+ },
+ {
+  "i": 168,
+  "start": 363.32,
+  "end": 365.12,
+  "text": "He read the long grey line."
+ },
+ {
+  "i": 169,
+  "start": 365.54,
+  "end": 366.02,
+  "text": "Rule five."
+ },
+ {
+  "i": 170,
+  "start": 366.64,
+  "end": 367.6,
+  "text": "You have one respawn."
+ },
+ {
+  "i": 171,
+  "start": 368.22,
+  "end": 369.66,
+  "text": "You used it on day three."
+ },
+ {
+  "i": 172,
+  "start": 369.66,
+  "end": 370.76,
+  "text": "At the skate park."
+ },
+ {
+  "i": 173,
+  "start": 371.2,
+  "end": 374.0,
+  "text": "If you fall now, you don't wake up in a hospital bed."
+ },
+ {
+  "i": 174,
+  "start": 374.5,
+  "end": 376.06,
+  "text": "Leo doesn't say anything else."
+ },
+ {
+  "i": 175,
+  "start": 376.48,
+  "end": 377.82,
+  "text": "He taps his chest twice."
+ },
+ {
+  "i": 176,
+  "start": 377.82,
+  "end": 378.9,
+  "text": "Look at me."
+ },
+ {
+  "i": 177,
+  "start": 379.36,
+  "end": 379.86,
+  "text": "Breathe."
+ },
+ {
+  "i": 178,
+  "start": 380.2,
+  "end": 381.38,
+  "text": "You step back from the edge."
+ },
+ {
+  "i": 179,
+  "start": 381.84,
+  "end": 383.72,
+  "text": "The yellow marker blinks one more time."
+ },
+ {
+  "i": 180,
+  "start": 384.18,
+  "end": 385.22,
+  "text": "Then it disappears."
+ },
+ {
+  "i": 181,
+  "start": 385.78,
+  "end": 386.66,
+  "text": "A message appears."
+ },
+ {
+  "i": 182,
+  "start": 387.22,
+  "end": 387.84,
+  "text": "Mission failed."
+ },
+ {
+  "i": 183,
+  "start": 388.36,
+  "end": 390.92,
+  "text": "It is the best thing you have done all week."
+ },
+ {
+  "i": 184,
+  "start": 391.56,
+  "end": 393.54,
+  "text": "On Monday morning, the map is gone."
+ },
+ {
+  "i": 185,
+  "start": 393.94,
+  "end": 395.26,
+  "text": "The green bar is gone."
+ },
+ {
+  "i": 186,
+  "start": 395.64,
+  "end": 396.94,
+  "text": "The number is gone."
+ },
+ {
+  "i": 187,
+  "start": 397.34,
+  "end": 398.82,
+  "text": "Your arm hurts where you fell."
+ },
+ {
+  "i": 188,
+  "start": 399.24,
+  "end": 401.66,
+  "text": "It will take days to heal, the normal way."
+ },
+ {
+  "i": 189,
+  "start": 402.0,
+  "end": 403.8,
+  "text": "The hospital bill is still real."
+ },
+ {
+  "i": 190,
+  "start": 403.8,
+  "end": 407.24,
+  "text": "So you get a weekend job, carrying shopping for Mrs."
+ },
+ {
+  "i": 191,
+  "start": 407.44,
+  "end": 408.62,
+  "text": "Okafor and her neighbours."
+ },
+ {
+  "i": 192,
+  "start": 408.62,
+  "end": 410.1,
+  "text": "Fifty dollars a day."
+ },
+ {
+  "i": 193,
+  "start": 410.58,
+  "end": 410.98,
+  "text": "No markers."
+ },
+ {
+  "i": 194,
+  "start": 411.78,
+  "end": 414.78,
+  "text": "In a game, you get many lives, and the city resets."
+ },
+ {
+  "i": 195,
+  "start": 415.26,
+  "end": 420.44,
+  "text": "In real life, you get one, and the best rule is having a friend who reads the fine print."
+ },
+ {
+  "i": 196,
+  "start": 421.0,
+  "end": 423.44,
+  "text": "So, would you live one week by game rules?"
+ },
+ {
+  "i": 197,
+  "start": 423.94,
+  "end": 425.74,
+  "text": "And would you have read rule five?"
+ }
+]

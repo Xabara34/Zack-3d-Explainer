@@ -339,6 +339,123 @@ def crunch(dur=1.2, seed=45, **_):
     return normalize(reverb(stereo(x.astype(np.float32), 0, 0.4), 0.3, 0.25), -2)
 
 
+def _chime(notes, step=0.07, tau=0.2, wave="square", n=None, gain=0.25):
+    out = np.zeros(n, np.float32)
+    for k, m in enumerate(notes):
+        a = secs(step * k)
+        if a >= n: break
+        m_ = n - a; out[a:] += (osc(wave, midi_hz(m), m_) * gain + sine(np.full(m_, midi_hz(m + 12)), m_) * 0.3) * expdec(m_, tau)
+    return out
+
+
+@sfx("coin / cash pickup (two-note arcade ding)", 0.6)
+def coin(dur=0.6, seed=50, **_):
+    n = secs(dur); return normalize(reverb(stereo(_chime([83, 88], 0.08, 0.15, n=n), 0, 0.3), 0.2, 0.2), -3)
+
+
+@sfx("heal: rising sparkly arpeggio (health refills)", 1.0)
+def heal(dur=1.0, seed=51, **_):
+    n = secs(dur); return normalize(reverb(stereo(_chime([72, 76, 79, 84, 88], 0.08, 0.25, "square", n), 0, 0.5), 0.6, 0.35), -3)
+
+
+@sfx("mission passed fanfare (short major brass-like stab)", 2.2)
+def fanfare(dur=2.2, seed=52, **_):
+    n = secs(dur); out = np.zeros(n, np.float32)
+    for k, ch in enumerate([[60, 64, 67], [65, 69, 72], [67, 71, 74, 79]]):
+        a = secs(0.18 * k); m_ = n - a; e = expdec(m_, 0.35 if k < 2 else 0.9)
+        for mm in ch: out[a:] += osc("saw", midi_hz(mm), m_) * 0.12 * e
+    return normalize(reverb(stereo(lp(out, 3500), 0, 0.5), 1.2, 0.3), -2)
+
+
+@sfx("mission failed: descending minor stab", 2.2)
+def fail(dur=2.2, seed=53, **_):
+    n = secs(dur); out = np.zeros(n, np.float32)
+    for k, ch in enumerate([[67, 70, 74], [63, 66, 70], [55, 58, 62]]):
+        a = secs(0.22 * k); m_ = n - a; e = expdec(m_, 0.4 if k < 2 else 1.0)
+        for mm in ch: out[a:] += osc("saw", midi_hz(mm), m_) * 0.12 * e
+    return normalize(reverb(stereo(lp(out, 2500), 0, 0.5), 1.4, 0.35), -2)
+
+
+@sfx("error buzz (low UI denial / money lost)", 0.5)
+def error(dur=0.5, seed=54, **_):
+    n = secs(dur); x = osc("square", 110.0, n) * 0.4 + osc("square", 116.0, n) * 0.4
+    return normalize(fade(stereo(lp(x * np.minimum(1, np.linspace(0, 8, n)) * (1 - np.linspace(0, 1, n)) ** 0.5, 1800), 0, 0.2)), -4)
+
+
+@sfx("rubber stamp thump", 0.5)
+def stamp(dur=0.5, seed=55, **_):
+    n = secs(dur); x = _thump(n, 220, 70, 0.08, 0.9, seed) + bp(noise(n, seed), 300, 2500) * expdec(n, 0.03) * 0.7
+    return normalize(reverb(stereo(x.astype(np.float32), 0, 0.2), 0.3, 0.15), -2)
+
+
+@sfx("body falls on ground (dull thud)", 0.6)
+def thud(dur=0.6, seed=56, **_):
+    n = secs(dur); x = _thump(n, 110, 40, 0.15, 0.4, seed) + lp(noise(n, seed), 500) * expdec(n, 0.06) * 0.8
+    return normalize(stereo(x.astype(np.float32), 0, 0.2), -2)
+
+
+@sfx("door bangs open", 0.8)
+def door(dur=0.8, seed=57, **_):
+    n = secs(dur); x = _thump(n, 140, 60, 0.2, 0.7, seed) + bp(noise(n, seed), 400, 3000) * expdec(n, 0.05) * 0.6
+    x[secs(0.02):] += sine(np.full(n - secs(0.02), 820.0), n - secs(0.02)) * expdec(n - secs(0.02), 0.08) * 0.1
+    return normalize(reverb(stereo(x.astype(np.float32), 0, 0.3), 1.0, 0.3), -2)
+
+
+@sfx("system boot-up chime (screen turns on)", 1.5)
+def boot(dur=1.5, seed=58, **_):
+    n = secs(dur); u = np.linspace(0, 1, n); f = 200 + 1400 * u ** 2
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR).astype(np.float32) * 0.2 * (1 - u)
+    x += _chime([79, 86, 91], 0.12, 0.4, "square", n) * 0.8
+    return normalize(reverb(stereo(x, 0, 0.5), 0.8, 0.3), -3)
+
+
+@sfx("hospital monitor beeps", 2.0)
+def beep(dur=2.0, seed=59, **_):
+    n = secs(dur); out = np.zeros(n, np.float32)
+    for k in range(3):
+        a = secs(0.7 * k)
+        if a >= n: break
+        m = min(secs(0.12), n - a); out[a:a + m] += sine(np.full(m, 1000.0), m) * 0.5 * fade(np.ones(m, np.float32), 0.005, 0.02)
+    return normalize(reverb(stereo(out, 0, 0.1), 0.4, 0.2), -6)
+
+
+@sfx("flatline: long monitor tone fading", 2.5)
+def flatline(dur=2.5, seed=60, **_):
+    n = secs(dur); x = sine(np.full(n, 1000.0), n) * 0.5 * np.linspace(1, 0, n) ** 0.5
+    return normalize(fade(stereo(x.astype(np.float32), 0, 0.1), 0.01, 0.3), -6)
+
+
+@sfx("skateboard wheels rolling", 1.5)
+def roll(dur=1.5, seed=61, **_):
+    n = secs(dur); u = np.linspace(0, 1, n); x = bp(noise(n, seed, "pink"), 150, 1200) * (0.6 + 0.4 * np.sin(2 * np.pi * 14 * t_axis(n)))
+    return normalize(fade(stereo(x * np.sin(np.pi * u) ** 0.5, 0, 0.3), 0.05, 0.2), -4)
+
+
+@sfx("metal ladder clank", 0.6)
+def clank(dur=0.6, seed=62, **_):
+    n = secs(dur); x = np.zeros(n, np.float32)
+    for f in (620, 1530, 2470, 3390): x += sine(np.full(n, float(f)), n) * expdec(n, 0.12 + 300 / f / 10) * 0.2
+    x += hp(noise(n, seed), 2000) * expdec(n, 0.01)
+    return normalize(reverb(stereo(x, 0, 0.3), 0.8, 0.25), -3)
+
+
+@sfx("pen scribbling on paper", 1.0)
+def pen(dur=1.0, seed=63, **_):
+    n = secs(dur); g = (np.sin(2 * np.pi * 7 * t_axis(n)) > -0.2).astype(np.float32)
+    return normalize(fade(stereo(bp(noise(n, seed), 2500, 7000) * g * 0.6, 0, 0.2), 0.02, 0.1), -9)
+
+
+@sfx("paper rustle / handing over a sheet", 0.6)
+def paper(dur=0.6, seed=64, **_):
+    n = secs(dur); x = bp(noise(n, seed), 1500, 8000) * np.sin(np.pi * np.linspace(0, 1, n)) ** 1.5
+    return normalize(fade(stereo(x, 0, 0.3)), -6)
+
+
+@sfx("game pause: two-tone menu blip with low-pass dip", 0.8)
+def pause(dur=0.8, seed=65, **_):
+    n = secs(dur); return normalize(reverb(stereo(_chime([76, 69], 0.1, 0.15, "square", n), 0, 0.3), 0.4, 0.3), -3)
+
+
 def make(name, **kw):
     if name not in LIB: raise KeyError(f"unknown sfx '{name}'. Available: {', '.join(LIB)}")
     k = {"dur": LIB[name]["dur"], **{a: b for a, b in kw.items() if b is not None}}
