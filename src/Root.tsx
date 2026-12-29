@@ -7,6 +7,7 @@ import { MoneySystems, SYSTEMS_FRAMES } from "./systems/MoneySystems";
 import { TheWell, WELL_FRAMES } from "./redpack/TheWell";
 import { YourMove, MOVE_FRAMES } from "./redpack/YourMove";
 import { TimeFlies, TIME_FRAMES } from "./redpack/TimeFlies";
+import { MemoryReboot, REBOOT_FRAMES } from "./redpack/MemoryReboot";
 
 // Welcome to the Remotion Three Starter Kit!
 // Two compositions have been created, showing how to use
@@ -89,6 +90,14 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={WELL_FRAMES}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="MemoryReboot"
+        component={MemoryReboot}
+        fps={30}
+        durationInFrames={REBOOT_FRAMES}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="TimeFlies"
