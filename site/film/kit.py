@@ -3,7 +3,7 @@ import bpy,math,random,sys,os,argparse
 from mathutils import Vector
 p=argparse.ArgumentParser()
 p.add_argument('--a',help='assets folder');p.add_argument('--o',help='output folder');p.add_argument('--only',default='',help='comma list of shot names')
-p.add_argument('--w',type=int,default=1920);p.add_argument('--s',type=int,default=64);p.add_argument('--threads',type=int,default=0);A=p.parse_args()
+p.add_argument('--w',type=int,default=1920);p.add_argument('--s',type=int,default=64);p.add_argument('--depth',action='store_true',help='write clean depth by ray casting, no render');p.add_argument('--threads',type=int,default=0);A=p.parse_args()
 random.seed(4);bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene;D=bpy.data;T=A.a
 def link(o): sc.collection.objects.link(o);return o
 def tm(name,tex=None,scale=.4,col=None,rough=None,tint=None,bump=.6,metal=0,rot=(0,0,0),sat=1,val=1):
@@ -81,9 +81,25 @@ R.use_persistent_data=True;R.resolution_x=A.w;R.resolution_y=A.w*9//16;bpy.conte
 if A.threads:R.threads_mode='FIXED';R.threads=A.threads
 sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';
 import time,json
+def depth(name,a,b,lens,w=512,h=288):
+    """Planar depth with glazing removed. Pool pixels get the depth of the mirrored scene, so reflections move like reflections."""
+    import numpy as np
+    for ob in sc.objects:
+        if ob.type=='MESH' and ob.data.materials and ob.data.materials[0]==g:ob.hide_viewport=True
+    bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();q=(b-a).to_track_quat('-Z','Y');fw=q@Vector((0,0,-1));t=18/lens;out=np.zeros((h,w,2),'f')
+    for j in range(h):
+        for i in range(w):
+            d=(q@Vector(((i/(w-1)*2-1)*t,(1-j/(h-1)*2)*t*9/16,-1))).normalized();r=sc.ray_cast(dg,a,d);L_=1e10;wet=0
+            if r[0]:
+                L_=(r[1]-a).length;ob=r[4]
+                if ob.type=='MESH' and ob.data.materials and ob.data.materials[0] and ob.data.materials[0].name=='pool':
+                    wet=1;m=Vector((d.x,d.y,-d.z));r2=sc.ray_cast(dg,r[1]+m*.02,m);L_=L_+(r2[1]-r[1]).length if r2[0] else 1e10
+            out[j,i]=(L_*d.dot(fw),wet)
+    np.save(f'{A.o}/{name}_z.npy',out);print('DEPTH',name,flush=True)
 def shoot(name,pos,look,lens=22,ev=.35,matte=False):
     """Beauty PNG + multilayer EXR (depth) + camera JSON; optional antialiased sky matte."""
     if A.only and name not in A.only.split(','):return
+    if A.depth:return depth(name,Vector(pos),Vector(look),lens)
     z=time.time();a,b=Vector(pos),Vector(look);C.location=a;C.rotation_euler=(b-a).to_track_quat('-Z','Y').to_euler();C.data.lens=lens;sc.view_settings.exposure=ev
     f=R.image_settings;f.media_type='MULTI_LAYER_IMAGE';f.file_format='OPEN_EXR_MULTILAYER';R.film_transparent=False;R.filepath=f'{A.o}/{name}.exr';cy.samples=A.s;bpy.ops.render.render(write_still=True)
     f.media_type='IMAGE';f.file_format='PNG';f.color_mode='RGB';D.images['Render Result'].save_render(f'{A.o}/{name}.png')
