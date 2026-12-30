@@ -7,7 +7,7 @@ def save(u,p):
     os.makedirs(os.path.dirname(p),exist_ok=True); d=g(u); open(p,'wb').write(d)
 models={'sofa_02':'2k','sofa_03':'2k','modern_arm_chair_01':'2k','mid_century_lounge_chair':'2k','modern_coffee_table_01':'2k','modern_coffee_table_02':'2k','grass_medium_01':'1k','grass_medium_02':'1k','pine_tree_01':'1k','island_tree_02':'1k','shrub_03':'1k','ceramic_vase_02':'1k','decorative_book_set_01':'1k','potted_plant_01':'1k','coast_land_rocks_02':'1k','side_table_tall_01':'1k','boulder_01':'1k'}
 tex=['concrete_wall_006','smooth_concrete_floor','walnut_veneer','oak_veneer_01','concrete_pavers_02','leafy_grass','travertine','japanese_cedar_planks','wood_floor_deck']
-hd=['belfast_sunset_puresky','qwantani_dusk_2_puresky','kloppenheim_06_puresky','industrial_sunset_02_puresky']
+hd=['belfast_sunset_puresky','industrial_sunset_02_puresky','kloofendal_48d_partly_cloudy_puresky']
 jobs=[]
 for m,r in models.items():
     try:
