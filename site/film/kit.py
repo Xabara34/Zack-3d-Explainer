@@ -81,20 +81,43 @@ R.use_persistent_data=True;R.resolution_x=A.w;R.resolution_y=A.w*9//16;bpy.conte
 if A.threads:R.threads_mode='FIXED';R.threads=A.threads
 sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';
 import time,json
+_cast={}
+def _skip(ob):
+    """Out of the depth map: clear glass (upstairs panes stay, as a flat face) and thin lamps, which ride on what is behind them."""
+    m=ob.data.materials[0] if ob.data.materials else None
+    return (m==g and max(v.co.z for v in ob.data.vertices)<4) or (m in(shade,bronze) and len(ob.data.vertices)==128)
 def depth(name,a,b,lens,w=512,h=288):
     """Planar depth with glazing removed. Pool pixels get the depth of the mirrored scene, so reflections move like reflections."""
     import numpy as np
-    for ob in sc.objects:
-        if ob.type=='MESH' and ob.data.materials and ob.data.materials[0]==g:ob.hide_viewport=True
-    bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();q=(b-a).to_track_quat('-Z','Y');fw=q@Vector((0,0,-1));t=18/lens;out=np.zeros((h,w,2),'f')
+    from mathutils.bvhtree import BVHTree
+    if not _cast:   # one tree for solid geometry, one per heavy shared mesh (trees); glass and small planting are skipped
+        dg=bpy.context.evaluated_depsgraph_get();vs=[];fs=[];wet=[];big={};inst=[]
+        for ob in sc.objects:
+            if ob.type!='MESH' or ob.data.name.startswith(('grass_','shrub_')) or _skip(ob):continue
+            me=ob.evaluated_get(dg).to_mesh();n=len(me.vertices)
+            if len(me.polygons)>60000:
+                if ob.data.name not in big:big[ob.data.name]=BVHTree.FromPolygons([v.co[:] for v in me.vertices],[p.vertices[:] for p in me.polygons])
+                c=ob.matrix_world@(sum((Vector(k) for k in ob.bound_box),Vector())/8);inst.append((big[ob.data.name],ob.matrix_world.copy(),ob.matrix_world.inverted(),c,(ob.matrix_world@Vector(ob.bound_box[0])-c).length));continue
+            k=len(vs);M=ob.matrix_world;vs+=[(M@v.co)[:] for v in me.vertices];w_=bool(ob.data.materials and ob.data.materials[0] and ob.data.materials[0].name=='pool')
+            for p in me.polygons:fs.append([k+v for v in p.vertices]);wet.append(w_)
+        _cast.update(t=BVHTree.FromPolygons(vs,fs),wet=wet,inst=inst)
+    def hit(o,d):
+        p,_,f,L_=_cast['t'].ray_cast(o,d);L_=L_ if p else 1e10;w_=bool(p) and _cast['wet'][f]
+        for t_,M,I,c,r in _cast['inst']:
+            v=c-o;u=v.dot(d)
+            if u<-r or u-r>L_ or v.length_squared-u*u>r*r:continue
+            q=t_.ray_cast(I@o,(I.to_3x3()@d).normalized())[0]
+            if q:
+                m_=((M@q)-o).length
+                if m_<L_:L_,w_=m_,False
+        return L_,w_
+    q=(b-a).to_track_quat('-Z','Y');fw=q@Vector((0,0,-1));t=18/lens;out=np.zeros((h,w,2),'f')
     for j in range(h):
         for i in range(w):
-            d=(q@Vector(((i/(w-1)*2-1)*t,(1-j/(h-1)*2)*t*9/16,-1))).normalized();r=sc.ray_cast(dg,a,d);L_=1e10;wet=0
-            if r[0]:
-                L_=(r[1]-a).length;ob=r[4]
-                if ob.type=='MESH' and ob.data.materials and ob.data.materials[0] and ob.data.materials[0].name=='pool':
-                    wet=1;m=Vector((d.x,d.y,-d.z));r2=sc.ray_cast(dg,r[1]+m*.02,m);L_=L_+(r2[1]-r[1]).length if r2[0] else 1e10
-            out[j,i]=(L_*d.dot(fw),wet)
+            d=(q@Vector(((i/(w-1)*2-1)*t,(1-j/(h-1)*2)*t*9/16,-1))).normalized();L_,wt=hit(a,d)
+            if wt:
+                m=Vector((d.x,d.y,-d.z));L_+=hit(a+d*L_+m*.02,m)[0]
+            out[j,i]=(L_*d.dot(fw),wt)
     np.save(f'{A.o}/{name}_z.npy',out);print('DEPTH',name,flush=True)
 def shoot(name,pos,look,lens=22,ev=.35,matte=False):
     """Beauty PNG + multilayer EXR (depth) + camera JSON; optional antialiased sky matte."""
