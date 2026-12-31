@@ -60,8 +60,8 @@ export async function createWalk(canvas,mark){
   const aniso=gl.getExtension('EXT_texture_filter_anisotropic');
   const tex=(src,data)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,src);const f=(k,v)=>gl.texParameteri(gl.TEXTURE_2D,k,v);f(gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);f(gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
     if(data){f(gl.TEXTURE_MIN_FILTER,gl.NEAREST);f(gl.TEXTURE_MAG_FILTER,gl.NEAREST)}else{gl.generateMipmap(gl.TEXTURE_2D);f(gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);if(aniso)f(aniso.TEXTURE_MAX_ANISOTROPY_EXT,4)}return t};
-  const cams=await(await fetch('assets/cameras.json')).json(),shots=[];
-  const load=async(name,i)=>{const[c,d,m]=await Promise.all([picture(`assets/${name}.jpg`),picture(`assets/${name}_d.png`),i<2?picture(`assets/${name}_s.jpg`):null]);shots[i]={c:tex(c),d:tex(d,1),m:m&&tex(m),...cams[name]}};
+  const cams=await(await fetch('../assets/cameras.json')).json(),shots=[];
+  const load=async(name,i)=>{const[c,d,m]=await Promise.all([picture(`../assets/${name}.jpg`),picture(`../assets/${name}_d.png`),i<2?picture(`../assets/${name}_s.jpg`):null]);shots[i]={c:tex(c),d:tex(d,1),m:m&&tex(m),...cams[name]}};
   await load(ORDER[0],0);
   // the rest arrive in walking order; the camera waits at the last one it has
   (async()=>{for(let i=1;i<ORDER.length;i++)await load(ORDER[i],i).catch(()=>{throw Error('missing '+ORDER[i])})})().catch(e=>console.warn(e));

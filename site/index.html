@@ -3,99 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AZGARD homes concept</title>
-<meta name="claude:search" content="A scroll-driven concept website for AZGARD, a fictional collection of three homes shown across one day of light. Scrolling walks from a dawn pool through an open glass wall into a living room at midday. Cinematic architecture and property showcase page with large condensed lettering, made by Xabara Studio.">
-<meta name="description" content="AZGARD is a fictional real-estate concept by Xabara Studio: three homes, one day of light.">
+<title>AZGARD residences</title>
+<meta name="claude:search" content="The AZGARD website: a luxury real-estate brand with three residences, Long Water, Noon Court and Last Light, each designed around one hour of daylight. Cinematic scroll film, property chapters, floor plans, a room-by-hour light study, materials and private viewing requests. All homes are fictional demonstration content.">
+<meta name="description" content="AZGARD residences are designed around daylight. Three homes, each drawn for the hour it is best lived in.">
 <meta name="theme-color" content="#10222b">
 <script>
-// Choose the experience before first paint: scroll-driven walk on desktop, posters everywhere else.
 {const q=s=>matchMedia(s).matches,c=navigator.connection||{};
-const lite=q('(max-width:699px)')||(q('(pointer:coarse)')&&q('(max-width:1180px)'))||q('(prefers-reduced-motion:reduce)')||c.saveData||/2g/.test(c.effectiveType||'')||!window.WebGL2RenderingContext;
-document.documentElement.classList.add(lite?'lite':'scrub')}
+document.documentElement.classList.add(q('(prefers-reduced-motion:reduce)')||c.saveData?'calm':'move')}
 </script>
+<link rel="preload" as="image" href="sequence/poster.webp" media="not all and (max-width:699px) and (orientation:portrait)">
+<link rel="preload" as="image" href="sequence/m/000.webp" media="(max-width:699px) and (orientation:portrait)">
 <link rel="preload" as="font" type="font/woff2" href="fonts/display.woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#statement">Skip the walk-through</a>
+<a class="skip" href="#collection">Skip to the residences</a>
 
-<header class="bar">
-  <a class="brand" href="#top">AZGARD</a>
-  <span class="tag">Fictional concept</span>
-  <nav aria-label="Main"><a href="#homes">Homes</a><a href="#light">Light study</a><a href="#materials">Materials</a><a href="#enquire">Enquire</a></nav>
-  <div class="clock" aria-hidden="true"><b id="time">05:42</b><span id="hour">Dawn</span><i><em id="sun"></em></i></div>
+<header class="bar" id="bar">
+  <a class="brand" href="#top" aria-label="AZGARD, back to the start">AZGARD</a>
+  <nav aria-label="Main">
+    <a href="#collection">Residences</a><a href="#light">Light</a><a href="#materials">Materials</a><a href="#approach">Approach</a>
+  </nav>
+  <a class="cta" href="#viewing"><span>Arrange a viewing</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
+<dialog class="menu" id="menu" aria-label="Menu">
+  <button type="button" class="shut">Close</button>
+  <nav aria-label="Menu"><a href="#collection">Residences</a><a href="#light">Light</a><a href="#materials">Materials</a><a href="#approach">Approach</a><a href="#viewing">Viewings</a></nav>
+</dialog>
+
 <main id="top">
-<section class="walk" aria-label="Walk into the house">
+
+<section class="film" aria-label="A walk into Long Water" data-tone="film">
   <div class="stage">
-    <div class="poster">
-      <picture><source media="(max-width:699px)" srcset="assets/01_pool_dawn_m.jpg"><img src="assets/01_pool_dawn.jpg" width="1920" height="1080" alt="A long concrete and timber house at dawn, its lit living room reflected in a dark pool" fetchpriority="high"></picture>
-      <h1 id="mark">AZGARD</h1>
-      <picture><source media="(max-width:699px)" srcset="assets/01_pool_dawn_cut_m.webp"><img src="assets/01_pool_dawn_cut.webp" width="1600" height="900" alt="" fetchpriority="high"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <h1 class="mark">AZGARD</h1>
+    <div class="shade" aria-hidden="true"></div>
+    <p class="intro"><span>Homes arranged around daylight.</span><a href="#statement" class="line">Scroll to step inside</a></p>
+    <p class="cap" data-at="30,56"><b data-split>The water wakes first.</b><span>Long Water, a few minutes before sunrise.</span></p>
+    <p class="cap" data-at="64,88"><b data-split>Then the wall is gone.</b><span>Six metres of glass slide aside. The floor carries on.</span></p>
+    <p class="cap" data-at="106,400"><b data-split>By noon, the lamps are off.</b><span>The same room, six hours later.</span></p>
+  </div>
+</section>
+
+<section class="statement" id="statement" data-tone="light">
+  <p class="fill" data-fill>Most houses are planned around rooms. Ours begin with an hour. We find the light first, then draw the walls that will hold it.</p>
+  <div class="under"><p>AZGARD is a collection of three residences: one for dawn, one for noon and one for the minutes after sunset.</p><a class="line" href="#collection">See the residences</a></div>
+</section>
+
+<section class="chapters" id="collection" aria-label="The residences" data-tone="film">
+  <div class="pin">
+    <article class="chap" data-home="long-water">
+      <div class="pic"><img data-src="long_hero" alt="Long Water: a low concrete and cedar house behind a dark reflecting pool at dawn"></div>
+      <div class="txt"><p class="hour">Dawn</p><h2 data-split>Long Water</h2><p class="say">A coastal house laid out along its own reflection.</p><button class="open" type="button">Explore Long Water</button></div>
+    </article>
+    <article class="chap" data-home="noon-court">
+      <div class="pic"><img data-src="court_shade" alt="Noon Court: a walled house around a sunlit court, with a blue pool and one old tree"></div>
+      <div class="txt"><p class="hour">Noon</p><h2 data-split>Noon Court</h2><p class="say">Four wings, one tree, and shade on every side of the sun.</p><button class="open" type="button">Explore Noon Court</button></div>
+    </article>
+    <article class="chap" data-home="last-light">
+      <div class="pic"><img data-src="last_hero" alt="Last Light: a penthouse living room facing a city skyline after sunset"></div>
+      <div class="txt"><p class="hour">Dusk</p><h2 data-split>Last Light</h2><p class="say">A penthouse with one long window and the whole evening in it.</p><button class="open" type="button">Explore Last Light</button></div>
+    </article>
+    <div class="rail" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section class="light" id="light" data-tone="film" aria-labelledby="light-h">
+  <div class="hours" id="hours-pics">
+    <img data-src="light_06" alt="The Long Water living room before sunrise, lit by lamps"><img data-src="light_09" alt="" ><img data-src="light_12" alt=""><img data-src="light_17" alt=""><img data-src="light_21" alt="">
+  </div>
+  <div class="light-top"><h2 id="light-h" data-split>One room, all day</h2><p class="rise">Nothing in this room moves except the sun. Drag through the hours at Long Water.</p></div>
+  <div class="dial">
+    <output for="hours" id="hour-out">06:00</output>
+    <p id="hour-say" aria-live="polite">Lamps, and a pale sea.</p>
+    <input id="hours" type="range" min="6" max="21" step="0.05" value="6" aria-label="Hour of the day">
+    <div class="ticks"><button type="button" data-h="6">06</button><button type="button" data-h="9">09</button><button type="button" data-h="12">12</button><button type="button" data-h="17">17</button><button type="button" data-h="21">21</button></div>
+  </div>
+</section>
+
+<section class="materials" id="materials" data-tone="light" aria-labelledby="mat-h">
+  <div class="slide">
+    <div class="track" id="track">
+      <div class="mat-head"><h2 id="mat-h" data-split>What the light lands on</h2><p>Six surfaces run through every AZGARD home. Each was chosen for how it looks at a low sun angle, and how it feels underhand ten years on.</p></div>
+      <figure><div><img data-src="mat_concrete" alt="Board-marked concrete wall"></div><figcaption><b>Concrete</b>Cast against sawn boards, left raw</figcaption></figure>
+      <figure class="low"><div><img data-src="mat_water" alt="Still dark pool water reflecting the house"></div><figcaption><b>Water</b>Dark-bottomed, so it mirrors</figcaption></figure>
+      <figure><div><img data-src="mat_cedar" alt="Cedar ceiling boards behind a concrete column"></div><figcaption><b>Cedar</b>Ceilings that run from inside to out</figcaption></figure>
+      <figure class="low"><div><img data-src="mat_walnut" alt="Walnut wall panels under a warm light strip"></div><figcaption><b>Walnut</b>Full-height panels, grain upright</figcaption></figure>
+      <figure><div><img data-src="mat_stone" alt="Pale stone paving with tree shadow across it"></div><figcaption><b>Stone</b>Pale flags with open joints</figcaption></figure>
+      <figure class="low"><div><img data-src="mat_leather" alt="Worn brown leather on a lounge chair"></div><figcaption><b>Leather</b>The one thing meant to wear</figcaption></figure>
     </div>
-    <canvas id="gl" aria-hidden="true"></canvas>
-    <p class="intro"><span>Three homes. One day of light.</span><a class="go" href="#beat-1">Scroll to walk in</a></p>
-  </div>
-  <div class="beats">
-    <figure id="beat-1"><picture><source media="(max-width:699px)" srcset="assets/02_pool_approach_m.jpg"><img loading="lazy" src="assets/02_pool_approach.jpg" width="1920" height="1080" alt="Closer to the house, across the still pool"></picture><figcaption><b>The water wakes first.</b><span>The pool runs to the edge of the terrace, so the house arrives twice.</span></figcaption></figure>
-    <figure><picture><source media="(max-width:699px)" srcset="assets/03_threshold_glass_m.jpg"><img loading="lazy" src="assets/03_threshold_glass.jpg" width="1920" height="1080" alt="The glass wall standing open onto the living room"></picture><figcaption><b>Then the wall is gone.</b><span>Six metres of glass slide aside. The floor carries on.</span></figcaption></figure>
-    <figure><picture><source media="(max-width:699px)" srcset="assets/05_interior_midday_m.jpg"><img loading="lazy" src="assets/05_interior_midday.jpg" width="1920" height="1080" alt="The same living room at midday, sunlight across the rug"></picture><figcaption><b>By noon, the lamps are off.</b><span>Same room, six hours later. Nothing moved except the sun.</span></figcaption></figure>
   </div>
 </section>
 
-<section class="statement" id="statement">
-  <div class="horizon">
-    <div class="sheet night" aria-hidden="true"><p>AZGARD is three homes arranged around a single day. Each one is drawn for its best hour, and that is the hour you see it.</p></div>
-    <div class="sheet day"><p>AZGARD is three homes arranged around a single day. Each one is drawn for its best hour, and that is the hour you see it.</p></div>
-  </div>
+<section class="wide" data-tone="film" aria-label="Inside Noon Court"><div class="pic" data-par><img data-src="court_living" alt="The living room at Noon Court, open to the sunlit court and its tree"></div><p data-split>Shade is a room too.</p></section>
+
+<section class="approach" id="approach" data-tone="dark" aria-labelledby="app-h">
+  <h2 id="app-h" data-split>Come at the right hour</h2>
+  <ol>
+    <li class="rise"><h3>Choose an hour</h3><p>Early riser or late host? Start with the part of the day you want your home to be best at.</p></li>
+    <li class="rise"><h3>See it at that hour</h3><p>Viewings happen when the house is at its best: Long Water before breakfast, Last Light after sunset.</p></li>
+    <li class="rise"><h3>Stay until it changes</h3><p>There is no fixed end time. Sit down, let the light move, and see the room it becomes.</p></li>
+  </ol>
 </section>
 
-<section class="homes" id="homes" aria-label="The homes">
-  <article class="home dawn" data-time="06:10" data-hour="Dawn">
-    <picture><source media="(max-width:699px)" srcset="assets/02_pool_approach_m.jpg"><img loading="lazy" src="assets/02_pool_approach.jpg" width="1920" height="1080" alt="Long Water, a low concrete and cedar house behind a reflecting pool"></picture>
-    <div><h2>Long Water</h2><p>A coastal house in concrete, cedar and glass, laid out along its own reflection. Best at dawn.</p><p class="slot">Full chapter comes after this review.</p></div>
-  </article>
-  <article class="home noon" data-time="12:00" data-hour="Noon">
-    <div class="big" aria-hidden="true">12:00</div>
-    <div><h2>Noon Court</h2><p>A walled house around one open court, built for the hour with no shadows. Best at midday.</p><p class="slot">Not modelled yet. Images come after this review.</p></div>
-  </article>
-  <article class="home dusk" data-time="20:26" data-hour="Dusk">
-    <picture><source media="(max-width:699px)" srcset="assets/06_dusk_penthouse_m.jpg"><img loading="lazy" src="assets/06_dusk_penthouse.jpg" width="1920" height="1080" alt="Last Light, a penthouse living room facing a city skyline at dusk"></picture>
-    <div><h2>Last Light</h2><p>A penthouse with one long window and a city behind it. Best in the twenty minutes after sunset.</p><p class="slot">Full chapter comes after this review.</p></div>
-  </article>
+<section class="index" data-tone="dark" aria-labelledby="idx-h">
+  <h2 id="idx-h" class="small">The collection at a glance</h2>
+  <ul id="rows"></ul>
+  <p class="fine">Demonstration residences. Figures are illustrative.</p>
+  <div class="peek" aria-hidden="true"><img alt=""><img alt=""><img alt=""></div>
 </section>
 
-<section class="light" id="light" data-time="21:15" data-hour="Evening">
-  <h2>One room, all day</h2>
-  <div class="dial"><label for="hours">Drag through the hours in the Long Water living room.</label>
-  <input id="hours" type="range" min="6" max="22" value="12" disabled><div class="ticks" aria-hidden="true"><span>06</span><span>10</span><span>14</span><span>18</span><span>22</span></div>
-  <p class="slot">Reserved for the light study. The slider switches on once its frames are approved and rendered.</p></div>
-</section>
-
-<section class="materials" id="materials" data-time="21:40" data-hour="Evening">
-  <h2>What the light lands on</h2>
-  <ul id="mats"></ul>
-  <p class="slot">Colour fields for now. Close-up renders take their place next.</p>
-</section>
-
-<section class="enquire" id="enquire" data-time="22:30" data-hour="Night">
-  <h2>Ask to see it</h2>
+<section class="viewing" id="viewing" data-tone="light" aria-labelledby="view-h">
+  <div><h2 id="view-h" data-split>Arrange a private viewing</h2><p class="rise">Tell us which home and which hour. We will plan the visit around the light.</p></div>
   <form id="form" novalidate>
-    <p class="note">This is a demo form. It sends nothing and saves nothing.</p>
-    <label for="f-name">Name<input id="f-name" autocomplete="off" required></label>
-    <label for="f-mail">Email<input id="f-mail" type="email" autocomplete="off" required></label>
-    <label for="f-home">Home<select id="f-home"><option>Long Water</option><option>Noon Court</option><option>Last Light</option></select></label>
-    <label for="f-msg">Message<textarea id="f-msg" rows="3"></textarea></label>
-    <button>Try the form</button><output id="said" role="status"></output>
+    <fieldset><legend>Residence</legend><div class="pick"><label><input type="radio" name="home" value="Long Water" checked><span>Long Water</span></label><label><input type="radio" name="home" value="Noon Court"><span>Noon Court</span></label><label><input type="radio" name="home" value="Last Light"><span>Last Light</span></label></div></fieldset>
+    <fieldset><legend>Hour</legend><div class="pick" id="pick-hour"><label><input type="radio" name="hour" value="dawn" checked><span>Dawn</span></label><label><input type="radio" name="hour" value="noon"><span>Noon</span></label><label><input type="radio" name="hour" value="dusk"><span>Dusk</span></label></div></fieldset>
+    <label class="field" for="f-name">Name<input id="f-name" autocomplete="off" required></label>
+    <label class="field" for="f-mail">Email<input id="f-mail" type="email" autocomplete="off" required></label>
+    <label class="field full" for="f-msg">Anything we should know (optional)<textarea id="f-msg" rows="2"></textarea></label>
+    <button class="send">Request a viewing</button>
+    <p class="fine full">Demonstration form. Nothing you type is sent or saved.</p>
+    <output id="said" class="full" role="status"></output>
   </form>
 </section>
 </main>
 
-<footer>
-  <p class="foot-mark" aria-hidden="true">AZGARD</p>
-  <div><p><b>Fictional concept.</b> The homes, names and places are invented. Nothing here is for sale or rent, and every image is a computer render.</p><p>Design and build by <b>Xabara Studio</b>.<br>3D furniture, plants and skies from Poly Haven (CC0).</p><p><a href="#top">Back to dawn</a></p></div>
+<footer data-tone="dark">
+  <div class="foot">
+    <nav aria-label="Footer"><a href="#collection">Residences</a><a href="#light">Light</a><a href="#materials">Materials</a><a href="#approach">Approach</a><a href="#viewing">Viewings</a></nav>
+    <p>AZGARD is a fictional company. Its homes, names and details are demonstration content, and every image is a computer render. Nothing here is for sale.</p>
+    <p><a href="#top" class="line">Back to dawn</a></p>
+  </div>
+  <p class="foot-mark" aria-hidden="true"><span>AZGARD</span></p>
+  <p class="credit">Site by Xabara Studio. 3D furniture, plants and skies: Poly Haven (CC0).</p>
 </footer>
+
+<dialog class="home" id="home" aria-labelledby="h-name">
+  <button type="button" class="shut">Close</button>
+  <div class="scroll" id="h-scroll"></div>
+</dialog>
 <script type="module" src="main.js"></script>
 </body>
 </html>

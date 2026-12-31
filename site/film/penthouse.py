@@ -41,3 +41,10 @@ for i in range(900):
 box(-6000,6000,20,7000,G-1,G,tm('land',col=(.03,.035,.045),rough=.8),0)
 sky('belfast_sunset_puresky',.16,180)
 shoot('06_dusk_penthouse',(2.9,.9,1.45),(-3.0,8.6,1.62),22,ev=.5)
+# further views: the corner glazing, a set dining table, and the reading corner
+for x,y,r in((4.9,3.9,180),(6.3,3.9,180),(4.9,6.05,0),(6.3,6.05,0)):bring('modern_arm_chair_01',al,(x,y,0),r)
+for y0,y1 in((-1,3.8),(3.8,8.8)):
+    for a in((y0,y0+.05,0,H),(y1-.05,y1,0,H),(y0,y1,0,.05),(y0,y1,H-.05,H)):box(7.96,8.04,*a,bronze,.004)
+bring('decorative_book_set_01',al,(-4.4,4.4,.5),25,1);bring('ceramic_vase_02',al,(5.75,4.95,.76),0,.8)
+shoot('last_dining',(1.6,1.0,1.45),(6.6,8.8,1.5),22,ev=.5)
+shoot('last_corner',(3.0,3.0,1.2),(-1.6,8.8,1.35),32,ev=.5)
