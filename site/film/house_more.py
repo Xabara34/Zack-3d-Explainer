@@ -1,6 +1,7 @@
 """Extra stills of home one: three new views and the light study (one camera, five hours). Runs house.py's scene without its anchors."""
 import os,sys;here=os.path.dirname(os.path.abspath(__file__));src=open(here+'/house.py').read();i=src.index('# five anchors');exec(compile(src[:i],'house.py','exec'),globals())
 sky('industrial_sunset_02_puresky',.8)
+cy.diffuse_bounces=2;cy.glossy_bounces=2;cy.adaptive_threshold=.05
 bring('decorative_book_set_01',al,(6.5,5.5,F+.77),20,1)
 shoot('long_terrace',(-5.6,-14.5,1.35),(5.2,1.5,2.5),24)
 shoot('long_kitchen',(4.0,1.2,1.5),(8.2,8.6,1.45),22)
