@@ -164,6 +164,7 @@ footer{background:var(--deep);padding:70px var(--gut) 20px;overflow:hidden}
 }
 @media(max-width:699px) and (orientation:portrait){.stage{background-image:url(sequence/m/000.webp)}.mark{font-size:min(36vw,34svh);top:40svh}.film{height:520vh}}
 /* short landscape windows: names must not cover the picture */
+@media(orientation:portrait) and (min-width:700px){.hours img{object-position:80% 50%}}
 @media(max-height:560px){.txt h2,.h-hero h2{font-size:34svh}.light-top p{display:none}}
 
 /* calm mode: reduced motion or data saver. Everything is stacked and still. */
