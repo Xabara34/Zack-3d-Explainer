@@ -1,4 +1,4 @@
-# Halflight stills
+# AZGARD stills
 
 Fictional homes modelled in code and rendered with Blender Cycles on CPU. Models, textures and skies: [Poly Haven](https://polyhaven.com) (CC0).
 

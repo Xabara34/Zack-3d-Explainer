@@ -42,7 +42,7 @@ kick();
 if(scrub){
   $('.go').addEventListener('click',e=>{e.preventDefault();scrollTo({top:(walk.offsetHeight-innerHeight)*.24,behavior:'smooth'})});
   // Poster first; the 3D layer loads after the page has painted.
-  const start=async()=>{try{await document.fonts.load('800 100px "Halflight Display"','HALFLIGHT');const{createWalk}=await import('./walk.js');scene=await createWalk($('#gl'),$('#mark'));scene.draw(path(cur),0);root.classList.add('live');kick()}
-    catch(err){console.warn('Halflight: 3D walk unavailable, using posters.',err);scene=null;root.classList.remove('live');root.classList.replace('scrub','lite')}};
+  const start=async()=>{try{await document.fonts.load('800 100px "AZGARD Display"','AZGARD');const{createWalk}=await import('./walk.js');scene=await createWalk($('#gl'),$('#mark'));scene.draw(path(cur),0);root.classList.add('live');kick()}
+    catch(err){console.warn('AZGARD: 3D walk unavailable, using posters.',err);scene=null;root.classList.remove('live');root.classList.replace('scrub','lite')}};
   document.readyState==='complete'?start():addEventListener('load',start,{once:true});
 }

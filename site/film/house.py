@@ -1,4 +1,4 @@
-"""Halflight home one: a fictional coastal house."""
+"""AZGARD home one: a fictional coastal house."""
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 

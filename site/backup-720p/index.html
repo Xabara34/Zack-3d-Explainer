@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AZGARD film walk (720p backup)</title>
+<meta name="claude:search" content="A review page for the AZGARD film: a rendered camera move from a dawn pool into a living room at midday. Scrolling plays the film's frames forward and backward on a canvas, and the full video plays below. Dark cinematic architecture page, a scroll-scrubbed image sequence.">
+<link rel="preload" as="image" href="sequence/poster.webp" media="not all and (max-width:699px) and (orientation:portrait)">
+<link rel="preload" as="image" href="sequence/m/000.webp" media="(max-width:699px) and (orientation:portrait)">
+<style>
+@font-face{font-family:HD;src:url(../fonts/display.woff2);font-weight:1 1000;font-display:swap}@font-face{font-family:HT;src:url(../fonts/text.woff2);font-weight:1 1000;font-display:swap}
+*{box-sizing:border-box}html{background:#10222b;color-scheme:dark}body{margin:0;background:#10222b;color:#f8edd6;font:17px/1.5 HT,system-ui,sans-serif}a{color:inherit}
+header{position:fixed;z-index:3;inset:0 0 auto;height:52px;padding:0 max(16px,4vw);display:flex;gap:16px;align-items:center;background:#10222b;opacity:.999}
+header b{font:800 26px/1 HD,Impact,sans-serif;text-transform:uppercase}header span{background:#f8edd6;color:#13242c;font-size:13px;font-weight:600;padding:3px 9px}header a{margin-left:auto;padding:12px 0}
+.walk{height:560vh;position:relative}.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#8ea9bd url(sequence/poster.webp) center/cover}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:0;right:0;top:calc(50svh - max(100svh,56.25vw)*.5 + max(100svh,56.25vw)*.415);margin:0;transform:translateY(-100%);text-align:center;font:800 min(25vw,44svh)/.7 HD,Impact,sans-serif;text-transform:uppercase;color:#fdf3df;will-change:opacity}
+.cap{position:absolute;left:max(16px,4vw);bottom:34px;margin:0;font:800 clamp(38px,5vw,80px)/.9 HD,Impact,sans-serif;text-transform:uppercase;opacity:0;text-shadow:0 2px 24px #0a171ecc}
+.shade{position:absolute;inset:55% 0 0;background:linear-gradient(#0a171e00,#0a171eb8);opacity:0}
+.bar{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#f3b84b;transform-origin:0 0;transform:scaleX(0)}
+.film{padding:90px max(16px,4vw);max-width:1400px;margin:auto}.film h2{font:800 clamp(48px,8vw,120px)/.88 HD,Impact,sans-serif;text-transform:uppercase;margin:0 0 28px}video{width:100%;height:auto;display:block;border-radius:14px;background:#0a171e}
+.still .walk{height:auto}.still .stage{position:relative}.still canvas,.still .cap,.still .bar,.still .shade{display:none}
+@media (max-width:699px) and (orientation:portrait){.stage{background-image:url(sequence/m/000.webp)}h1{font-size:min(36vw,34svh);top:40svh}}
+</style></head><body>
+<header><b>AZGARD</b><span>Fictional concept</span><a href="#film">Watch the film</a></header>
+<section class="walk"><div class="stage"><canvas aria-hidden="true"></canvas><h1 aria-label="AZGARD">AZGARD</h1><div class="shade"></div>
+<p class="cap" data-at="34,58">The water wakes first.</p><p class="cap" data-at="66,86">Then the wall is gone.</p><p class="cap" data-at="112,200">By noon, the lamps are off.</p><div class="bar"></div></div></section>
+<section class="film" id="film"><h2>The film</h2><video controls muted loop playsinline preload="none" poster="sequence/poster.webp" src="azgard-film-720p.mp4" width="1280" height="720"></video><p>Rendered frame by frame from the 3D house. Fictional concept by Xabara Studio.</p></section>
+<script>
+{
+const N=120,root=document.documentElement,q=s=>matchMedia(s).matches,c=document.querySelector('canvas'),g=c.getContext('2d'),walk=document.querySelector('.walk'),caps=[...document.querySelectorAll('.cap')].map(e=>[e,...e.dataset.at.split(',').map(Number)]),bar=document.querySelector('.bar'),shade=document.querySelector('.shade'),title=document.querySelector('h1');
+const still=q('(prefers-reduced-motion:reduce)')||navigator.connection?.saveData;
+if(still)root.classList.add('still');else{
+  // portrait phones get a tall crop, tablets the wide frames; both use every second frame plus the last
+  const tall=q('(max-width:699px) and (orientation:portrait)'),small=tall||q('(pointer:coarse) and (max-width:1180px)'),step=small?2:1,count=small?61:N,file=i=>`sequence/${tall?'m':'d'}/${String(tall?i:real(i)).padStart(3,'0')}.webp`;
+  const real=i=>Math.min(N-1,i*step),pics=Array(count),order=[],seen=new Set;
+  for(const s of[16,8,4,2,1])for(let i=0;i<count;i+=s)if(!seen.has(i)){seen.add(i);order.push(i)}   // coarse to fine, so scrubbing works early
+  let cur=0,done=0,raf=0,last=0,drawn=-1,next=0;
+  const near=i=>{for(let d=0;d<count;d++){if(pics[i-d])return i-d;if(pics[i+d])return i+d}return-1};
+  function paint(i,force){const k=near(i);if(k<0||(k===drawn&&!force))return;drawn=k;const m=pics[k],s=Math.max(c.width/m.width,c.height/m.height),w=m.width*s,h=m.height*s;g.imageSmoothingQuality='high';g.drawImage(m,(c.width-w)/2,(c.height-h)/2,w,h);c.dataset.frame=real(k)}
+  function tick(t){raf=0;const span=walk.offsetHeight-innerHeight,to=Math.min(1,Math.max(0,scrollY/span))*(N-1),dt=Math.min(.1,(t-last)/1000);last=t;cur=Math.abs(to-cur)<.05?to:cur+(to-cur)*(1-Math.exp(-dt*10));
+    paint(Math.min(count-1,Math.round(cur/step)));title.style.opacity=Math.max(0,1-cur/9);title.style.transform=`translateY(calc(-100% - ${cur*.6}vh))`;bar.style.transform=`scaleX(${cur/(N-1)})`;
+    let lit=0;for(const[e,a,b]of caps)lit=Math.max(lit,e.style.opacity=Math.max(0,Math.min(1,(cur-a)/4,(b-cur)/4)));shade.style.opacity=lit;if(cur!==to)kick()}
+  function kick(){if(!raf)raf=requestAnimationFrame(tick)}
+  function size(){const d=Math.min(devicePixelRatio||1,small?2:1.5);c.width=c.clientWidth*d;c.height=c.clientHeight*d;drawn=-1;kick()}
+  async function pull(){while(next<order.length){const i=order[next++],m=new Image;m.src=file(i);try{await m.decode();pics[i]=m;if(Math.abs(i*step-cur)<17){drawn=-1;kick()}}catch{}if(++done===count)c.dataset.ready=pics.filter(Boolean).length}}
+  addEventListener('scroll',()=>{if(!raf)last=performance.now()-16;kick()},{passive:true});addEventListener('resize',size);size();
+  addEventListener('load',()=>{for(let i=0;i<6;i++)pull()},{once:true});
+}}
+</script></body></html>

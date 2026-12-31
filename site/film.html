@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Halflight film walk</title>
-<meta name="claude:search" content="A review page for the Halflight film: a rendered camera move from a dawn pool into a living room at midday. Scrolling plays the film's frames forward and backward on a canvas, and the full video plays below. Dark cinematic architecture page, a scroll-scrubbed image sequence.">
+<title>AZGARD film walk</title>
+<meta name="claude:search" content="A review page for the AZGARD film: a rendered camera move from a dawn pool into a living room at midday. Scrolling plays the film's frames forward and backward on a canvas, and the full video plays below. Dark cinematic architecture page, a scroll-scrubbed image sequence.">
 <link rel="preload" as="image" href="sequence/poster.webp" media="not all and (max-width:699px) and (orientation:portrait)">
 <link rel="preload" as="image" href="sequence/m/000.webp" media="(max-width:699px) and (orientation:portrait)">
 <style>
@@ -11,18 +11,18 @@ header{position:fixed;z-index:3;inset:0 0 auto;height:52px;padding:0 max(16px,4v
 header b{font:800 26px/1 HD,Impact,sans-serif;text-transform:uppercase}header span{background:#f8edd6;color:#13242c;font-size:13px;font-weight:600;padding:3px 9px}header a{margin-left:auto;padding:12px 0}
 .walk{height:560vh;position:relative}.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#8ea9bd url(sequence/poster.webp) center/cover}
 canvas{position:absolute;inset:0;width:100%;height:100%}
-h1{position:absolute;left:0;right:0;top:calc(50svh - max(100svh,56.25vw)*.5 + max(100svh,56.25vw)*.415);margin:0;transform:translateY(-100%);text-align:center;font:800 min(22.5vw,46svh)/.7 HD,Impact,sans-serif;text-transform:uppercase;color:#fdf3df;will-change:opacity}
+h1{position:absolute;left:0;right:0;top:calc(50svh - max(100svh,56.25vw)*.5 + max(100svh,56.25vw)*.415);margin:0;transform:translateY(-100%);text-align:center;font:800 min(25vw,44svh)/.7 HD,Impact,sans-serif;text-transform:uppercase;color:#fdf3df;will-change:opacity}
 .cap{position:absolute;left:max(16px,4vw);bottom:34px;margin:0;font:800 clamp(38px,5vw,80px)/.9 HD,Impact,sans-serif;text-transform:uppercase;opacity:0;text-shadow:0 2px 24px #0a171ecc}
 .shade{position:absolute;inset:55% 0 0;background:linear-gradient(#0a171e00,#0a171eb8);opacity:0}
 .bar{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#f3b84b;transform-origin:0 0;transform:scaleX(0)}
 .film{padding:90px max(16px,4vw);max-width:1400px;margin:auto}.film h2{font:800 clamp(48px,8vw,120px)/.88 HD,Impact,sans-serif;text-transform:uppercase;margin:0 0 28px}video{width:100%;height:auto;display:block;border-radius:14px;background:#0a171e}
 .still .walk{height:auto}.still .stage{position:relative}.still canvas,.still .cap,.still .bar,.still .shade{display:none}
-@media (max-width:699px) and (orientation:portrait){.stage{background-image:url(sequence/m/000.webp)}h1{font-size:min(47vw,23svh);line-height:.8;top:42.5svh}h1 span{display:block}}
+@media (max-width:699px) and (orientation:portrait){.stage{background-image:url(sequence/m/000.webp)}h1{font-size:min(36vw,34svh);top:40svh}}
 </style></head><body>
-<header><b>Halflight</b><span>Fictional concept</span><a href="#film">Watch the film</a></header>
-<section class="walk"><div class="stage"><canvas aria-hidden="true"></canvas><h1 aria-label="Halflight"><span>Half</span><span>light</span></h1><div class="shade"></div>
+<header><b>AZGARD</b><span>Fictional concept</span><a href="#film">Watch the film</a></header>
+<section class="walk"><div class="stage"><canvas aria-hidden="true"></canvas><h1 aria-label="AZGARD">AZGARD</h1><div class="shade"></div>
 <p class="cap" data-at="34,58">The water wakes first.</p><p class="cap" data-at="66,86">Then the wall is gone.</p><p class="cap" data-at="112,200">By noon, the lamps are off.</p><div class="bar"></div></div></section>
-<section class="film" id="film"><h2>The film</h2><video controls muted loop playsinline preload="none" poster="sequence/poster.webp" src="film/halflight-film.mp4" width="1280" height="720"></video><p>Rendered frame by frame from the 3D house. Fictional concept by Xabara Studio.</p></section>
+<section class="film" id="film"><h2>The film</h2><video controls muted loop playsinline preload="none" poster="sequence/poster.webp" src="film/azgard-film.mp4" width="1920" height="1080"></video><p>Rendered frame by frame from the 3D house. Fictional concept by Xabara Studio.</p></section>
 <script>
 {
 const N=120,root=document.documentElement,q=s=>matchMedia(s).matches,c=document.querySelector('canvas'),g=c.getContext('2d'),walk=document.querySelector('.walk'),caps=[...document.querySelectorAll('.cap')].map(e=>[e,...e.dataset.at.split(',').map(Number)]),bar=document.querySelector('.bar'),shade=document.querySelector('.shade'),title=document.querySelector('h1');

@@ -1,4 +1,4 @@
-"""Halflight home three: a fictional penthouse at dusk, with a procedural city."""
+"""AZGARD home three: a fictional penthouse at dusk, with a procedural city."""
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 import colorsys

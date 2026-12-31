@@ -71,8 +71,8 @@ export async function createWalk(canvas,mark){
   const ink=document.createElement('canvas'),word=gl.createTexture();
   function letter(w,h){
     ink.width=w;ink.height=h;const g=ink.getContext('2d'),k=w/canvas.clientWidth,st=getComputedStyle(mark),fs=parseFloat(st.fontSize),box=canvas.getBoundingClientRect(),r=mark.getBoundingClientRect();
-    g.font=`800 ${fs*k}px "Halflight Display"`;g.textAlign='center';const m=g.measureText('HALFLIGHT'),top=(r.top-box.top)*k,ht=r.height*k,asc=m.fontBoundingBoxAscent,desc=m.fontBoundingBoxDescent,pad=parseFloat(st.paddingTop)*k,base=top+pad+(ht-pad-(asc+desc))/2+asc;
-    const s=g.createLinearGradient(0,top,0,top+ht);s.addColorStop(.15,'#fffaf0');s.addColorStop(.7,'#f8e3bd');s.addColorStop(1,'#f0c48d');g.fillStyle=s;g.fillText('HALFLIGHT',w/2,base);
+    g.font=`800 ${fs*k}px "AZGARD Display"`;g.textAlign='center';const m=g.measureText('AZGARD'),top=(r.top-box.top)*k,ht=r.height*k,asc=m.fontBoundingBoxAscent,desc=m.fontBoundingBoxDescent,pad=parseFloat(st.paddingTop)*k,base=top+pad+(ht-pad-(asc+desc))/2+asc;
+    const s=g.createLinearGradient(0,top,0,top+ht);s.addColorStop(.15,'#fffaf0');s.addColorStop(.7,'#f8e3bd');s.addColorStop(1,'#f0c48d');g.fillStyle=s;g.fillText('AZGARD',w/2,base);
     gl.bindTexture(gl.TEXTURE_2D,word);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,ink);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
     for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
   }
